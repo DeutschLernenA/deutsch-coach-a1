@@ -15,7 +15,7 @@
   const DAY = 86_400_000;
   const $ = (id) => document.getElementById(id);
   const defaultState = {
-    version: 7,
+    version: 8,
     startedAt: null,
     placement: null,
     diag: null,
@@ -56,7 +56,8 @@
       if (!raw || typeof raw !== 'object') return structuredClone(defaultState);
       const migrated = { ...structuredClone(defaultState), ...raw };
       const oldVersion = Number(raw.version || 4);
-      migrated.version = 7;
+      migrated.version = 8;
+      migrated.phase2 = raw.phase2 && typeof raw.phase2 === 'object' ? raw.phase2 : { reading: null, writing: [] };
       migrated.completedLessonIds = Array.isArray(raw.completedLessonIds) ? raw.completedLessonIds : [];
       migrated.activeLessonId = typeof raw.activeLessonId === 'string' ? raw.activeLessonId : null;
       migrated.stats = raw.stats && typeof raw.stats === 'object' ? { ...defaultState.stats, ...raw.stats } : { ...defaultState.stats };
@@ -111,7 +112,8 @@
 
   function saveState() {
     try {
-      state.version = 7;
+      state.version = 8;
+      state.phase2 = state.phase2 && typeof state.phase2 === 'object' ? state.phase2 : { reading: null, writing: [] };
       state.completedLessonIds = [...new Set([...(state.completedLessonIds || []), ...state.completed.map((index) => lessons[index]?.id).filter(Boolean)])];
       if (state.lessonSession) {
         state.lessonSession.lessonId = state.lessonSession.lessonId || lessons[state.lessonSession.lessonIndex]?.id || null;
@@ -278,6 +280,7 @@
     if (nextPage === 'plan') renderPlan();
     if (nextPage === 'lesson' && state.lessonSession) renderLesson();
     if (nextPage === 'review') renderReviews();
+    if (nextPage === 'practice' && typeof window.renderPhase2 === 'function') window.renderPhase2();
   }
 
   function renderHome() {
@@ -839,7 +842,8 @@
         const imported = JSON.parse(await file.text());
         if (!imported || !Array.isArray(imported.completed) || !Array.isArray(imported.reviews)) throw new Error('Invalid file');
         state = { ...structuredClone(defaultState), ...imported };
-        state.version = 6;
+        state.version = 8;
+        state.phase2 = imported.phase2 && typeof imported.phase2 === 'object' ? imported.phase2 : { reading: null, writing: [] };
         state.stats = { ...defaultState.stats, ...(imported.stats || {}) };
         state.completed = Array.isArray(imported.completed) ? imported.completed : [];
         state.mistakes = Array.isArray(imported.mistakes) ? imported.mistakes : [];
@@ -939,6 +943,8 @@
     }
     saveState();
   }
+
+  window.DeutschCoach = { getState: () => state, saveState: () => saveState() };
 
   async function init() {
     const load = (file) => fetch(file).then((response) => { if (!response.ok) throw new Error(file); return response.json(); });
