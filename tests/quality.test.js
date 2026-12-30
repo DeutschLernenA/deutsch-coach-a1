@@ -211,6 +211,9 @@ function testVocabularyEngine() {
   assert.equal(firstGood.dueAt, now + DAY, 'Lần đầu nhớ đúng phải được ôn lại sau một ngày.');
   const secondGood = engine.applyRating(firstGood, 'good', now);
   assert.equal(secondGood.dueAt, now + 3 * DAY, 'Lần nhớ đúng tiếp theo chuyển sang ba ngày.');
+  assert.equal(secondGood.status, 'learning', 'Không được đánh dấu thành thạo chỉ nhờ trả lời đúng hai lần liên tiếp ngay trong cùng ngày.');
+  const spacedGood = engine.applyRating(secondGood, 'good', now + 3 * DAY);
+  assert.equal(spacedGood.status, 'known', 'Chỉ đánh dấu đã nhớ vững sau một lần truy xuất đúng khi thẻ thực sự đến hạn.');
   const again = engine.applyRating({}, 'again', now);
   assert.equal(again.dueAt, now + 10 * 60 * 1000, 'Thẻ chưa nhớ phải được lặp lại sau vài phút.');
   assert.equal(again.incorrect, 1);
@@ -238,6 +241,8 @@ function testIntegrationFiles() {
   const vocabApp = read('anki.js');
   assert.ok(vocabApp.includes('renderCardExplanation') && vocabApp.includes('renderQuizFeedback'), 'Đúng và sai đều phải hiện giải thích đầy đủ.');
   assert.ok(vocabApp.includes('api()?.addMistake') && vocabApp.includes('api()?.recordSkillResult'), 'Lỗi và kết quả phải cập nhật lịch ôn/kỹ năng.');
+  assert.ok(vocabApp.includes('vocabDontKnow') && vocabApp.includes('answerQuiz(-1)'), 'Người học phải có lựa chọn không biết.');
+  assert.ok(vocabApp.includes('vocab-verb-note') && vocabApp.includes('ich'), 'Giải thích động từ phải làm rõ dạng chia với ich.');
   assert.ok(vocabApp.includes('vocabularyStudy'), 'Tiến độ học thẻ phải được lưu trong hồ sơ người dùng.');
   assert.ok(html.includes('ankiLevelFilter') && html.includes('A1–B2+'), 'Trang từ vựng phải có bộ lọc CEFR tới B2+.');
   assert.ok(html.includes('Tất cả cấp độ'), 'Mặc định phải mở toàn bộ vốn từ.');
