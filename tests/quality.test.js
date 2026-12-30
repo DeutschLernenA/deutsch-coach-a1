@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const zlib = require('node:zlib');
 
 const root = process.cwd();
 const read = (relative) => fs.readFileSync(path.join(root, relative), 'utf8');
@@ -143,25 +144,31 @@ function testDataSafety() {
 }
 
 function testAnki() {
-  const data = json('data/data-anki-a1.json');
-  assert.equal(data.schemaVersion, 1);
-  assert.equal(data.entries.length, 655);
-  assert.equal(data.auditSummary.candidateNoAutomaticReviewFlag, 605);
-  assert.equal(data.auditSummary.manualReviewRequired, 50);
-  const eligible = data.entries.filter((entry) => entry.quality?.status === 'candidate-no-automatic-review-flag');
-  const draft = data.entries.filter((entry) => entry.quality?.status === 'review-required');
-  assert.equal(eligible.length, 605);
-  assert.equal(draft.length, 50);
-  assert.ok(data.entries.every((entry) => entry.level === 'A1' && entry.levelStatus === 'A1-candidate-review'));
-  assert.ok(data.entries.every((entry) => entry.topic === null), 'Không tự gán chủ đề khi nguồn không cung cấp.');
-  assert.ok(eligible.every((entry) => entry.meanings?.some((meaning) => meaning.definitionEN)), 'Mục đủ điều kiện phải có nghĩa tiếng Anh.');
-  assert.ok(eligible.every((entry) => entry.german?.articleStatus !== 'source-agrees' || ['der', 'die', 'das'].includes(entry.german.article || entry.german.articleInDisplay)),
-    'Chỉ chấp nhận mạo từ có provenance từ nguồn.');
-  assert.ok(eligible.every((entry) => entry.plural?.status !== 'explicit-form-present' || Boolean(entry.plural.fullForm || entry.plural.explicitForm)),
-    'Chỉ dùng dạng số nhiều khi nguồn ghi rõ dạng đầy đủ.');
-  return { entries: data.entries.length, eligible: eligible.length, manualReview: draft.length };
+  const base64 = Array.from({ length: 6 }, (_, index) => read(`data/anki-full-${String(index).padStart(2, '0')}.txt`).trim()).join('');
+  const data = JSON.parse(zlib.gunzipSync(Buffer.from(base64, 'base64')).toString('utf8'));
+  const entries = data.entries;
+  const levels = Object.fromEntries(['A1', 'A2', 'B1', 'B2+'].map((level) => [level, entries.filter((entry) => entry.level === level).length]));
+  const quality = Object.fromEntries(['candidate-no-automatic-review-flag', 'review-required'].map((status) => [status, entries.filter((entry) => entry.quality?.status === status).length]));
+  assert.equal(data.schemaVersion, 2);
+  assert.equal(entries.length, 5009, 'Phải đưa toàn bộ 5.009 ghi chú vào kho.');
+  assert.equal(data.source.cardsRead, 10018);
+  assert.equal(data.source.sha256, '9d537e6ed9e386311edde4f88ae362a59aadbcd644d05effbe620135fe1d720e');
+  assert.deepEqual(levels, { A1: 655, A2: 590, B1: 1826, 'B2+': 1938 });
+  assert.deepEqual(quality, { 'candidate-no-automatic-review-flag': 2896, 'review-required': 2113 });
+  assert.equal(new Set(entries.map((entry) => entry.ankiNoteId)).size, 5009, 'Không được trùng Anki note ID.');
+  assert.equal(entries.filter((entry) => entry.meanings?.some((meaning) => meaning.definitionEN)).length, 5007);
+  assert.ok(entries.every((entry) => entry.topic === null), 'Không tự gán chủ đề khi nguồn không cung cấp.');
+  assert.equal(entries.filter((entry) => entry.partOfSpeech?.includes('noun')).length, 2436);
+  assert.equal(data.auditSummary.missingPluralInformation, 254);
+  assert.equal(data.auditSummary.articleGenderConflicts, 13);
+  assert.equal(entries.filter((entry) => entry.level === 'B2+' && entry.quality?.flags?.includes('B2_plus_not_split_into_B2_and_C1')).length, 1938, 'Không được giả tách B2+ thành B2/C1.');
+  assert.ok(entries.every((entry) => JSON.stringify(entry.plural) === JSON.stringify(entry.german?.plural)), 'Trường số nhiều hợp nhất phải giữ nguyên dữ liệu nguồn.');
+  const articlePool = entries.filter((entry) => entry.german?.articleStatus === 'source-agrees');
+  assert.ok(articlePool.every((entry) => ['der', 'die', 'das'].includes(entry.german.article || entry.german.articleInDisplay)), 'Chỉ dùng mạo từ có provenance rõ.');
+  const pluralPool = entries.filter((entry) => entry.plural?.status === 'explicit-form-present');
+  assert.equal(pluralPool.length, 4, 'Chỉ bốn mục có dạng số nhiều đầy đủ được nguồn ghi rõ.');
+  return { entries: entries.length, levels, englishMeanings: 5007, nouns: 2436, quality, sourceCards: 10018 };
 }
-
 function testIntegrationFiles() {
   const html = read('index.html');
   const app = read('app.js');
@@ -172,15 +179,17 @@ function testIntegrationFiles() {
     assert.ok(html.includes(`src="${script}"`), `index.html thiếu ${script}.`);
   }
   assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
+  assert.ok(html.includes('ankiLevelFilter') && html.includes('A1–B2+'), 'Trang từ vựng phải có bộ lọc CEFR tới B2+.');
+  assert.ok(html.includes('Tất cả cấp độ'), 'Mặc định phải mở toàn bộ vốn từ.');
   assert.ok(html.includes('rel="manifest"') && html.includes('assets/icon.svg'), 'index phải liên kết PWA manifest và icon.');
   assert.ok(manifest.includes('standalone') && manifest.includes('assets/icon.svg'));
   assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
   assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
   assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
-  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
+  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/anki-full-00.txt', 'data/anki-full-01.txt', 'data/anki-full-02.txt', 'data/anki-full-03.txt', 'data/anki-full-04.txt', 'data/anki-full-05.txt', 'data/lessons-expanded-batch2.json']) {
     assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
   }
-  assert.ok(sw.includes('deutsch-coach-a1-v2-anki'), 'Service Worker phải đổi cache version.');
+  assert.ok(sw.includes('deutsch-coach-a1-v3-full-anki'), 'Service Worker phải đổi cache version.');
   assert.ok(!sw.includes(".catch(()=>caches.match('./index.html'))"), 'Không được trả HTML làm phản hồi thay cho JSON/JS khi asset không tồn tại.');
 }
 

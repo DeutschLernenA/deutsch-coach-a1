@@ -1,4 +1,4 @@
-const CACHE = 'deutsch-coach-a1-v2-anki';
+const CACHE = 'deutsch-coach-a1-v3-full-anki';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
   './assets/icon.svg',
@@ -6,7 +6,8 @@ const CORE = [
   './data/diagnostic.json', './data/lessons-a1.json', './data/roadmap.json',
   './data/explanations.json', './data/curriculum-a1-c1.json', './data/content-manifest.json',
   './data/lessons-expanded-batch1.json', './data/lessons-expanded-batch2.json',
-  './data/data-anki-a1.json'
+  './data/anki-full-00.txt', './data/anki-full-01.txt', './data/anki-full-02.txt',
+  './data/anki-full-03.txt', './data/anki-full-04.txt', './data/anki-full-05.txt'
 ];
 
 self.addEventListener('install', (event) => {
@@ -36,18 +37,15 @@ self.addEventListener('fetch', (event) => {
     if (cached) return cached;
     try {
       const response = await fetch(request);
-      if (response && response.ok && response.type !== 'opaque') {
-        await cache.put(request, response.clone());
-      }
+      if (response && response.ok && response.type !== 'opaque') await cache.put(request, response.clone());
       return response;
     } catch (error) {
       if (request.mode === 'navigate') {
         const shell = await cache.match('./index.html');
         if (shell) return shell;
       }
-      return new Response('Tài nguyên này chưa có trong bộ nhớ offline. Hãy mở ứng dụng khi có mạng để tải trước.', {
-        status: 503,
-        headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' }
+      return new Response('Tài nguyên chưa được lưu offline. Hãy mở ứng dụng khi có mạng để tải trước.', {
+        status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' }
       });
     }
   })());
