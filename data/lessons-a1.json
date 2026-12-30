@@ -235,22 +235,26 @@
       {
         "speaker": "A",
         "de": "Hallo! / Guten Tag!",
-        "vi": "Xin chào! / Chào ban ngày!"
+        "vi": "Xin chào! / Chào ban ngày!",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Wie geht es dir?",
-        "vi": "Bạn khỏe không?"
+        "vi": "Bạn khỏe không?",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Hallo! / Guten Tag!",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Danke, gut. Und dir?",
+        "vi": "Cảm ơn, mình khỏe. Còn bạn?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Wie geht es dir?",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Auch gut, danke!",
+        "vi": "Mình cũng khỏe, cảm ơn!",
+        "en": ""
       }
     ],
     "reading": {
@@ -259,14 +263,14 @@
       "translation": "Chào buổi sáng, Anna! Bạn khỏe không? – Cảm ơn, mình khỏe. Còn bạn?",
       "questions": [
         [
-          "Bạn An đang hỏi điều gì?",
+          "Cụm “Wie geht es dir?” dùng để làm gì?",
           [
-            "Hỏi thăm sức khỏe",
-            "Hỏi giá tiền",
-            "Hỏi đường"
+            "Hỏi thăm sức khỏe hoặc tình hình",
+            "Chào tạm biệt",
+            "Hỏi giá tiền"
           ],
           0,
-          "Cụm “Wie geht es dir?” là cách hỏi thăm sức khỏe hoặc tình hình của người đối thoại."
+          "“Wie geht es dir?” là câu hỏi thăm sức khỏe hoặc tình hình của người đối thoại; “Guten Morgen” mới là lời chào buổi sáng."
         ]
       ]
     },
@@ -574,23 +578,27 @@
     "dialogue": [
       {
         "speaker": "A",
-        "de": "Ich heiße ...",
-        "vi": "Tôi tên là ..."
+        "de": "Guten Tag! Ich heiße Linh. Wie heißt du?",
+        "vi": "Xin chào! Tôi tên Linh. Bạn tên gì?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Ich komme aus Vietnam.",
-        "vi": "Tôi đến từ Việt Nam."
+        "de": "Ich heiße Daniel.",
+        "vi": "Tôi tên Daniel.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich heiße ...",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Woher kommst du, Daniel?",
+        "vi": "Daniel, bạn đến từ đâu?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Ich komme aus Vietnam.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Ich komme aus Deutschland.",
+        "vi": "Tôi đến từ Đức.",
+        "en": ""
       }
     ],
     "reading": {
@@ -907,22 +915,26 @@
       {
         "speaker": "A",
         "de": "Wie alt bist du?",
-        "vi": "Bạn bao nhiêu tuổi?"
+        "vi": "Bạn bao nhiêu tuổi?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Meine Telefonnummer ist ...",
-        "vi": "Số điện thoại của tôi là ..."
+        "de": "Ich bin zwanzig Jahre alt.",
+        "vi": "Tôi 20 tuổi.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Wie alt bist du?",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Wie ist deine Telefonnummer?",
+        "vi": "Số điện thoại của bạn là gì?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Meine Telefonnummer ist ...",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Meine Nummer ist 0123 456789.",
+        "vi": "Số của tôi là 0123 456789.",
+        "en": ""
       }
     ],
     "reading": {
@@ -1245,23 +1257,27 @@
     "dialogue": [
       {
         "speaker": "A",
-        "de": "Ich bin ...",
-        "vi": "Tôi là ..."
+        "de": "Ich bin Student. Und du?",
+        "vi": "Tôi là sinh viên. Còn bạn?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Wir sind ...",
-        "vi": "Chúng tôi là ..."
+        "de": "Wir sind Auszubildende.",
+        "vi": "Chúng tôi là học viên học nghề.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich bin ...",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Bist du auch aus Hanoi?",
+        "vi": "Bạn cũng đến từ Hà Nội à?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Wir sind ...",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Nein, ich bin aus Hải Phòng.",
+        "vi": "Không, tôi đến từ Hải Phòng.",
+        "en": ""
       }
     ],
     "reading": {
@@ -1577,22 +1593,26 @@
       {
         "speaker": "A",
         "de": "Ich lerne Deutsch.",
-        "vi": "Tôi học tiếng Đức."
+        "vi": "Tôi học tiếng Đức.",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Er arbeitet in Hanoi.",
-        "vi": "Anh ấy làm việc ở Hà Nội."
+        "vi": "Anh ấy làm việc ở Hà Nội.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich lerne Deutsch.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Lernst du jeden Tag?",
+        "vi": "Bạn học mỗi ngày à?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Er arbeitet in Hanoi.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Ja, ich lerne am Abend.",
+        "vi": "Có, tôi học vào buổi tối.",
+        "en": ""
       }
     ],
     "reading": {
@@ -1913,22 +1933,26 @@
       {
         "speaker": "A",
         "de": "Das ist ein Tisch.",
-        "vi": "Đây là một cái bàn."
+        "vi": "Đây là một cái bàn.",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Das ist ein Buch.",
-        "vi": "Đây là một quyển sách."
+        "vi": "Đây là một quyển sách.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Das ist ein Tisch.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Ist das Buch neu?",
+        "vi": "Quyển sách đó mới à?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Das ist ein Buch.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Ja, und der Tisch ist auch neu.",
+        "vi": "Đúng, và cái bàn cũng mới.",
+        "en": ""
       }
     ],
     "reading": {
@@ -2245,22 +2269,26 @@
       {
         "speaker": "A",
         "de": "Das ist meine Mutter.",
-        "vi": "Đây là mẹ tôi."
+        "vi": "Đây là mẹ tôi.",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Das ist mein Vater.",
-        "vi": "Đây là bố tôi."
+        "vi": "Đây là bố tôi.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Das ist meine Mutter.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Hast du Geschwister?",
+        "vi": "Bạn có anh chị em không?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Das ist mein Vater.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Ja, mein Bruder heißt Nam.",
+        "vi": "Có, anh/em trai tôi tên Nam.",
+        "en": ""
       }
     ],
     "reading": {
@@ -2582,22 +2610,26 @@
       {
         "speaker": "A",
         "de": "Ich habe kein Auto.",
-        "vi": "Tôi không có ô tô."
+        "vi": "Tôi không có ô tô.",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Wohnst du in Hanoi?",
-        "vi": "Bạn sống ở Hà Nội à?"
+        "vi": "Bạn sống ở Hà Nội à?",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich habe kein Auto.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Ja, ich wohne in Hanoi.",
+        "vi": "Có, tôi sống ở Hà Nội.",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Wohnst du in Hanoi?",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Hast du ein Fahrrad?",
+        "vi": "Bạn có xe đạp không?",
+        "en": ""
       }
     ],
     "reading": {
@@ -2915,22 +2947,26 @@
       {
         "speaker": "A",
         "de": "Ich möchte einen Kaffee, bitte.",
-        "vi": "Tôi muốn một cà phê, làm ơn."
+        "vi": "Tôi muốn một cà phê, làm ơn.",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Was kostet das?",
-        "vi": "Cái này giá bao nhiêu?"
+        "de": "Gern. Möchten Sie auch Kuchen?",
+        "vi": "Được ạ. Bạn có muốn bánh ngọt không?",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich möchte einen Kaffee, bitte.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Ja, ein Stück Apfelkuchen.",
+        "vi": "Có, một miếng bánh táo.",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Was kostet das?",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Das macht zusammen fünf Euro.",
+        "vi": "Tổng cộng là năm euro.",
+        "en": ""
       }
     ],
     "reading": {
@@ -3256,22 +3292,26 @@
       {
         "speaker": "A",
         "de": "Wie spät ist es?",
-        "vi": "Mấy giờ rồi?"
+        "vi": "Mấy giờ rồi?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Am Montag habe ich Zeit.",
-        "vi": "Thứ Hai tôi có thời gian."
+        "de": "Es ist halb acht.",
+        "vi": "Bây giờ là bảy giờ rưỡi.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Wie spät ist es?",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Wann beginnt der Kurs?",
+        "vi": "Khi nào khóa học bắt đầu?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Am Montag habe ich Zeit.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Am Montag um neun Uhr.",
+        "vi": "Vào thứ Hai lúc chín giờ.",
+        "en": ""
       }
     ],
     "reading": {
@@ -3562,7 +3602,7 @@
         [
           "Wo ist der Bahnhof?",
           "Gehen Sie geradeaus.",
-          "Wo ist der Bahnhof?"
+          "Wann fährt der Zug?"
         ],
         0,
         "Wo ist der Bahnhof? — Nhà ga ở đâu?. Wo hỏi vị trí.",
@@ -3586,23 +3626,27 @@
     "dialogue": [
       {
         "speaker": "A",
-        "de": "Wo ist der Bahnhof?",
-        "vi": "Nhà ga ở đâu?"
+        "de": "Entschuldigung, wo ist der Bahnhof?",
+        "vi": "Xin lỗi, nhà ga ở đâu?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Gehen Sie geradeaus.",
-        "vi": "Xin đi thẳng."
+        "de": "Gehen Sie geradeaus und dann links.",
+        "vi": "Xin đi thẳng rồi rẽ trái.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Wo ist der Bahnhof?",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Ist es weit von hier?",
+        "vi": "Từ đây có xa không?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Gehen Sie geradeaus.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Nein, nur fünf Minuten zu Fuß.",
+        "vi": "Không, chỉ mất năm phút đi bộ.",
+        "en": ""
       }
     ],
     "reading": {
@@ -3918,22 +3962,26 @@
       {
         "speaker": "A",
         "de": "Ich kann Deutsch sprechen.",
-        "vi": "Tôi có thể nói tiếng Đức."
+        "vi": "Tôi có thể nói tiếng Đức.",
+        "en": ""
       },
       {
         "speaker": "B",
         "de": "Ich muss heute arbeiten.",
-        "vi": "Hôm nay tôi phải làm việc."
+        "vi": "Hôm nay tôi phải làm việc.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich kann Deutsch sprechen.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Kannst du morgen kommen?",
+        "vi": "Ngày mai bạn có thể đến không?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Ich muss heute arbeiten.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Nein, ich muss meine Prüfung vorbereiten.",
+        "vi": "Không, tôi phải chuẩn bị cho kỳ thi.",
+        "en": ""
       }
     ],
     "reading": {
@@ -4249,23 +4297,27 @@
     "dialogue": [
       {
         "speaker": "A",
-        "de": "Ich habe Deutsch gelernt.",
-        "vi": "Tôi đã học tiếng Đức."
+        "de": "Was hast du am Wochenende gemacht?",
+        "vi": "Cuối tuần bạn đã làm gì?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Ich bin nach Hause gegangen.",
-        "vi": "Tôi đã về nhà."
+        "de": "Ich habe Deutsch gelernt.",
+        "vi": "Tôi đã học tiếng Đức.",
+        "en": ""
       },
       {
         "speaker": "A",
-        "de": "Ich habe Deutsch gelernt.",
-        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+        "de": "Bist du auch in die Stadt gegangen?",
+        "vi": "Bạn cũng đã vào thành phố à?",
+        "en": ""
       },
       {
         "speaker": "B",
-        "de": "Ich bin nach Hause gegangen.",
-        "vi": "Thay thông tin cá nhân để tạo câu mới."
+        "de": "Ja, ich bin am Sonntag nach Hause gegangen.",
+        "vi": "Có, Chủ nhật tôi đã về nhà.",
+        "en": ""
       }
     ],
     "reading": {
