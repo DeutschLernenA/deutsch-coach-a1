@@ -53,5 +53,21 @@
     "3 sentence-order tasks",
     "3 writing prompts",
     "lesson summary"
-  ]
+  ],
+  "schemaVersion": 2,
+  "languages": [
+    "de",
+    "vi",
+    "en"
+  ],
+  "lessonBatches": [
+    "data/lessons-expanded-batch1.json"
+  ],
+  "lessonSchema": "data/schema/lesson-v2.schema.json",
+  "storageSchemaVersion": 7,
+  "stableLessonIdentity": {
+    "field": "id",
+    "appendOnlyLegacyOrder": true,
+    "compatibility": "completed numeric indices are retained as a compatibility projection; stable ids are authoritative for new migrations."
+  }
 }
