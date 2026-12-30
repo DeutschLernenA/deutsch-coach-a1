@@ -3,25 +3,45 @@
 
   const PROFILE_KEY = 'deutschCoachProfileV1';
   const PROFILES_KEY = 'deutschCoachProfilesV1';
-  let profiles = (() => { try { const v = JSON.parse(localStorage.getItem(PROFILES_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } })();
+  const dataSafety = window.DeutschCoachDataSafety;
+  let profileRegistryIssue = '';
+  const profileRead = dataSafety.readJSON(localStorage, PROFILES_KEY);
+  let profiles = profileRead.status === 'ok' && Array.isArray(profileRead.value) ? profileRead.value : [];
+  if (profileRead.status === 'invalid' || profileRead.status === 'unavailable' || (profileRead.status === 'ok' && !Array.isArray(profileRead.value))) {
+    profileRegistryIssue = 'Không đọc được danh sách hồ sơ. Bản gốc được giữ nguyên và ứng dụng tạm không ghi đè danh sách này.';
+  }
+  const newProfileId = () => window.crypto?.randomUUID?.() || `local-${Date.now()}-${Math.random().toString(36).slice(2)}`;
   function loadProfile() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
-      if (saved && typeof saved.id === 'string') return saved;
-    } catch (error) { console.warn('Không đọc được hồ sơ đang chọn; thử khôi phục từ danh sách hồ sơ.', error); }
-    // Recovery: if the active-profile pointer is missing/corrupt, resume an existing saved profile.
-    const existing = profiles.find(profile => profile && typeof profile.id === 'string' && profile.name === 'Quang')
-      || profiles.find(profile => profile && typeof profile.id === 'string');
+    const activeRead = dataSafety.readJSON(localStorage, PROFILE_KEY);
+    if (activeRead.status === 'ok' && activeRead.value && typeof activeRead.value.id === 'string' && activeRead.value.id) return activeRead.value;
+    if (activeRead.status === 'invalid' || activeRead.status === 'unavailable') console.warn('Không đọc được hồ sơ đang chọn; không ghi đè dữ liệu gốc.', activeRead.error);
+    const existing = profileRegistryIssue ? null : profiles.find(profile => profile && typeof profile.id === 'string' && profile.id);
     if (existing) {
-      try { localStorage.setItem(PROFILE_KEY, JSON.stringify(existing)); } catch {}
+      if (activeRead.status === 'missing' && !profileRegistryIssue) dataSafety.writeJSON(localStorage, PROFILE_KEY, existing);
       return existing;
     }
-    return { id: (crypto.randomUUID ? crypto.randomUUID() : `local-${Date.now()}-${Math.random().toString(36).slice(2)}`), name: '' };
+    return { id: newProfileId(), name: '' };
   }
   let learnerProfile = loadProfile();
-  if (!profiles.some((p) => p.id === learnerProfile.id)) profiles.push(learnerProfile);
+  if (!profileRegistryIssue && !profiles.some((p) => p && p.id === learnerProfile.id)) profiles.push(learnerProfile);
   const storageKey = () => 'deutschCoachProgressV2:' + learnerProfile.id;
-  function persistProfiles() { localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles)); localStorage.setItem(PROFILE_KEY, JSON.stringify(learnerProfile)); }
+  function persistProfiles() {
+    if (profileRegistryIssue) return false;
+    let previousProfiles = null, previousActive = null;
+    try {
+      previousProfiles = localStorage.getItem(PROFILES_KEY);
+      previousActive = localStorage.getItem(PROFILE_KEY);
+      localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles));
+      localStorage.setItem(PROFILE_KEY, JSON.stringify(learnerProfile));
+      return true;
+    } catch (error) {
+      try { if (previousProfiles === null) localStorage.removeItem(PROFILES_KEY); else localStorage.setItem(PROFILES_KEY, previousProfiles); } catch {}
+      try { if (previousActive === null) localStorage.removeItem(PROFILE_KEY); else localStorage.setItem(PROFILE_KEY, previousActive); } catch {}
+      console.error('Không thể lưu danh sách hồ sơ; dữ liệu trước đó được giữ nguyên nếu trình duyệt cho phép.', error);
+      return false;
+    }
+  }
+
   const DAY = 86_400_000;
   const $ = (id) => document.getElementById(id);
   const defaultState = {
@@ -34,6 +54,8 @@
     mistakes: [],
     reviews: [],
     stats: { attempts: 0, correct: 0 },
+    skillStats: {},
+    ankiSession: null,
     theme: 'dark',
     lessonProgress: {},
     activeLesson: null,
@@ -44,6 +66,8 @@
     streak: 0
   };
 
+  let statePersistenceBlocked = false;
+  let stateStorageIssue = '';
   let state = loadState();
   let diagnostic = [];
   let lessons = [];
@@ -63,35 +87,51 @@
 
   function loadState() {
     try {
-      let saved = localStorage.getItem(storageKey());
-      if (!saved && learnerProfile.id === profiles[0]?.id) { saved = localStorage.getItem('deutschCoach90'); if (saved) localStorage.setItem(storageKey(), saved); }
-      const raw = JSON.parse(saved || 'null');
-      if (!raw || typeof raw !== 'object') return structuredClone(defaultState);
+      const currentRead = dataSafety.readJSON(localStorage, storageKey());
+      if (currentRead.status === 'unavailable' || currentRead.status === 'invalid') {
+        throw new Error(currentRead.status === 'invalid' ? 'JSON tiến độ hiện tại bị lỗi cú pháp.' : 'Trình duyệt không cho phép đọc localStorage.');
+      }
+      let raw = currentRead.status === 'ok' ? currentRead.value : null;
+      if (currentRead.status === 'missing' && (!profiles.length || learnerProfile.id === profiles[0]?.id)) {
+        const legacyRead = dataSafety.readJSON(localStorage, 'deutschCoach90');
+        if (legacyRead.status === 'invalid' || legacyRead.status === 'unavailable') {
+          throw new Error('Không thể đọc bản tiến độ cũ deutschCoach90; dữ liệu gốc được giữ nguyên.');
+        }
+        if (legacyRead.status === 'ok') raw = legacyRead.value;
+      }
+      if (raw === null) return structuredClone(defaultState);
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw) || !Array.isArray(raw.completed) || !Array.isArray(raw.reviews)) {
+        throw new Error('Cấu trúc tiến độ không hợp lệ; không ghi đè bằng hồ sơ rỗng.');
+      }
       const migrated = { ...structuredClone(defaultState), ...raw };
-      const oldVersion = Number(raw.version || 4);
+      const oldVersion = Number(raw.version || raw.schemaVersion || 4);
       migrated.version = 8;
       migrated.schemaVersion = 8;
       migrated.phase2 = raw.phase2 && typeof raw.phase2 === 'object' ? raw.phase2 : { reading: null, writing: [] };
       migrated.completedLessonIds = Array.isArray(raw.completedLessonIds) ? raw.completedLessonIds : [];
       migrated.activeLessonId = typeof raw.activeLessonId === 'string' ? raw.activeLessonId : null;
       migrated.stats = raw.stats && typeof raw.stats === 'object' ? { ...defaultState.stats, ...raw.stats } : { ...defaultState.stats };
-      migrated.completed = Array.isArray(raw.completed) ? raw.completed : [];
+      migrated.skillStats = raw.skillStats && typeof raw.skillStats === 'object' && !Array.isArray(raw.skillStats) ? raw.skillStats : {};
+      migrated.ankiSession = raw.ankiSession && typeof raw.ankiSession === 'object' ? raw.ankiSession : null;
+      migrated.completed = raw.completed;
       migrated.mistakes = Array.isArray(raw.mistakes) ? raw.mistakes : [];
-      migrated.reviews = Array.isArray(raw.reviews) ? raw.reviews.map((item) => ({
+      migrated.reviews = raw.reviews.map((item) => ({
         ...item,
         prompt: item.prompt || item.title || 'Ôn lại nội dung đã học',
         answer: item.answer || item.detail || 'Hãy xem lại phần ghi chú lỗi cũ.',
         explanation: item.explanation || item.detail || '',
         type: item.type || 'legacy',
         step: Number.isFinite(item.step) ? Math.max(0, Math.min(3, item.step)) : 0,
-        due: Number.isFinite(item.due) ? item.due : Date.now()
-      })) : [];
+        due: Number.isFinite(item.due) ? item.due : Date.now(),
+        skillTag: item.skillTag || window.DeutschCoachEngine.normalizeSkillTag(item.topicTag || item.type || 'allgemein')
+      }));
       migrated.studyDays = Array.isArray(raw.studyDays) ? raw.studyDays : [];
       migrated.lessonProgress = raw.lessonProgress && typeof raw.lessonProgress === 'object' ? raw.lessonProgress : {};
       migrated.activeStep = Number.isInteger(raw.activeStep) ? raw.activeStep : 0;
       if (raw.lessonSession && typeof raw.lessonSession === 'object') {
         migrated.lessonSession = {
           lessonIndex: Number.isInteger(raw.lessonSession.lessonIndex) ? raw.lessonSession.lessonIndex : raw.activeLesson,
+          lessonId: typeof raw.lessonSession.lessonId === 'string' ? raw.lessonSession.lessonId : raw.activeLessonId || null,
           step: migrateLessonStep(Number.isInteger(raw.lessonSession.step) ? raw.lessonSession.step : migrated.activeStep, oldVersion),
           answers: raw.lessonSession.answers && typeof raw.lessonSession.answers === 'object' ? raw.lessonSession.answers : {},
           order: raw.lessonSession.order && typeof raw.lessonSession.order === 'object' ? raw.lessonSession.order : {},
@@ -102,8 +142,7 @@
         };
       } else {
         migrated.lessonSession = Number.isInteger(raw.activeLesson) ? {
-          lessonIndex: raw.activeLesson,
-          step: migrateLessonStep(migrated.activeStep, oldVersion),
+          lessonIndex: raw.activeLesson, step: migrateLessonStep(migrated.activeStep, oldVersion),
           answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: []
         } : null;
       }
@@ -114,36 +153,41 @@
           answers: raw.diagnosticSession.answers && typeof raw.diagnosticSession.answers === 'object' ? raw.diagnosticSession.answers : {},
           order: raw.diagnosticSession.order && typeof raw.diagnosticSession.order === 'object' ? raw.diagnosticSession.order : {}
         };
-      } else {
-        migrated.diagnosticSession = null;
-      }
+      } else migrated.diagnosticSession = null;
       return migrated;
     } catch (error) {
-      console.warn('Không đọc được tiến độ cũ; khởi tạo tiến độ rỗng.', error);
+      statePersistenceBlocked = true;
+      stateStorageIssue = error?.message || 'Không thể đọc tiến độ cũ.';
+      console.error('Đã khóa thao tác ghi để bảo vệ dữ liệu tiến độ.', error);
       return structuredClone(defaultState);
     }
   }
 
   function saveState() {
+    if (statePersistenceBlocked) return false;
     try {
       state.version = 8;
       state.schemaVersion = 8;
       state.phase2 = state.phase2 && typeof state.phase2 === 'object' ? state.phase2 : { reading: null, writing: [] };
+      state.skillStats = state.skillStats && typeof state.skillStats === 'object' ? state.skillStats : {};
       state.completedLessonIds = [...new Set([...(state.completedLessonIds || []), ...state.completed.map((index) => lessons[index]?.id).filter(Boolean)])];
       if (state.lessonSession) {
         state.lessonSession.lessonId = state.lessonSession.lessonId || lessons[state.lessonSession.lessonIndex]?.id || null;
         state.activeLessonId = state.lessonSession.lessonId;
-      } else {
-        state.activeLessonId = null;
-      }
-      if (state.lessonSession) {
         state.activeLesson = state.lessonSession.lessonIndex;
         state.activeStep = state.lessonSession.step;
+      } else state.activeLessonId = null;
+      const result = dataSafety.writeJSON(localStorage, storageKey(), state);
+      if (!result.ok) {
+        statePersistenceBlocked = true;
+        stateStorageIssue = 'Trình duyệt không thể ghi dữ liệu (có thể do hết dung lượng hoặc quyền truy cập).';
+        return false;
       }
-      localStorage.setItem(storageKey(), JSON.stringify(state));
       return true;
     } catch (error) {
-      console.error('Không thể lưu dữ liệu học tập:', error);
+      statePersistenceBlocked = true;
+      stateStorageIssue = error?.message || 'Không thể lưu dữ liệu học tập.';
+      console.error('Đã khóa thao tác ghi để bảo vệ dữ liệu tiến độ.', error);
       return false;
     }
   }
@@ -249,37 +293,65 @@
     return [...new Set(issues)];
   }
 
-  function addReview(item) {
-    const existing = state.reviews.find((review) => review.id === item.id);
-    const record = {
-      id: item.id,
-      type: item.type || 'question',
-      topicTag: item.topicTag || existing?.topicTag || item.type || 'general',
-      prompt: item.prompt || item.title || 'Ôn tập',
-      answer: item.answer || '',
-      explanation: item.explanation || '',
-      plural: item.plural || '',
-      step: Number.isFinite(item.step) ? item.step : 0,
-      due: Number.isFinite(item.due) ? item.due : Date.now() + DAY,
-      createdAt: Number.isFinite(item.createdAt) ? item.createdAt : Date.now()
-    };
-    if (existing) {
-      Object.assign(existing, record);
-    } else {
-      state.reviews.push(record);
-    }
+  function recordSkillResult(skillTag, isCorrect) {
+    state.skillStats = state.skillStats && typeof state.skillStats === 'object' ? state.skillStats : {};
+    window.DeutschCoachEngine.recordSkillResult(state.skillStats, skillTag, Boolean(isCorrect));
   }
 
-  function addMistake(id, prompt, answer, explanation, type = 'question') {
-    if (!state.mistakes.some((item) => item.id === id)) {
-      state.mistakes.push({ id, title: prompt, detail: explanation, topicTag: type || 'general', at: Date.now() });
+  function addReview(item) {
+    const engine = window.DeutschCoachEngine;
+    const skillTag = item.skillTag ? engine.normalizeSkillTag(item.skillTag) : engine.normalizeSkillTag(item.topicTag || item.type || 'allgemein');
+    const topicTag = item.topicTag || engine.skillLabel(skillTag);
+    const existing = state.reviews.find((review) => review.id === item.id);
+    if (existing) {
+      Object.assign(existing, {
+        type: item.type || existing.type || 'question', skillTag, topicTag,
+        prompt: item.prompt || item.title || existing.prompt || 'Ôn tập',
+        answer: item.answer || existing.answer || '',
+        explanation: item.explanation || existing.explanation || '',
+        plural: item.plural || existing.plural || ''
+      });
+      if (item.resetSchedule) {
+        existing.step = 0;
+        existing.due = Date.now() + DAY;
+        existing.lapses = Math.max(0, Number(existing.lapses) || 0) + 1;
+        existing.wrongCount = Math.max(0, Number(existing.wrongCount) || 0) + 1;
+      }
+      return existing;
     }
-    addReview({ id, prompt, answer, explanation, type, step: 0, due: Date.now() + DAY });
+    const record = {
+      id: item.id, type: item.type || 'question', skillTag, topicTag,
+      prompt: item.prompt || item.title || 'Ôn tập', answer: item.answer || '',
+      explanation: item.explanation || '', plural: item.plural || '',
+      step: Number.isFinite(item.step) ? Math.max(0, Math.min(3, item.step)) : 0,
+      due: Number.isFinite(item.due) ? item.due : Date.now() + DAY,
+      createdAt: Number.isFinite(item.createdAt) ? item.createdAt : Date.now(),
+      lapses: Math.max(0, Number(item.lapses) || 0), wrongCount: Math.max(0, Number(item.wrongCount) || 0)
+    };
+    state.reviews.push(record);
+    return record;
+  }
+
+  function addMistake(id, prompt, answer, explanation, type = 'question', rawSkillTag = 'allgemein') {
+    const skillTag = window.DeutschCoachEngine.normalizeSkillTag(rawSkillTag, prompt);
+    const topicTag = window.DeutschCoachEngine.skillLabel(skillTag);
+    const existing = state.mistakes.find((item) => item.id === id);
+    if (existing) {
+      existing.occurrences = Math.max(1, Number(existing.occurrences) || 1) + 1;
+      existing.lastAt = Date.now();
+      existing.skillTag = skillTag;
+      existing.topicTag = topicTag;
+    } else {
+      state.mistakes.push({ id, title: prompt, detail: explanation, type, skillTag, topicTag, occurrences: 1, at: Date.now(), lastAt: Date.now() });
+    }
+    addReview({ id, prompt, answer, explanation, type, skillTag, topicTag, resetSchedule: true });
+    recordSkillResult(skillTag, false);
     saveState();
     renderHome();
   }
 
   function setPage(nextPage) {
+    if (page === 'practice' && nextPage !== 'practice' && typeof window.stopPhase2Timer === 'function') window.stopPhase2Timer();
     page = nextPage;
     ['home', 'diagnostic', 'plan', 'lesson', 'review', 'practice', 'data'].forEach((name) => {
       const section = $(`${name}Page`);
@@ -296,6 +368,7 @@
     if (nextPage === 'plan') renderPlan();
     if (nextPage === 'lesson' && state.lessonSession) renderLesson();
     if (nextPage === 'review') renderReviews();
+    if (nextPage === 'vocabulary' && typeof window.renderAnkiPage === 'function') window.renderAnkiPage();
     if (nextPage === 'practice' && typeof window.renderPhase2 === 'function') window.renderPhase2();
   }
 
@@ -324,6 +397,7 @@
     $('progressText').textContent = placement
       ? `Điểm xuất phát: ${placement.level}. ${placement.advice} · Chuỗi học hiện tại: ${state.streak || 0} ngày.`
       : 'Làm bài kiểm tra đầu vào để hệ thống xây dựng lộ trình.';
+    if (statePersistenceBlocked) $('progressText').textContent = 'CẢNH BÁO BẢO VỆ DỮ LIỆU: ' + stateStorageIssue + ' Ứng dụng đã tạm khóa ghi tiến độ để không ghi đè bản gốc.';
     const resume = state.lessonSession && !state.completed.includes(state.lessonSession.lessonIndex);
     const next = nextLesson();
     $('nextLesson').textContent = resume
@@ -349,10 +423,25 @@
     const incomplete = lessons.map((lesson, index) => ({ lesson, index })).filter(({ index }) => !state.completed.includes(index));
     if (!incomplete.length) return null;
     const placement = state.placement;
-    if (!placement) return incomplete[0].lesson;
-    const track = placementTrack(placement);
+    const diagnosedWeaknesses = window.DeutschCoachEngine.diagnoseWeaknesses(state.skillStats || {}, 5, 2);
+    if (!placement && !diagnosedWeaknesses.length) return incomplete[0].lesson;
+    const track = placementTrack(placement) || { level: 'A1' };
     const domainTopics = {
       vocab: ['Sich vorstellen', 'Zahlen', 'Wortschatz', 'Vokabel', 'Wortbildung'],
+      wortschatz: ['Wortschatz', 'Vokabel', 'Einkaufen', 'Alltag'],
+      artikel: ['Artikel', 'Nomen', 'Possessiv', 'Familie'],
+      plural: ['Plural', 'Nomen', 'Artikel'],
+      kasus: ['Kasus', 'Akkusativ', 'Dativ', 'Genitiv', 'Präposition', 'Possessiv'],
+      negation: ['Negation', 'nicht', 'kein'],
+      verbposition: ['Satzbau', 'Wortstellung', 'Nebensatz', 'Hauptsatz'],
+      verben: ['Verben', 'Konjugation', 'Präsens'],
+      modalverben: ['Modalverben', 'Fähigkeiten', 'Pflichten'],
+      praeposition: ['Präposition', 'Wegbeschreibung', 'Orte'],
+      fragesaetze: ['Fragen', 'Fragesätze', 'Kommunikation'],
+      perfekt: ['Perfekt', 'Vergangenheit', 'Erlebnisse'],
+      lesen: ['Lesen', 'Nachrichten', 'Medien'],
+      hoeren: ['Hören', 'Gespräch', 'Alltag'],
+      schreiben: ['Schreiben', 'E-Mail', 'Texte'],
       verb: ['Verben im Präsens', 'Modalverben', 'Perfekt', 'Zeitformen'],
       article: ['Artikel', 'Nomen', 'Plural', 'der–die–das'],
       plural: ['Artikel', 'Nomen', 'Plural', 'der–die–das'],
@@ -366,7 +455,9 @@
       reading: ['Lesen', 'Nachrichten', 'Medien'],
       listening: ['Hören', 'Alltag', 'Gespräch']
     };
-    const preferredTopics = domainTopics[placement.weakest] || [];
+    const preferredTags = diagnosedWeaknesses.map((item) => item.tag);
+    if (placement?.weakest) preferredTags.push(window.DeutschCoachEngine.normalizeSkillTag(placement.weakest));
+    const preferredTopics = [...new Set(preferredTags.flatMap((tag) => domainTopics[tag] || domainTopics[placement?.weakest] || []))];
     const matchesWeakness = ({ lesson }) => {
       const searchable = [lesson.topic, lesson.title, lesson.goal, ...(lesson.skills || [])].join(' ').toLocaleLowerCase();
       return preferredTopics.some((term) => searchable.includes(term.toLocaleLowerCase()));
@@ -457,10 +548,11 @@
         prompt: question[0],
         answer: question[1][question[2]],
         explanation: question[3],
-        type: 'question', topicTag: String(question[4] || 'grammar').toLowerCase().replace(/[^a-z0-9_-]+/g, '-'), step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now()
+        type: 'question', skillTag: window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar'), topicTag: window.DeutschCoachEngine.skillLabel(window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar')), step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now(), resetSchedule: answer !== question[2]
       });
     });
     const pct = score / diagnostic.length;
+    diagnostic.forEach((question, index) => recordSkillResult(question[4] || 'allgemein', session.answers[index] === question[2]));
     const weakest = Object.entries(domains).sort((a, b) => (a[1].right / a[1].total) - (b[1].right / b[1].total))[0]?.[0] || 'vocab';
     const track = placementTrack({ score });
     const level = track.band;
@@ -591,7 +683,15 @@
       content.innerHTML = `<h3>2. Hội thoại và đọc hiểu</h3><p class="muted small">Dùng nút nghe để luyện nghe câu ngắn. Âm thanh được đọc bằng giọng Đức sẵn có của trình duyệt; chất lượng phụ thuộc thiết bị.</p><div class="wordcard"><h3>Dialog</h3>${dialogue || '<p class="muted">Bài này chưa có hội thoại riêng.</p>'}</div>${reading}`;
       content.querySelectorAll('[data-read-q][data-read-a]').forEach((button) => button.onclick = () => {
         const qi = Number(button.dataset.readQ); if (session.readingAnswers?.[qi] !== undefined) return;
-        session.readingAnswers ||= {}; session.readingAnswers[qi] = Number(button.dataset.readA); saveState(); renderLesson();
+        session.readingAnswers ||= {}; session.readingAnswers[qi] = Number(button.dataset.readA);
+        const rawQuestion = lesson.reading.questions[qi];
+        const expected = Array.isArray(rawQuestion) ? rawQuestion[2] : rawQuestion.answerIndex;
+        const prompt = Array.isArray(rawQuestion) ? rawQuestion[0] : rawQuestion.prompt;
+        const explanation = Array.isArray(rawQuestion) ? rawQuestion[3] : rawQuestion.explanation?.vi || '';
+        const correct = session.readingAnswers[qi] === expected;
+        if (correct) recordSkillResult('lesen', true);
+        else addMistake(`lesson-${session.lessonId}-reading-${qi}`, prompt, Array.isArray(rawQuestion) ? rawQuestion[1][expected] : rawQuestion.options[expected], explanation || 'Hãy tìm câu chứa thông tin trong đoạn đọc.', 'question', 'lesen');
+        saveState(); renderLesson();
       });
     } else if (step === 2) {
       content.innerHTML = '<h3>3. Từ vựng trong ngữ cảnh</h3><p class="muted small">Học danh từ cùng mạo từ và dạng số nhiều. English gloss giúp phân biệt sắc thái; emoji chỉ là dấu gợi nhớ.</p>' + lesson.words.map((word) => {
@@ -626,8 +726,8 @@
     content.querySelectorAll('[data-q][data-a]').forEach((button) => button.onclick = () => {
       const qi = Number(button.dataset.q); if (session.answers[qi] !== undefined) return;
       const ai = Number(button.dataset.a); const question = lesson.quiz[qi]; session.answers[qi] = ai; saveState();
-      if (ai !== question[2]) addMistake(`lesson-${session.lessonIndex}-q-${qi}`, question[0], question[1][question[2]], question[3]);
-      else { state.stats.correct = (state.stats.correct || 0) + 1; saveState(); }
+      if (ai !== question[2]) addMistake(`lesson-${session.lessonIndex}-q-${qi}`, question[0], question[1][question[2]], question[3], 'question', question[4] || lesson.topic || lesson.title);
+      else { recordSkillResult(question[4] || lesson.topic || lesson.title, true); state.stats.correct = (state.stats.correct || 0) + 1; saveState(); }
       renderLesson();
     });
     content.querySelectorAll('[data-q-explain]').forEach((button) => button.onclick = () => {
@@ -638,6 +738,7 @@
 
   function renderSentenceBuild(content, lesson, session) {
     session.buildDrafts ||= {};
+    session.buildChecked ||= {};
     content.innerHTML = '<h3>5. Ghép câu</h3><p class="muted small">Chạm/click từ theo thứ tự để ghép câu, sau đó kiểm tra. Có thể xóa và làm lại.</p>' + (lesson.build || []).map((task, index) => {
       const current = session.buildDrafts[index] || [];
       return `<div class="wordcard"><b>${index + 1}. ${esc(task.prompt)}</b><p class="small muted">${esc(task.vi || '')}</p><div class="build-answer">${esc(current.join(' ')) || '<span class="muted">Chọn các từ bên dưới…</span>'}</div><div class="actions">${task.tokens.map((token, ti) => `<button class="btn small" data-build-token="${index}" data-token-index="${ti}" ${current.length > ti && current[ti] === token ? 'disabled' : ''}>${esc(token)}</button>`).join('')}</div><div class="actions mt-8"><button class="btn" data-build-clear="${index}">Xóa</button><button class="btn primary" data-build-check="${index}">Kiểm tra</button></div><div id="build-feedback-${index}" class="small" aria-live="polite"></div></div>`;
@@ -645,14 +746,17 @@
     content.querySelectorAll('[data-build-token]').forEach((button) => button.onclick = () => {
       const i = Number(button.dataset.buildToken), t = Number(button.dataset.tokenIndex), task = lesson.build[i];
       session.buildDrafts[i] ||= []; if (session.buildDrafts[i].length >= task.tokens.length) return;
-      session.buildDrafts[i].push(task.tokens[t]); saveState(); renderLesson();
+      session.buildDrafts[i].push(task.tokens[t]); delete session.buildChecked[i]; saveState(); renderLesson();
     });
-    content.querySelectorAll('[data-build-clear]').forEach((button) => button.onclick = () => { delete session.buildDrafts[button.dataset.buildClear]; saveState(); renderLesson(); });
+    content.querySelectorAll('[data-build-clear]').forEach((button) => button.onclick = () => { delete session.buildDrafts[button.dataset.buildClear]; delete session.buildChecked[button.dataset.buildClear]; saveState(); renderLesson(); });
     content.querySelectorAll('[data-build-check]').forEach((button) => button.onclick = () => {
       const i = Number(button.dataset.buildCheck), task = lesson.build[i]; const actual = (session.buildDrafts[i] || []).join(' ');
       const expected = task.answer; const ok = normalizedAnswer(actual) === normalizedAnswer(expected);
+      if (session.buildChecked[i] === normalizedAnswer(actual)) return;
+      session.buildChecked[i] = normalizedAnswer(actual);
       $(`build-feedback-${i}`).innerHTML = ok ? '<div class="feedback good">✓ Trật tự từ chính xác.</div>' : `<div class="feedback bad">Chưa đúng. Câu tham khảo: <b>${esc(expected)}</b></div>`;
-      if (!ok) addMistake(`build-${session.lessonSession.lessonIndex}-${i}`, task.prompt, expected, task.vi || 'Kiểm tra lại trật tự từ.', 'writing');
+      if (!ok) addMistake(`build-${session.lessonSession.lessonIndex}-${i}`, task.prompt, expected, task.vi || 'Kiểm tra lại trật tự từ.', 'writing', 'verbposition');
+      else recordSkillResult('verbposition', true);
     });
   }
 
@@ -664,11 +768,14 @@
     content.querySelectorAll('[data-writing-draft]').forEach((input) => input.addEventListener('input', () => { const i=Number(input.dataset.writingDraft); session.writingDrafts[i]=input.value; session.writingChecked[i]=false; saveState(); }));
     content.querySelectorAll('[data-writing-check]').forEach((button) => button.onclick = () => {
       const i=Number(button.dataset.writingCheck), task=tasks[i], value=session.writingDrafts[i] || '';
+      if (session.writingChecked[i]) return;
       const accepted=(task.accepted || [task.model]).some((a)=>normalizedAnswer(a)===normalizedAnswer(value));
       const casing=capitalizationIssues(value,task.model); const ok=accepted && !casing.length; session.writingChecked[i]=true;
       const box=$(`writing-feedback-${i}`);
       box.innerHTML=ok?'<div class="feedback good">✓ Câu khớp đáp án tham khảo và viết hoa đúng.</div>':casing.length?`<div class="feedback bad">Cần viết hoa danh từ: <b>${esc(casing.join(', '))}</b>.</div>`:`<div class="feedback bad">Chưa khớp đáp án tham khảo. Kiểm tra chia động từ, mạo từ và trật tự từ.</div>`;
-      if (!ok) addMistake(`write-${session.lessonSession.lessonIndex}-${i}`,task.prompt,task.model,casing.length?`Cần viết hoa danh từ: ${casing.join(', ')}`:`Đáp án tham khảo: ${task.model}`,'writing');
+      const skillTag = window.DeutschCoachEngine.normalizeSkillTag(task.focus || '', task.prompt || 'writing');
+      if (!ok) addMistake(`write-${session.lessonSession.lessonIndex}-${i}`,task.prompt,task.model,casing.length?`Cần viết hoa danh từ: ${casing.join(', ')}`:`Đáp án tham khảo: ${task.model}`,'writing',skillTag);
+      else recordSkillResult(skillTag, true);
       saveState();
     });
     content.querySelectorAll('[data-writing-model]').forEach((button) => button.onclick = () => {
@@ -734,40 +841,46 @@
   }
 
   function renderReviews() {
-    const allDue = state.reviews.filter(item => item.due <= Date.now()).sort((a,b)=>a.due-b.due);
-    const due = reviewTopicFilter ? allDue.filter(item => String(item.topicTag || item.type || 'general').toLowerCase() === reviewTopicFilter.toLowerCase()) : allDue;
-    const tags = [...new Set(state.reviews.map(item => String(item.topicTag || item.type || 'general')))].sort();
-    $('reviewSummary').textContent = due.length + ' mục đến hạn' + (reviewTopicFilter ? ' · đang lọc: '+reviewTopicFilter : '') + ' · ' + state.reviews.filter(item=>item.type==='vocabulary').length + ' thẻ từ vựng đang theo dõi.';
-    $('reviewItems').innerHTML = (tags.length ? '<div class="actions">'+tags.map(tag=>'<button class="btn small" data-review-filter="'+esc(tag)+'">'+esc(tag)+'</button>').join('')+'</div>' : '') +
+    const engine = window.DeutschCoachEngine;
+    const allDueCount = state.reviews.filter((item) => Number(item.due) <= Date.now() && (!reviewTopicFilter || String(item.skillTag || item.topicTag || item.type || 'allgemein').toLowerCase() === reviewTopicFilter.toLowerCase())).length;
+    const due = engine.selectDueReviews(state.reviews, Date.now(), 20, reviewTopicFilter);
+    const tags = [...new Set(state.reviews.map((item) => String(item.skillTag || item.topicTag || item.type || 'allgemein')))].sort();
+    const labelFor = (tag) => engine.SKILLS[tag]?.label || tag;
+    $('reviewSummary').textContent = due.length + ' mục trong phiên này / ' + allDueCount + ' mục đến hạn' + (reviewTopicFilter ? ' · đang lọc: ' + labelFor(reviewTopicFilter) : '') + ' · ' + state.reviews.filter((item) => item.type === 'vocabulary').length + ' thẻ từ vựng đang theo dõi. Hàng đợi phân bổ xen kẽ theo kỹ năng.';
+    $('reviewItems').innerHTML = (tags.length ? '<div class="actions">' + tags.map((tag) => '<button class="btn small" data-review-filter="' + esc(tag) + '">' + esc(labelFor(tag)) + '</button>').join('') + '</div>' : '') +
       (reviewTopicFilter ? '<button class="btn" id="reviewClearFilter">Bỏ lọc</button>' : '') +
-      (!due.length ? '<div class="notice">'+(reviewTopicFilter?'Nhóm này hiện không có mục đến hạn. Hãy bỏ lọc để xem toàn bộ hàng đợi.':'Hiện không có mục ôn đến hạn.')+'</div>' :
-      due.map(item=>{
-        const pool=[...new Set(state.reviews.filter(r=>r.id!==item.id&&r.answer&&r.type===item.type).map(r=>r.answer))].slice(0,3);
-        const choices=[item.answer||item.detail||'Xem lại ghi chú lỗi cũ.',...pool];
-        let order=reviewAnswerOrders.get(item.id); if(!order||order.length!==choices.length){order=shuffleIndices(choices.length);reviewAnswerOrders.set(item.id,order);}
-        return '<div class="wordcard review-card" data-review-card="'+esc(item.id)+'"><div class="pill">'+esc(item.topicTag||item.type||'Ôn tập')+'</div><h3>'+esc(item.prompt||item.title)+'</h3>'+
-        (choices.length>1?'<div class="review-options">'+order.map((n,i)=>'<button class="option" data-review-choice="'+n+'" data-review-id="'+esc(item.id)+'">'+(i+1)+'. '+esc(choices[n])+'</button>').join('')+'</div>':'')+
-        '<button class="btn" data-reveal-review="'+esc(item.id)+'">Hiện đáp án</button><div class="answer-block" hidden><p><b>'+esc(choices[0])+'</b></p><p class="small">'+esc(item.explanation||'')+'</p><div class="review-actions"><button class="btn primary" data-review-result="remember" data-review-id="'+esc(item.id)+'">Tôi nhớ</button><button class="btn" data-review-result="forgot" data-review-id="'+esc(item.id)+'">Chưa nhớ</button></div></div></div>';
+      (!due.length ? '<div class="notice">' + (reviewTopicFilter ? 'Nhóm này hiện không có mục ôn đến hạn. Hãy bỏ lọc để xem toàn bộ hàng đợi.' : 'Hiện không có mục ôn đến hạn.') + '</div>' :
+      due.map((item) => {
+        const skill = String(item.skillTag || item.topicTag || item.type || 'allgemein');
+        const pool = [...new Set(state.reviews.filter((r) => r.id !== item.id && r.answer && String(r.skillTag || r.topicTag || r.type || 'allgemein') === skill).map((r) => r.answer))].slice(0, 3);
+        const choices = [item.answer || item.detail || 'Xem lại ghi chú lỗi cũ.', ...pool];
+        let order = reviewAnswerOrders.get(item.id);
+        if (!order || order.length !== choices.length) { order = shuffleIndices(choices.length); reviewAnswerOrders.set(item.id, order); }
+        return '<div class="wordcard review-card" data-review-card="' + esc(item.id) + '"><div class="pill">' + esc(labelFor(skill)) + '</div><h3>' + esc(item.prompt || item.title) + '</h3>' +
+          (choices.length > 1 ? '<div class="review-options">' + order.map((n, i) => '<button class="option" data-review-choice="' + n + '" data-review-id="' + esc(item.id) + '">' + (i + 1) + '. ' + esc(choices[n]) + '</button>').join('') + '</div>' : '') +
+          '<button class="btn" data-reveal-review="' + esc(item.id) + '">Hiện đáp án</button><div class="answer-block" hidden><p><b>' + esc(choices[0]) + '</b></p><p class="small">' + esc(item.explanation || '') + '</p><div class="review-actions"><button class="btn primary" data-review-result="remember" data-review-id="' + esc(item.id) + '">Tôi nhớ</button><button class="btn" data-review-result="forgot" data-review-id="' + esc(item.id) + '">Chưa nhớ</button></div></div></div>';
       }).join(''));
-    $('reviewItems').querySelectorAll('[data-review-filter]').forEach(b=>b.onclick=()=>{reviewTopicFilter=b.dataset.reviewFilter;revealedReviews.clear();renderReviews();});
-    if($('reviewClearFilter'))$('reviewClearFilter').onclick=()=>{reviewTopicFilter=null;renderReviews();};
-    $('reviewItems').querySelectorAll('[data-copy-review]').forEach(b=>b.onclick=async()=>{const item=state.reviews.find(r=>r.id===b.dataset.copyReview);if(!item)return;const text='Giải thích câu hỏi tiếng Đức bằng tiếng Việt, nêu quy tắc và ví dụ.\\nCâu hỏi: '+item.prompt+'\\nĐáp án tham khảo: '+item.answer+'\\nGiải thích: '+item.explanation;try{await navigator.clipboard.writeText(text);b.textContent='Đã sao chép';}catch{b.textContent='Không thể sao chép';}});
-    $('reviewItems').querySelectorAll('[data-review-choice]').forEach(b=>b.onclick=()=>{
-      const item=state.reviews.find(r=>r.id===b.dataset.reviewId),card=b.closest('.review-card');
-      const correct=Number(b.dataset.reviewChoice)===0;
-      card.querySelectorAll('[data-review-choice]').forEach(x=>x.disabled=true);
-      b.classList.add(correct?'correct':'wrong');
-      const note=document.createElement('p');note.className='notice small';note.textContent=correct?'Chính xác.':'Chưa đúng. Đáp án chuẩn: '+(item.answer||item.detail||'');card.append(note);
+    $('reviewItems').querySelectorAll('[data-review-filter]').forEach((button) => button.onclick = () => { reviewTopicFilter = button.dataset.reviewFilter; revealedReviews.clear(); renderReviews(); });
+    if ($('reviewClearFilter')) $('reviewClearFilter').onclick = () => { reviewTopicFilter = null; renderReviews(); };
+    $('reviewItems').querySelectorAll('[data-copy-review]').forEach((button) => button.onclick = async () => { const item = state.reviews.find((r) => r.id === button.dataset.copyReview); if (!item) return; const text = 'Giải thích câu hỏi tiếng Đức bằng tiếng Việt, nêu quy tắc và ví dụ.\nCâu hỏi: ' + item.prompt + '\nĐáp án tham khảo: ' + item.answer + '\nGiải thích: ' + item.explanation; try { await navigator.clipboard.writeText(text); button.textContent = 'Đã sao chép'; } catch { button.textContent = 'Không thể sao chép'; } });
+    $('reviewItems').querySelectorAll('[data-review-choice]').forEach((button) => button.onclick = () => {
+      const item = state.reviews.find((r) => r.id === button.dataset.reviewId), card = button.closest('.review-card');
+      if (!item || !card || card.dataset.choiceLocked === 'true') return;
+      const correct = Number(button.dataset.reviewChoice) === 0;
+      card.dataset.choiceLocked = 'true';
+      card.querySelectorAll('[data-review-choice]').forEach((option) => { option.disabled = true; if (Number(option.dataset.reviewChoice) === 0) option.classList.add('correct'); });
+      button.classList.add(correct ? 'correct' : 'wrong');
+      const note = document.createElement('p'); note.className = 'notice small'; note.textContent = correct ? 'Chính xác. Hãy tự đánh giá mức độ ghi nhớ bên dưới.' : 'Chưa đúng. Hãy chọn “Chưa nhớ” để lịch ôn quay về 1 ngày.'; card.append(note);
     });
-    $('reviewItems').querySelectorAll('[data-reveal-review]').forEach(b=>b.onclick=()=>{const box=b.nextElementSibling;box.hidden=false;b.disabled=true;b.textContent='Đã mở đáp án';});
-    $('reviewItems').querySelectorAll('[data-review-result]').forEach(b=>b.onclick=()=>{
-      const item=state.reviews.find(r=>r.id===b.dataset.reviewId);if(!item)return;
-      if(b.dataset.reviewResult==='remember'){item.step=Math.min(3,(Number(item.step)||0)+1);item.due=Date.now()+[1,3,7,14][item.step]*DAY;}
-      else{item.step=0;item.due=Date.now()+DAY;}
-      revealedReviews.delete(item.id);reviewAnswerOrders.delete(item.id);saveState();renderReviews();renderHome();
+    $('reviewItems').querySelectorAll('[data-reveal-review]').forEach((button) => button.onclick = () => { const box = button.nextElementSibling; box.hidden = false; button.disabled = true; button.textContent = 'Đã mở đáp án'; });
+    $('reviewItems').querySelectorAll('[data-review-result]').forEach((button) => button.onclick = () => {
+      const item = state.reviews.find((r) => r.id === button.dataset.reviewId); if (!item) return;
+      const updated = engine.advanceReview(item, button.dataset.reviewResult === 'remember', Date.now());
+      Object.assign(item, updated);
+      revealedReviews.delete(item.id); reviewAnswerOrders.delete(item.id); saveState(); renderReviews(); renderHome();
     });
   }
-  window.setReviewTopicFilter = tag => { reviewTopicFilter=tag||null; setPage('review'); };
+  window.setReviewTopicFilter = (tag) => { reviewTopicFilter = tag || null; setPage('review'); };
 
   function exportData() {
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
@@ -850,30 +963,46 @@
     $('exportBtn2').onclick = exportData;
     $('importBtn').onclick = () => $('importFile').click();
     $('importFile').onchange = async (event) => {
+      const file = event.target.files?.[0];
+      if (!file) return;
       try {
-        const file = event.target.files?.[0];
-        if (!file) return;
         const imported = JSON.parse(await file.text());
-        if (!imported || typeof imported !== 'object' || Array.isArray(imported) || !Array.isArray(imported.completed) || !Array.isArray(imported.reviews)) throw new Error('Invalid file');
-        state = { ...structuredClone(defaultState), ...imported };
-        state.version = 8;
-        state.schemaVersion = 8;
-        state.phase2 = imported.phase2 && typeof imported.phase2 === 'object' ? imported.phase2 : { reading: null, writing: [] };
-        state.stats = { ...defaultState.stats, ...(imported.stats || {}) };
-        state.completed = Array.isArray(imported.completed) ? imported.completed : [];
-        state.mistakes = Array.isArray(imported.mistakes) ? imported.mistakes : [];
-        state.reviews = Array.isArray(imported.reviews) ? imported.reviews.map((item) => ({ ...item, topicTag: item.topicTag || item.type || 'legacy', prompt: item.prompt || item.title || 'Ôn tập', answer: item.answer || item.detail || '', explanation: item.explanation || item.detail || '', type: item.type || 'legacy', step: Number.isFinite(item.step) ? item.step : 0, due: Number.isFinite(item.due) ? item.due : Date.now() })) : [];
-        state.lessonSession = imported.lessonSession ? { ...imported.lessonSession, step: migrateLessonStep(imported.lessonSession.step || 0, Number(imported.version || 4)), readingAnswers: imported.lessonSession.readingAnswers || {}, buildDrafts: imported.lessonSession.buildDrafts || {}, writingDrafts: imported.lessonSession.writingDrafts || (imported.lessonSession.writeDraft ? [imported.lessonSession.writeDraft] : []), writingChecked: imported.lessonSession.writingChecked || [] } : (Number.isInteger(imported.activeLesson) ? { lessonIndex: imported.activeLesson, step: migrateLessonStep(imported.activeStep || 0, Number(imported.version || 4)), answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: [] } : null);
-        state.diagnosticSession = imported.diagnosticSession || null;
-        state.studyDays = Array.isArray(imported.studyDays) ? imported.studyDays : [];
-        saveState();
+        const validation = dataSafety.validateBackup(imported);
+        if (!validation.ok) throw new Error(validation.reason);
+        const candidate = { ...structuredClone(defaultState), ...imported };
+        candidate.version = 8;
+        candidate.schemaVersion = 8;
+        candidate.phase2 = imported.phase2 && typeof imported.phase2 === 'object' ? imported.phase2 : { reading: null, writing: [] };
+        candidate.stats = imported.stats && typeof imported.stats === 'object' ? { ...defaultState.stats, ...imported.stats } : { ...defaultState.stats };
+        candidate.skillStats = imported.skillStats && typeof imported.skillStats === 'object' ? imported.skillStats : {};
+        candidate.completed = imported.completed;
+        candidate.mistakes = Array.isArray(imported.mistakes) ? imported.mistakes : [];
+        candidate.reviews = imported.reviews.map((item) => ({
+          ...item, topicTag: item.topicTag || item.skillTag || item.type || 'legacy',
+          skillTag: item.skillTag || window.DeutschCoachEngine.normalizeSkillTag(item.topicTag || item.type || 'allgemein'),
+          prompt: item.prompt || item.title || 'Ôn tập', answer: item.answer || item.detail || '',
+          explanation: item.explanation || item.detail || '', type: item.type || 'legacy',
+          step: Number.isFinite(item.step) ? Math.max(0, Math.min(3, item.step)) : 0,
+          due: Number.isFinite(item.due) ? item.due : Date.now()
+        }));
+        candidate.lessonSession = imported.lessonSession ? { ...imported.lessonSession, step: migrateLessonStep(imported.lessonSession.step || 0, Number(imported.version || imported.schemaVersion || 4)), readingAnswers: imported.lessonSession.readingAnswers || {}, buildDrafts: imported.lessonSession.buildDrafts || {}, writingDrafts: imported.lessonSession.writingDrafts || (imported.lessonSession.writeDraft ? [imported.lessonSession.writeDraft] : []), writingChecked: imported.lessonSession.writingChecked || [] } : (Number.isInteger(imported.activeLesson) ? { lessonIndex: imported.activeLesson, step: migrateLessonStep(imported.activeStep || 0, Number(imported.version || imported.schemaVersion || 4)), answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: [] } : null);
+        candidate.diagnosticSession = imported.diagnosticSession && typeof imported.diagnosticSession === 'object' ? imported.diagnosticSession : null;
+        candidate.studyDays = Array.isArray(imported.studyDays) ? imported.studyDays : [];
+        const writeResult = dataSafety.writeJSON(localStorage, storageKey(), candidate);
+        if (!writeResult.ok) throw new Error('Trình duyệt không thể ghi bản sao lưu (có thể hết dung lượng).');
+        state = candidate;
+        statePersistenceBlocked = false;
+        stateStorageIssue = '';
         renderHome();
         setPage('home');
+        $('progressText').textContent = 'Đã nhập bản sao lưu hợp lệ. Dữ liệu tiến độ đã được ghi thành công.';
+        event.target.value = '';
       } catch (error) {
-        $('progressText').textContent = 'File JSON không hợp lệ hoặc rỗng; dữ liệu hiện tại được giữ nguyên. Hãy chọn một bản sao lưu JSON hợp lệ.';
-        $('importFile').value = '';
+        $('progressText').textContent = 'Không nhập được: ' + (error?.message || 'JSON không hợp lệ') + '. Dữ liệu hiện tại được giữ nguyên.';
+        event.target.value = '';
       }
     };
+
     $('resetBtn').onclick = () => {
       if (confirm('Bước 1/2: Bạn đã xuất JSON sao lưu chưa? Nếu chưa, hãy hủy và xuất dữ liệu trước.')) {
         if (!confirm('Bước 2/2: Xác nhận xóa toàn bộ tiến độ của hồ sơ hiện tại? Thao tác này không thể hoàn tác.')) return;
@@ -911,7 +1040,7 @@
     document.addEventListener('keydown', (event) => {
       if (!['1', '2', '3', '4'].includes(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
       const target = event.target;
-      if (target && ['INPUT', 'TEXTAREA'].includes(target.tagName)) return;
+      if (target && (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName) || target.isContentEditable)) return;
       if (page === 'diagnostic' && state.diagnosticSession?.active) {
         const buttons = [...$('diagArea').querySelectorAll('[data-i]:not(:disabled)')].filter((button) => button.dataset.i !== '-1');
         buttons[Number(event.key) - 1]?.click();
@@ -962,9 +1091,16 @@
     saveState();
   }
 
-  window.DeutschCoach = { getState: () => state, saveState: () => saveState() };
+  window.DeutschCoach = {
+    getState: () => state,
+    saveState: () => saveState(),
+    addReview: (item) => { const record = addReview(item); saveState(); return record; },
+    addMistake,
+    recordSkillResult: (tag, correct) => { recordSkillResult(tag, correct); saveState(); },
+    getWeaknesses: () => window.DeutschCoachEngine.diagnoseWeaknesses(state.skillStats || {}, 5, 2)
+  };
 
-  if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+  if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch(() => {});
 
   async function init() {
     const load = (file) => fetch(file).then((response) => { if (!response.ok) throw new Error(file); return response.json(); });
@@ -979,16 +1115,25 @@
     lessons = [...legacy, ...batchData.flat()].map(normalizeLesson);
     const ids = lessons.map((lesson) => lesson.id);
     if (new Set(ids).size !== ids.length) throw new Error('Trùng lesson id giữa các batch dữ liệu.');
-    reconcileStableLessonIds();
     const totalQuiz = lessons.reduce((sum, lesson) => sum + (lesson.quiz || []).length, 0);
     const availableExplanations = Object.keys(explanations).length;
     if (!diagnostic.length || !lessons.length || availableExplanations < totalQuiz) {
       throw new Error(`Thiếu dữ liệu: ${diagnostic.length} câu đầu vào, ${lessons.length} bài, ${availableExplanations}/${totalQuiz} lời giải thích.`);
     }
+    reconcileStableLessonIds();
     bindEvents();
     saveState();
     document.documentElement.dataset.theme = state.theme === 'light' ? 'light' : '';
     $('themeBtn').textContent = state.theme === 'dark' ? '☀' : '☾';
+    if (statePersistenceBlocked) {
+      const warning = document.createElement('div'); warning.className = 'notice danger';
+      warning.textContent = 'BẢO VỆ DỮ LIỆU: ' + stateStorageIssue + ' Ứng dụng không tự tạo hoặc ghi đè tiến độ rỗng. Hãy sao lưu/kiểm tra dữ liệu trước khi tiếp tục.';
+      $('app').prepend(warning);
+    }
+    if (profileRegistryIssue) {
+      const warning = document.createElement('div'); warning.className = 'notice'; warning.textContent = profileRegistryIssue;
+      $('app').prepend(warning);
+    }
     if (state.diagnosticSession?.active) { page = 'diagnostic'; setPage('diagnostic'); }
     else if (state.lessonSession && !state.completed.includes(state.lessonSession.lessonIndex)) { page = 'home'; renderHome(); }
     else renderHome();

@@ -92,7 +92,7 @@
     "data/lessons-expanded-batch2.json"
   ],
   "lessonSchema": "data/schema/lesson-v2.schema.json",
-  "storageSchemaVersion": 7,
+  "storageSchemaVersion": 8,
   "stableLessonIdentity": {
     "field": "id",
     "appendOnlyLegacyOrder": true,

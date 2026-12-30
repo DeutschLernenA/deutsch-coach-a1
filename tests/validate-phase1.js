@@ -125,8 +125,8 @@ assert.match(js, /lessonBatches/);
 assert.match(js, /normalizeLesson/);
 assert.match(js, /reconcileStableLessonIds/);
 assert.match(js, /migrateLessonStep/);
-assert.match(js, /const intervals = \[1, 3, 7, 14\]/);
-assert.match(js, /item\.due = Date\.now\(\) \+ DAY/);
+assert.match(read('study-engine.js'), /REVIEW_INTERVALS = Object\.freeze\(\[1, 3, 7, 14\]\)/);
+assert.match(js, /existing\.due = Date\.now\(\) \+ DAY/);
 assert.match(js, /data-reveal-review/);
 assert.match(js, /capitalizationIssues/);
 assert.match(js, /data-explain="en"/);
@@ -184,7 +184,7 @@ assert.match(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0]
 
 assert.match(html, /id="startA0"/);
 assert.match(js, /startA0/);
-assert.match(js, /Sao chép câu hỏi để hỏi AI/);
+assert.match(html, /Sao chép câu hỏi/);
 
 assert.match(html, /data-page="practice"/);
 assert.match(html, /id="p2Reading"/);
@@ -196,10 +196,11 @@ assert.match(js, /state\.phase2/);
 assert.match(js, /renderPhase2/);
 
 assert.match(js, /schemaVersion: 8/);
-assert.match(js, /topicTag: item.topicTag \|\| item.type \|\| 'general'/);
+assert.match(js, /const topicTag = item.topicTag \|\| engine.skillLabel\(skillTag\)/);
 assert.match(js, /Bước 1\/2/);
 assert.match(js, /Bước 2\/2/);
-assert.match(js, /File JSON không hợp lệ hoặc rỗng/);
+assert.match(js, /dataSafety\.validateBackup\(imported\)/);
+assert.match(js, /Dữ liệu hiện tại được giữ nguyên/);
 assert.match(js, /serviceWorker\.register/);
 assert.match(read('phase2.js'), /value="25"/);
 assert.match(read('phase2.js'), /p2CopyContext/);

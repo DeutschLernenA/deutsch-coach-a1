@@ -23,6 +23,18 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Verify JavaScript and learning data
+        run: |
+          node --check app.js
+          node --check phase2.js
+          node --check data-safety.js
+          node --check study-engine.js
+          node --check anki.js
+          node tests/quality.test.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

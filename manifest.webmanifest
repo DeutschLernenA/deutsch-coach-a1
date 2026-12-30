@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Deutsch Coach – Gia sư tiếng Đức",
+  "short_name": "Deutsch Coach",
+  "description": "Tự học tiếng Đức A1–C1 bằng tiếng Việt, có hỗ trợ tiếng Anh và học offline.",
+  "lang": "vi-VN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080f1c",
+  "theme_color": "#182b45",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

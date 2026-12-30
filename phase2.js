@@ -17,6 +17,7 @@ const persist=()=>window.DeutschCoach&&window.DeutschCoach.saveState();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const count=s=>(String(s).trim().match(/\S+/g)||[]).length;
 function ensure(){const s=get();if(!s)return null;s.phase2=s.phase2&&typeof s.phase2==='object'?s.phase2:{reading:null,writing:[]};if(!Array.isArray(s.phase2.writing))s.phase2.writing=[];return s;}
+function coach(){return window.DeutschCoach||null;}
 function remain(x){return Math.max(0,x.duration-(Date.now()-x.started));}
 function renderReading(){
  const s=ensure(),host=$('p2Reading');if(!s||!host)return;
@@ -29,7 +30,17 @@ function renderReading(){
  const p=passages.find(v=>v.id===x.id)||passages[0];
  host.innerHTML='<div class="row"><b>'+esc(p.title)+'</b><span class="p2-timer" id="p2Timer"></span></div><p class="reading-text">'+esc(p.text)+'</p><details><summary>Bản dịch tiếng Việt</summary><p>'+esc(p.vi)+'</p></details>'+p.q.map((q,i)=>'<div class="p2-question"><b>'+(i+1)+'. '+esc(q[0])+'</b>'+q[1].map((v,j)=>'<label><input type="radio" name="p2q'+i+'" value="'+j+'" '+(x.answers[i]===j?'checked':'')+'> '+esc(v)+'</label>').join('')+'</div>').join('')+'<p class="small muted">Hết giờ không khóa bài. Bạn vẫn có thể nộp bài.</p><button class="btn primary" id="p2Submit">Nộp bài đọc</button>';
  host.querySelectorAll('input[type=radio]').forEach(el=>el.onchange=()=>{x.answers[Number(el.name.slice(3))]=Number(el.value);persist();});
- $('p2Submit').onclick=()=>{x.score=p.q.reduce((n,q,i)=>n+(x.answers[i]===q[2]?1:0),0);x.total=p.q.length;x.done=true;x.finished=Date.now();s.mistakes=Array.isArray(s.mistakes)?s.mistakes:[];p.q.forEach((q,i)=>{if(x.answers[i]!==undefined&&x.answers[i]!==q[2])s.mistakes.push({id:'p2-'+p.id+'-'+i+'-'+Date.now(),title:q[0],detail:'Đáp án đúng: '+q[1][q[2]],domain:'reading',at:Date.now()});});persist();renderReading();renderDiagnosis();};
+  $('p2Submit').onclick=()=>{
+   if(x.done)return;
+   x.score=p.q.reduce((n,q,i)=>n+(x.answers[i]===q[2]?1:0),0);x.total=p.q.length;x.done=true;x.finished=Date.now();
+   const c=coach();
+   p.q.forEach((q,i)=>{
+    if(x.answers[i]===undefined)return;
+    if(x.answers[i]===q[2])c?.recordSkillResult?.('lesen',true);
+    else c?.addMistake?.('p2-'+p.id+'-'+i,q[0],q[1][q[2]],'Đáp án đúng được tìm trực tiếp trong đoạn đọc. Hãy xác định câu chứa thông tin và phân biệt chi tiết gây nhiễu.','question','lesen');
+   });
+   persist();renderReading();renderDiagnosis();
+  };
  if(timer)clearInterval(timer);
  const tick=()=>{const el=$('p2Timer');if(!el)return;const ms=remain(x);el.textContent=ms===0?'Hết giờ':String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms%60000/1000)).padStart(2,'0');};
  tick();timer=setInterval(tick,1000);
@@ -44,15 +55,27 @@ function renderWriting(){
  $('p2Save').onclick=()=>{const text=$('p2Draft').value.trim(),rubricIds=[...host.querySelectorAll('[data-rubric]:checked')].map(el=>el.dataset.rubric);s.phase2.writing[0]={promptIndex:Number($('p2Prompt').value),text,wordCount:count(text),rubric:rubricIds,savedAt:Date.now(),topicTag:'writing:short-a1'};persist();$('p2Result').textContent='Đã lưu: '+count(text)+' từ · '+rubricIds.length*2+'/10 điểm tự chấm. Đây không phải điểm do hệ thống tự đánh giá.';};$('p2CopyContext').onclick=async()=>{const text='1. TopicTag: writing:short-a1\\n2. Đề bài: '+prompts[Number($('p2Prompt').value)][1]+'\\n3. Bản nháp: '+$('p2Draft').value+'\\n4. Rubric tự chấm: '+[...host.querySelectorAll('[data-rubric]:checked')].map(x=>x.dataset.rubric).join(', ')+'\\n5. Hãy phản hồi đúng 5 dòng bằng tiếng Việt: lỗi chính, quy tắc, cách sửa, câu mẫu A1, bài tập tương tự.';try{await navigator.clipboard.writeText(text);$('p2Result').textContent='Đã sao chép ngữ cảnh 5 dòng.';}catch{$('p2Result').textContent=text;}};
 }
 function renderDiagnosis(){
- const s=ensure(),host=$('p2Diagnosis');if(!s||!host)return;
- const records=[...(s.mistakes||[]),...(s.reviews||[])],counts=new Map();
- records.forEach(r=>{const tag=String(r.topicTag||r.domain||r.type||r.tag||'general').trim();counts.set(tag,(counts.get(tag)||0)+1);});
- const groups=[...counts.entries()].map(([tag,count])=>({tag,count})).sort((a,b)=>b.count-a.count);
- if(records.length<3||!groups.length){host.innerHTML='<div class="notice">Chưa đủ dữ liệu để xác định nhóm điểm yếu (cần tối thiểu 3 bản ghi). Hiện có '+records.length+'. Hãy tiếp tục luyện tập.</div>';return;}
- host.innerHTML='<p class="small muted">Nhóm xếp theo số lần ghi nhận; chỉ mở ôn riêng khi nhóm có ít nhất 2 bản ghi.</p>'+
- groups.map((g,i)=>'<div class="wordcard"><div class="row"><b>'+(i+1)+'. '+esc(g.tag)+'</b><b>'+g.count+'</b></div><div class="p2-meter"><i style="width:'+Math.round(g.count/Math.max(...groups.map(v=>v.count))*100)+'%"></i></div><button class="btn primary" data-weakness-tag="'+esc(g.tag)+'" '+(g.count<2?'disabled':'')+'>Ôn riêng cụm này</button></div>').join('')+
- (groups.every(g=>g.count<2)?'<div class="notice">Chưa nhóm nào đạt ngưỡng 2 lần ghi nhận. Tiếp tục luyện tập để mở lọc ôn riêng.</div>':'');
+ const host=$('p2Diagnosis'),c=coach();if(!host)return;
+ const groups=c?.getWeaknesses?.()||[];
+ const stats=c?.getState?.()?.skillStats||{};
+ const attempts=Object.values(stats).reduce((n,x)=>n+(Number(x?.attempts)||0),0);
+ if(!groups.length){host.innerHTML='<div class="notice">Chưa đủ dữ liệu để kết luận. Hệ thống chỉ hiển thị điểm yếu khi một kỹ năng có ít nhất 5 lượt trả lời và tối thiểu 2 lần sai. Hiện có '+attempts+' lượt được ghi nhận.</div>';return;}
+ host.innerHTML='<p class="small muted">Ba nhóm có tỷ lệ sai cao nhất trong các kỹ năng đủ dữ liệu (tối thiểu 5 lượt và 2 lần sai). Bản ghi ôn tập không bị đếm trùng với lỗi gốc.</p>'+
+ groups.map((g,i)=>'<div class="wordcard"><div class="row"><b>'+(i+1)+'. '+esc(g.label)+'</b><b>'+Math.round(g.rate*100)+'% sai</b></div><div class="p2-meter"><i style="width:'+Math.round(g.rate*100)+'%"></i></div><p class="small muted">'+g.incorrect+' lỗi / '+g.attempts+' lượt trả lời</p><button class="btn primary" data-weakness-tag="'+esc(g.tag)+'">Ôn riêng cụm này</button></div>').join('')+
+ '<button class="btn" id="p2ClearWeakness">Bỏ lọc ôn tập</button>';
  host.querySelectorAll('[data-weakness-tag]').forEach(b=>b.onclick=()=>{if(window.setReviewTopicFilter)window.setReviewTopicFilter(b.dataset.weaknessTag);});
+ $('p2ClearWeakness').onclick=()=>{if(window.setReviewTopicFilter)window.setReviewTopicFilter(null);};
 }
-window.renderPhase2=()=>{if(timer)clearInterval(timer);renderReading();renderWriting();renderDiagnosis();};
+window.stopPhase2Timer=()=>{if(timer){clearInterval(timer);timer=null;}};
+window.renderPhase2=()=>{window.stopPhase2Timer();renderReading();renderWriting();renderDiagnosis();};
+
+document.addEventListener('keydown',event=>{
+ if(!['1','2','3'].includes(event.key)||event.altKey||event.ctrlKey||event.metaKey)return;
+ const target=event.target;if(target&&(['INPUT','TEXTAREA','SELECT'].includes(target.tagName)||target.isContentEditable))return;
+ const page=document.getElementById('practicePage');if(!page||page.classList.contains('hide'))return;
+ const host=document.getElementById('p2Reading');if(!host)return;
+ const groups=[...host.querySelectorAll('.p2-question')];
+ const first=groups.find(group=>!group.querySelector('input:checked'));if(!first)return;
+ const option=first.querySelectorAll('input[type="radio"]')[Number(event.key)-1];if(option){event.preventDefault();option.click();}
+});
 })();
