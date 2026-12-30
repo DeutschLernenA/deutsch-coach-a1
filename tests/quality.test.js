@@ -173,7 +173,7 @@ function testIntegrationFiles() {
   }
   assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
   assert.ok(html.includes('rel="manifest"') && html.includes('assets/icon.svg'), 'index phải liên kết PWA manifest và icon.');
-  assert.ok(manifest.includes('standalone') && manifest.includes('icon-512.png'));
+  assert.ok(manifest.includes('standalone') && manifest.includes('assets/icon.svg'));
   assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
   assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
   assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
