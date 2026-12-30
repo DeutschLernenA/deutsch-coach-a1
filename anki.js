@@ -425,6 +425,7 @@
             (answered && index === chosen && chosen !== question.answerIndex ? '<span class="vocab-option-mark">✕</span>' : '') +
           '</button>';
         }).join('') + '</div>' +
+        (!answered ? '<button class="vocab-dont-know" id="vocabDontKnow" type="button">? Không biết đáp án</button>' : '') +
         (answered ? renderQuizFeedback(question, chosen) : '<p class="vocab-question-hint">Chọn một đáp án. Phản hồi và giải thích sẽ xuất hiện ngay sau lựa chọn của bạn.</p>') +
         (answered ? '<button class="btn primary vocab-next-question" id="vocabQuestionNext">Câu tiếp theo →</button>' : '') +
       '</div>';
