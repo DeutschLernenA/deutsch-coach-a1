@@ -954,7 +954,7 @@
 
   window.DeutschCoach = { getState: () => state, saveState: () => saveState() };
 
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
+  if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
   async function init() {
     const load = (file) => fetch(file).then((response) => { if (!response.ok) throw new Error(file); return response.json(); });
