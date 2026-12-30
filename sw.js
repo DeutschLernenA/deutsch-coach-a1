@@ -1,4 +1,4 @@
-const CACHE = 'deutsch-coach-a1-v4-vocabulary-studio';
+const CACHE = 'deutsch-coach-a1-v5-vocabulary-tab-fix';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
   './assets/icon.svg',
