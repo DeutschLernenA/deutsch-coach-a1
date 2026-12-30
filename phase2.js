@@ -45,14 +45,14 @@ function renderWriting(){
 }
 function renderDiagnosis(){
  const s=ensure(),host=$('p2Diagnosis');if(!s||!host)return;
- const records=[...(s.mistakes||[]),...(s.reviews||[])],groups=[
- ['Ngữ pháp / cấu trúc câu',r=>/grammar|syntax|verb|article|case|preposition|modal|past|ngữ pháp|động từ|mạo từ/i.test(String(r.domain||r.type||r.tag||''))],
- ['Từ vựng',r=>/vocab|word|từ vựng/i.test(String(r.domain||r.type||r.tag||''))],
- ['Đọc hiểu',r=>/reading|lesen|đọc hiểu/i.test(String(r.domain||r.type||r.tag||''))]
- ];
- const counts=groups.map(([label,test])=>({label,count:records.filter(test).length})).sort((a,b)=>b.count-a.count),tagged=counts.reduce((n,x)=>n+x.count,0);
- if(tagged<3){host.innerHTML='<div class="notice">Chưa đủ dữ liệu để kết luận 3 điểm yếu đáng tin cậy. Có '+records.length+' bản ghi lỗi/ôn tập, nhưng chỉ '+tagged+' bản ghi phân loại được. Hãy tiếp tục luyện tập; chẩn đoán sẽ cập nhật khi dữ liệu tăng.</div>';return;}
- host.innerHTML='<p class="small muted">'+tagged+'/'+records.length+' bản ghi được phân loại. Đây là số lần xuất hiện trong lịch sử, không phải tỷ lệ năng lực tuyệt đối.</p>'+counts.slice(0,3).map((x,i)=>'<div class="wordcard"><div class="row"><b>'+(i+1)+'. '+x.label+'</b><b>'+x.count+'</b></div><div class="p2-meter"><i style="width:'+Math.round(x.count/Math.max(...counts.map(v=>v.count))*100)+'%"></i></div></div>').join('');
+ const records=[...(s.mistakes||[]),...(s.reviews||[])],counts=new Map();
+ records.forEach(r=>{const tag=String(r.topicTag||r.domain||r.type||r.tag||'general').trim();counts.set(tag,(counts.get(tag)||0)+1);});
+ const groups=[...counts.entries()].map(([tag,count])=>({tag,count})).sort((a,b)=>b.count-a.count);
+ if(records.length<3||!groups.length){host.innerHTML='<div class="notice">Chưa đủ dữ liệu để xác định nhóm điểm yếu (cần tối thiểu 3 bản ghi). Hiện có '+records.length+'. Hãy tiếp tục luyện tập.</div>';return;}
+ host.innerHTML='<p class="small muted">Nhóm xếp theo số lần ghi nhận; chỉ mở ôn riêng khi nhóm có ít nhất 2 bản ghi.</p>'+
+ groups.map((g,i)=>'<div class="wordcard"><div class="row"><b>'+(i+1)+'. '+esc(g.tag)+'</b><b>'+g.count+'</b></div><div class="p2-meter"><i style="width:'+Math.round(g.count/Math.max(...groups.map(v=>v.count))*100)+'%"></i></div><button class="btn primary" data-weakness-tag="'+esc(g.tag)+'" '+(g.count<2?'disabled':'')+'>Ôn riêng cụm này</button></div>').join('')+
+ (groups.every(g=>g.count<2)?'<div class="notice">Chưa nhóm nào đạt ngưỡng 2 lần ghi nhận. Tiếp tục luyện tập để mở lọc ôn riêng.</div>':'');
+ host.querySelectorAll('[data-weakness-tag]').forEach(b=>b.onclick=()=>{if(window.setReviewTopicFilter)window.setReviewTopicFilter(b.dataset.weaknessTag);});
 }
 window.renderPhase2=()=>{if(timer)clearInterval(timer);renderReading();renderWriting();renderDiagnosis();};
 })();
