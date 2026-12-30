@@ -41,7 +41,7 @@ function testCurriculumAndContent() {
   assert.ok(Object.keys(explanations).length >= quizCount, 'Mỗi câu quiz phải có giải thích tương ứng.');
   assert.equal(manifest.storageSchemaVersion, 8, 'Manifest phải khớp schemaVersion 8 của ứng dụng.');
   assert.equal(pwaManifest.display, 'standalone', 'PWA manifest phải ở chế độ standalone.');
-  assert.deepEqual(pwaManifest.icons.map((icon) => icon.sizes).sort(), ['192x192', '512x512'].sort());
+  assert.deepEqual(pwaManifest.icons.map((icon) => icon.sizes).sort(), ['any']);
   assert.equal(manifest.lessonBatches.length, 2, 'Manifest phải khai báo đủ hai batch bài học.');
   assert.ok(lessons.every((lesson) => lesson.quiz && lesson.quiz.length >= 8), 'Mỗi mô-đun phải có đủ câu hỏi luyện tập.');
 
@@ -172,12 +172,12 @@ function testIntegrationFiles() {
     assert.ok(html.includes(`src="${script}"`), `index.html thiếu ${script}.`);
   }
   assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
-  assert.ok(html.includes('rel="manifest"') && html.includes('assets/icon-192.png'), 'index phải liên kết PWA manifest và icon.');
+  assert.ok(html.includes('rel="manifest"') && html.includes('assets/icon.svg'), 'index phải liên kết PWA manifest và icon.');
   assert.ok(manifest.includes('standalone') && manifest.includes('icon-512.png'));
   assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
   assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
   assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
-  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon-192.png', 'assets/icon-512.png', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/data-anki-a1.json', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
+  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon-192.png', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/data-anki-a1.json', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
     assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
   }
   assert.ok(sw.includes('deutsch-coach-a1-v2-anki'), 'Service Worker phải đổi cache version.');
