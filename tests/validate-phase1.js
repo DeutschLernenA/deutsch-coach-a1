@@ -196,10 +196,11 @@ assert.match(js, /state\.phase2/);
 assert.match(js, /renderPhase2/);
 
 assert.match(js, /schemaVersion: 8/);
-assert.match(js, /topicTag: item.topicTag \|\| item.type \|\| 'general'/);
+assert.match(js, /const topicTag = item.topicTag \|\| engine.skillLabel\(skillTag\)/);
 assert.match(js, /Bước 1\/2/);
 assert.match(js, /Bước 2\/2/);
-assert.match(js, /dataSafety\.validateBackup\(imported\)/);\nassert.match(js, /Dữ liệu hiện tại được giữ nguyên/);
+assert.match(js, /dataSafety\.validateBackup\(imported\)/);
+assert.match(js, /Dữ liệu hiện tại được giữ nguyên/);
 assert.match(js, /serviceWorker\.register/);
 assert.match(read('phase2.js'), /value="25"/);
 assert.match(read('phase2.js'), /p2CopyContext/);
