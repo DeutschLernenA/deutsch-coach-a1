@@ -1,0 +1,30 @@
+name: Deutsch Coach quality checks
+
+on:
+  pull_request:
+    branches: ["main"]
+  push:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check phase2.js
+          node --check data-safety.js
+          node --check study-engine.js
+          node --check anki.js
+      - name: Run application quality suite
+        run: node tests/quality.test.js
