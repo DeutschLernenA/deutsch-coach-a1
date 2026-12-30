@@ -265,7 +265,7 @@
 
   function setPage(nextPage) {
     page = nextPage;
-    ['home', 'diagnostic', 'plan', 'lesson', 'review', 'data'].forEach((name) => {
+    ['home', 'diagnostic', 'plan', 'lesson', 'review', 'practice', 'data'].forEach((name) => {
       const section = $(`${name}Page`);
       if (section) section.classList.toggle('hide', name !== nextPage);
     });
