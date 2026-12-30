@@ -2,6 +2,12 @@
   'use strict';
 
   const STORAGE_KEY = 'deutschCoach90';
+  const PROFILE_KEY = 'deutschCoachProfileV1';
+  function loadProfile() {
+    try { return JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null') || { id: (crypto.randomUUID ? crypto.randomUUID() : `local-${Date.now()}-${Math.random().toString(36).slice(2)}`), name: '' }; }
+    catch { return { id: `local-${Date.now()}`, name: '' }; }
+  }
+  let learnerProfile = loadProfile();
   const DAY = 86_400_000;
   const $ = (id) => document.getElementById(id);
   const defaultState = {
@@ -266,6 +272,12 @@
 
   function renderHome() {
     const placement = state.placement;
+    const greeting = $('welcomeGreeting');
+    const nameInput = $('profileName');
+    const identity = $('profileIdentity');
+    if (greeting) greeting.textContent = learnerProfile.name ? `Chào mừng trở lại, ${learnerProfile.name}!` : 'Chào mừng bạn đến với Deutsch Coach!';
+    if (nameInput && document.activeElement !== nameInput) nameInput.value = learnerProfile.name || '';
+    if (identity) identity.textContent = `Mã hồ sơ trên trình duyệt này: ${learnerProfile.id}`;
     const studyCount = (state.studyDays || []).length;
     $('levelPill').textContent = placement ? `Ước lượng ${placement.level} · ${placement.score}/${diagnostic.length}` : 'Chưa kiểm tra đầu vào';
     $('dayStat').textContent = `${studyCount}/90`;
@@ -652,6 +664,13 @@
   }
 
   function bindEvents() {
+    $('saveProfile').onclick = () => {
+      const name = $('profileName').value.trim();
+      if (!name) { $('profileName').focus(); $('profileIdentity').textContent = 'Vui lòng nhập tên muốn sử dụng.'; return; }
+      learnerProfile.name = name.slice(0, 60);
+      localStorage.setItem(PROFILE_KEY, JSON.stringify(learnerProfile));
+      renderHome();
+    };
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
     $('startDiag').onclick = () => startDiagnostic(false);
     $('startNext').onclick = () => {
