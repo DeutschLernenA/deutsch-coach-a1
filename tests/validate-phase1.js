@@ -19,7 +19,12 @@ const manifest = json('data/content-manifest.json');
 const lessonSchema = json('data/schema/lesson-v2.schema.json');
 const batch2 = json('data/lessons-expanded-batch2.json');
 
-assert.match(js, /const STORAGE_KEY = 'deutschCoach90'/);
+assert.match(js, /deutschCoachProgressV2:/);
+assert.match(js, /PROFILES_KEY/);
+assert.match(js, /switchProfile/);
+assert.match(html, /id="vocabStat"/);
+assert.match(html, /Số ngày học/);
+assert.doesNotMatch(html, /0\/90/);
 assert.match(html, /href="styles\.css"/);
 assert.match(html, /src="app\.js" defer/);
 assert.doesNotMatch(html, /<style[\s>]/i);
