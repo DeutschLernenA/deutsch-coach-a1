@@ -548,7 +548,7 @@
         prompt: question[0],
         answer: question[1][question[2]],
         explanation: question[3],
-        type: 'question', skillTag: window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar'), topicTag: window.DeutschCoachEngine.skillLabel(window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar')), step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now()
+        type: 'question', skillTag: window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar'), topicTag: window.DeutschCoachEngine.skillLabel(window.DeutschCoachEngine.normalizeSkillTag(question[4] || 'grammar')), step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now(), resetSchedule: answer !== question[2]
       });
     });
     const pct = score / diagnostic.length;
@@ -738,6 +738,7 @@
 
   function renderSentenceBuild(content, lesson, session) {
     session.buildDrafts ||= {};
+    session.buildChecked ||= {};
     content.innerHTML = '<h3>5. Ghép câu</h3><p class="muted small">Chạm/click từ theo thứ tự để ghép câu, sau đó kiểm tra. Có thể xóa và làm lại.</p>' + (lesson.build || []).map((task, index) => {
       const current = session.buildDrafts[index] || [];
       return `<div class="wordcard"><b>${index + 1}. ${esc(task.prompt)}</b><p class="small muted">${esc(task.vi || '')}</p><div class="build-answer">${esc(current.join(' ')) || '<span class="muted">Chọn các từ bên dưới…</span>'}</div><div class="actions">${task.tokens.map((token, ti) => `<button class="btn small" data-build-token="${index}" data-token-index="${ti}" ${current.length > ti && current[ti] === token ? 'disabled' : ''}>${esc(token)}</button>`).join('')}</div><div class="actions mt-8"><button class="btn" data-build-clear="${index}">Xóa</button><button class="btn primary" data-build-check="${index}">Kiểm tra</button></div><div id="build-feedback-${index}" class="small" aria-live="polite"></div></div>`;
@@ -745,12 +746,14 @@
     content.querySelectorAll('[data-build-token]').forEach((button) => button.onclick = () => {
       const i = Number(button.dataset.buildToken), t = Number(button.dataset.tokenIndex), task = lesson.build[i];
       session.buildDrafts[i] ||= []; if (session.buildDrafts[i].length >= task.tokens.length) return;
-      session.buildDrafts[i].push(task.tokens[t]); saveState(); renderLesson();
+      session.buildDrafts[i].push(task.tokens[t]); delete session.buildChecked[i]; saveState(); renderLesson();
     });
-    content.querySelectorAll('[data-build-clear]').forEach((button) => button.onclick = () => { delete session.buildDrafts[button.dataset.buildClear]; saveState(); renderLesson(); });
+    content.querySelectorAll('[data-build-clear]').forEach((button) => button.onclick = () => { delete session.buildDrafts[button.dataset.buildClear]; delete session.buildChecked[button.dataset.buildClear]; saveState(); renderLesson(); });
     content.querySelectorAll('[data-build-check]').forEach((button) => button.onclick = () => {
       const i = Number(button.dataset.buildCheck), task = lesson.build[i]; const actual = (session.buildDrafts[i] || []).join(' ');
       const expected = task.answer; const ok = normalizedAnswer(actual) === normalizedAnswer(expected);
+      if (session.buildChecked[i] === normalizedAnswer(actual)) return;
+      session.buildChecked[i] = normalizedAnswer(actual);
       $(`build-feedback-${i}`).innerHTML = ok ? '<div class="feedback good">✓ Trật tự từ chính xác.</div>' : `<div class="feedback bad">Chưa đúng. Câu tham khảo: <b>${esc(expected)}</b></div>`;
       if (!ok) addMistake(`build-${session.lessonSession.lessonIndex}-${i}`, task.prompt, expected, task.vi || 'Kiểm tra lại trật tự từ.', 'writing', 'verbposition');
       else recordSkillResult('verbposition', true);
@@ -765,11 +768,14 @@
     content.querySelectorAll('[data-writing-draft]').forEach((input) => input.addEventListener('input', () => { const i=Number(input.dataset.writingDraft); session.writingDrafts[i]=input.value; session.writingChecked[i]=false; saveState(); }));
     content.querySelectorAll('[data-writing-check]').forEach((button) => button.onclick = () => {
       const i=Number(button.dataset.writingCheck), task=tasks[i], value=session.writingDrafts[i] || '';
+      if (session.writingChecked[i]) return;
       const accepted=(task.accepted || [task.model]).some((a)=>normalizedAnswer(a)===normalizedAnswer(value));
       const casing=capitalizationIssues(value,task.model); const ok=accepted && !casing.length; session.writingChecked[i]=true;
       const box=$(`writing-feedback-${i}`);
       box.innerHTML=ok?'<div class="feedback good">✓ Câu khớp đáp án tham khảo và viết hoa đúng.</div>':casing.length?`<div class="feedback bad">Cần viết hoa danh từ: <b>${esc(casing.join(', '))}</b>.</div>`:`<div class="feedback bad">Chưa khớp đáp án tham khảo. Kiểm tra chia động từ, mạo từ và trật tự từ.</div>`;
-      if (!ok) addMistake(`write-${session.lessonSession.lessonIndex}-${i}`,task.prompt,task.model,casing.length?`Cần viết hoa danh từ: ${casing.join(', ')}`:`Đáp án tham khảo: ${task.model}`,'writing');
+      const skillTag = window.DeutschCoachEngine.normalizeSkillTag(task.focus || '', task.prompt || 'writing');
+      if (!ok) addMistake(`write-${session.lessonSession.lessonIndex}-${i}`,task.prompt,task.model,casing.length?`Cần viết hoa danh từ: ${casing.join(', ')}`:`Đáp án tham khảo: ${task.model}`,'writing',skillTag);
+      else recordSkillResult(skillTag, true);
       saveState();
     });
     content.querySelectorAll('[data-writing-model]').forEach((button) => button.onclick = () => {
