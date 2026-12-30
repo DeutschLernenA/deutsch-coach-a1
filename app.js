@@ -788,7 +788,7 @@
       patterns: (raw.patterns || []).map((p) => [p.de, p.vi, p.explanation?.vi || '', p.explanation?.en || '']),
       words: (raw.vocabulary || []).map((v) => [v.article || v.pos || '', v.word || '', v.plural || '', v.translation?.vi || '', v.translation?.en || '', v.emoji || '']),
       dialogue: (raw.dialogue || []).map((d) => ({speaker:d.speaker || '', de:d.de || '', vi:d.vi || '', en:d.en || ''})),
-      reading: raw.reading ? {...raw.reading, translation: typeof raw.reading.translation === 'string' ? raw.reading.translation : (raw.reading.translation?.vi || '')} : null,
+      reading: raw.reading ? {...raw.reading, translation: typeof raw.reading.translation === 'string' ? raw.reading.translation : (raw.reading.translation?.vi || ''), questions: (raw.reading.questions || []).map((q) => Array.isArray(q) ? q : [q.prompt, q.options, q.answerIndex, q.explanation?.vi || ''])} : null,
       quiz: (raw.quiz || []).map((q) => Array.isArray(q) ? q : [q.prompt, q.options, q.answerIndex, q.explanation?.vi || '', q.category || 'grammar']),
       build: (raw.build || []).map((b) => Array.isArray(b) ? b : b),
       writing: (raw.writing || []).map((w) => ({...w, prompt:w.prompt, model:w.model, accepted:w.accepted || [w.model], focus:w.focus || w.explanation?.vi || ''}))
