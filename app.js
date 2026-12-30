@@ -15,9 +15,9 @@
     const activeRead = dataSafety.readJSON(localStorage, PROFILE_KEY);
     if (activeRead.status === 'ok' && activeRead.value && typeof activeRead.value.id === 'string' && activeRead.value.id) return activeRead.value;
     if (activeRead.status === 'invalid' || activeRead.status === 'unavailable') console.warn('Không đọc được hồ sơ đang chọn; không ghi đè dữ liệu gốc.', activeRead.error);
-    const existing = profileRegistryIssue ? null : (profiles.find(profile => profile && typeof profile.id === 'string' && profile.name === 'Quang') || profiles.find(profile => profile && typeof profile.id === 'string' && profile.id));
+    const existing = profileRegistryIssue ? null : profiles.find(profile => profile && typeof profile.id === 'string' && profile.id);
     if (existing) {
-      if (!profileRegistryIssue) dataSafety.writeJSON(localStorage, PROFILE_KEY, existing);
+      if (activeRead.status === 'missing' && !profileRegistryIssue) dataSafety.writeJSON(localStorage, PROFILE_KEY, existing);
       return existing;
     }
     return { id: newProfileId(), name: '' };
