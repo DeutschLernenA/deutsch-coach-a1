@@ -103,5 +103,26 @@
     "format": "CEFR-topic-sequence",
     "uniqueness": "all lesson ids must be unique across legacy lessons and every manifest batch; CI and runtime both reject duplicates",
     "userIsolation": "progress is stored per browser profile; lesson ids identify shared curriculum records, not users"
+  },
+  "vocabularyDataset": {
+    "sourceFile": "german-frequency-deck-v2.1(1).apkg",
+    "sourceSha256": "9d537e6ed9e386311edde4f88ae362a59aadbcd644d05effbe620135fe1d720e",
+    "notes": 5009,
+    "cardRecords": 10018,
+    "entriesByLevel": {
+      "A1": 655,
+      "A2": 590,
+      "B1": 1826,
+      "B2+": 1938
+    },
+    "entriesWithEnglishMeaning": 5007,
+    "entriesWithoutVietnameseMeaning": 5009,
+    "nouns": 2436,
+    "missingOrAmbiguousPlural": 254,
+    "articleGenderConflicts": 13,
+    "sameLemmaCollisionGroups": 21,
+    "exactDuplicateGroups": 0,
+    "b2PlusUnsplit": true,
+    "delivery": "six gzip/base64 static chunks; all levels visible by default"
   }
 }
