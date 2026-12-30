@@ -30,7 +30,7 @@ assert.equal(expanded.length, 18);
 assert.equal(roadmap.length, 7);
 assert.equal(Object.keys(curriculum.levels).join(','), 'A1,A2,B1,B2,C1');
 assert.deepEqual(Object.fromEntries(Object.entries(curriculum.levels).map(([k,v])=>[k,v.bai.length])), {A1:18,A2:10,B1:10,B2:10,C1:8});
-assert.equal(manifest.completeLessonIds.length, 18);
+assert.equal(manifest.completeLessonIds.length, 45);
 assert.equal(manifest.schemaVersion, 2);
 assert.deepEqual(manifest.lessonBatches, ['data/lessons-expanded-batch1.json', 'data/lessons-expanded-batch2.json']);
 assert.equal(batch2.length, 27);
