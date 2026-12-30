@@ -23,6 +23,21 @@
   const hasGermanWord = (entry) => Boolean(engine()?.wordOf(entry));
   const hasEnglishMeaning = (entry) => engine()?.meaningsOf(entry).length > 0;
   const entryId = (entry) => String(entry?.ankiNoteId ?? '');
+  const VI_GLOSS = Object.freeze({
+    'to be':'là, ở, thì','to have':'có','to come':'đến, tới','to go':'đi','to do':'làm','to make':'làm, tạo ra',
+    'to say':'nói','to speak':'nói','to talk':'trò chuyện','to see':'nhìn thấy','to look':'nhìn','to watch':'xem',
+    'to hear':'nghe thấy','to listen':'lắng nghe','to know':'biết','to think':'nghĩ','to want':'muốn','to need':'cần',
+    'to like':'thích','to love':'yêu, yêu thích','to work':'làm việc','to live':'sống','to eat':'ăn','to drink':'uống',
+    'to read':'đọc','to write':'viết','to learn':'học','to study':'học, nghiên cứu','to ask':'hỏi','to answer':'trả lời',
+    'to take':'lấy, mang','to give':'đưa, cho','to get':'nhận, lấy, trở nên','to find':'tìm thấy','to put':'đặt, để',
+    'to bring':'mang, đem','to buy':'mua','to sell':'bán','to pay':'trả tiền','to wait':'chờ, đợi','to stay':'ở lại',
+    'to leave':'rời đi','to start':'bắt đầu','to begin':'bắt đầu','to finish':'hoàn thành, kết thúc','to open':'mở',
+    'to close':'đóng','to help':'giúp đỡ','to play':'chơi','to drive':'lái xe','to travel':'du lịch, đi lại',
+    'to call':'gọi','to meet':'gặp','to remember':'nhớ','to forget':'quên','to understand':'hiểu','to use':'sử dụng',
+    'to show':'cho thấy','to try':'thử, cố gắng','to become':'trở thành, trở nên','to feel':'cảm thấy','to sleep':'ngủ',
+    'to wake up':'thức dậy','to sit':'ngồi','to stand':'đứng','to walk':'đi bộ','to run':'chạy','to arrive':'đến nơi',
+    'to return':'quay lại, trở về','to happen':'xảy ra','to mean':'có nghĩa là','to believe':'tin, tin tưởng'
+  });
 
   async function loadDataset() {
     if (dataset) return dataset;
@@ -196,6 +211,8 @@
     if (details.level) parts.push('<div class="vocab-fact"><span>CEFR</span><b>' + esc(details.level) + '</b></div>');
     let html = '<div class="vocab-facts">' + parts.join('') + '</div>';
     if (details.conjugationForms.length) {
+      const ich = details.conjugationForms.find((form) => form.person.toLowerCase() === 'ich');
+      if (ich) html += '<div class="vocab-verb-note"><b>Ghi nhớ:</b> „' + esc(ich.form) + '“ là dạng Präsens dùng với chủ ngữ „ich“ của động từ „' + esc(details.word) + '“.</div>';
       html += '<div class="vocab-conjugation"><h4>Chia động từ · Präsens</h4><div class="vocab-forms">' +
         details.conjugationForms.map((form) =>
           '<div class="vocab-form"><span>' + esc(form.person) + '</span><b>' + esc(form.form) + '</b></div>'
@@ -217,6 +234,8 @@
 
   function renderCardExplanation(entry, feedback = false) {
     const details = engine().explanationOf(entry);
+    const vietnameseGloss = VI_GLOSS[details.primaryMeaning.toLocaleLowerCase()] || '';
+    const vietnameseHtml = vietnameseGloss ? '<div class="vocab-meaning-vietnamese"><span>Gợi nghĩa tiếng Việt</span><b>' + esc(vietnameseGloss) + '</b></div>' : '';
     const meaningHtml = details.meanings.length
       ? '<div class="vocab-meaning-list">' + details.meanings.map((meaning, index) =>
           '<div class="vocab-meaning"><span class="vocab-meaning-index">' + (index + 1) + '</span><div><b>' + esc(meaning.text) + '</b>' +
@@ -227,7 +246,7 @@
       '<div class="vocab-answer-heading"><span>ĐÁP ÁN & GIẢI THÍCH</span><span class="pill">' + esc(details.level) + '</span></div>' +
       '<h3 class="vocab-answer-word">' + esc(details.word) + '</h3>' +
       (details.ipa ? '<div class="vocab-answer-ipa">/' + esc(details.ipa) + '/</div>' : '') +
-      '<h4>Nghĩa của từ</h4>' + meaningHtml +
+      '<h4>Nghĩa của từ</h4>' + meaningHtml + vietnameseHtml +
       renderGrammar(details, entry) +
       renderExamples(details) +
       '<p class="vocab-source-note">Nghĩa và ví dụ tiếng Anh được giữ từ bộ Anki gốc. Phần nào nguồn không cung cấp sẽ không được tự suy đoán.</p>' +
