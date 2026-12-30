@@ -120,7 +120,7 @@ assert.equal(diagnostic.filter(q => q[4] === 'listening' && q[5]).length, 2);
 assert.equal(legacy[10].words.filter((word) => word[1] === 'Bahnhof').length, 1);
 assert.doesNotMatch(JSON.stringify(lessons), /sở hữu cách giống cái/);
 assert.doesNotMatch(JSON.stringify(lessons), /"—"/);
-assert.match(js, /version: 7/);
+assert.match(js, /version: 8/);
 assert.match(js, /lessonBatches/);
 assert.match(js, /normalizeLesson/);
 assert.match(js, /reconcileStableLessonIds/);
