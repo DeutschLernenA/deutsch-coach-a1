@@ -311,17 +311,50 @@
     $('startNext').textContent = resume ? 'Tiếp tục bài đang học →' : 'Bắt đầu bài tiếp theo →';
   }
 
+  function placementTrack(placement) {
+    if (!placement) return null;
+    const pct = placement.score / diagnostic.length;
+    if (pct < 0.28) return { level: 'A0', band: 'Nền tảng A0', description: 'Cần xây nền từ vựng, cấu trúc câu và giao tiếp thiết yếu.' };
+    if (pct < 0.50) return { level: 'A1', band: 'A1 củng cố', description: 'Đã có một phần nền tảng; cần vá lỗ hổng A1 trước khi tăng độ khó.' };
+    if (pct < 0.70) return { level: 'A2', band: 'A2 chuyển tiếp', description: 'Có thể học theo tình huống A2, đồng thời ôn có mục tiêu các điểm A1 còn yếu.' };
+    if (pct < 0.86) return { level: 'B1', band: 'B1 phát triển', description: 'Có nền tảng khá; ưu tiên diễn đạt, đọc hiểu và ngữ pháp ở mức B1.' };
+    return { level: 'B2', band: 'B2 nâng cao', description: 'Kết quả cho thấy nền tảng vững; có thể bắt đầu B2 nhưng cần xác nhận thêm bằng bài đánh giá chuyên sâu.' };
+  }
+
   function nextLesson() {
     if (!lessons.length) return null;
     const incomplete = lessons.map((lesson, index) => ({ lesson, index })).filter(({ index }) => !state.completed.includes(index));
     if (!incomplete.length) return null;
-    const skillByDomain = { vocab: 'vocabulary', verb: 'grammar', article: 'grammar', plural: 'grammar', question: 'grammar', case: 'grammar', preposition: 'grammar', time: 'grammar', past: 'grammar', modal: 'grammar', syntax: 'grammar', reading: 'reading', listening: 'listening' };
-    const prioritySkill = skillByDomain[state.placement?.weakest];
-    if (prioritySkill) {
-      const targeted = incomplete.find(({ lesson }) => (lesson.skills || []).includes(prioritySkill));
-      if (targeted) return targeted.lesson;
-    }
-    return incomplete[0].lesson;
+    const placement = state.placement;
+    if (!placement) return incomplete[0].lesson;
+    const track = placementTrack(placement);
+    const domainTopics = {
+      vocab: ['Sich vorstellen', 'Zahlen', 'Wortschatz', 'Vokabel', 'Wortbildung'],
+      verb: ['Verben im Präsens', 'Modalverben', 'Perfekt', 'Zeitformen'],
+      article: ['Artikel', 'Nomen', 'Plural'],
+      plural: ['Artikel', 'Nomen', 'Plural'],
+      question: ['Fragen', 'Fragesätze', 'Kommunikation'],
+      case: ['Kasus', 'Akkusativ', 'Dativ', 'Präposition', 'Possessiv'],
+      preposition: ['Präposition', 'Wegbeschreibung', 'Orte'],
+      time: ['Uhrzeit', 'Termine', 'Zeit'],
+      past: ['Perfekt', 'Vergangenheit', 'Erlebnisse'],
+      modal: ['Modalverben', 'Fähigkeiten', 'Pflichten'],
+      syntax: ['Satzbau', 'Nebensatz', 'Wortstellung'],
+      reading: ['Lesen', 'Nachrichten', 'Medien'],
+      listening: ['Hören', 'Alltag', 'Gespräch']
+    };
+    const weak = placement.weakest;
+    const preferredTopics = domainTopics[weak] || [];
+    const candidates = incomplete.filter(({ lesson }) => {
+      const level = String(lesson.level || '').replace('+', '');
+      return level === track.level || (track.level === 'A0' && level === 'A1');
+    });
+    const pool = candidates.length ? candidates : incomplete;
+    const targeted = pool.find(({ lesson }) => {
+      const text = [lesson.topic, lesson.title, lesson.goal].join(' ').toLocaleLowerCase();
+      return preferredTopics.some((term) => text.includes(term.toLocaleLowerCase()));
+    });
+    return (targeted || pool[0]).lesson;
   }
 
   function startDiagnostic(resume = false) {
@@ -397,10 +430,12 @@
       });
     });
     const pct = score / diagnostic.length;
-    const level = pct < 0.30 ? 'A0' : pct < 0.55 ? 'A0+' : pct < 0.78 ? 'A1 nền tảng' : 'A1 sơ bộ';
     const weakest = Object.entries(domains).sort((a, b) => (a[1].right / a[1].total) - (b[1].right / b[1].total))[0]?.[0] || 'vocab';
-    const advice = `Ưu tiên củng cố nhóm ${weakest}; học lại phần nền trước khi tăng tốc.`;
-    state.placement = { score, level, domains, weakest, advice, known, unknown: diagnostic.length - known, confidence: known / diagnostic.length, at: Date.now() };
+    const track = placementTrack({ score });
+    const level = track.band;
+    const weakestRate = domains[weakest].right / domains[weakest].total;
+    const advice = `Lộ trình ${track.band}: ${track.description} Nhóm cần ưu tiên: ${weakest} (${domains[weakest].right}/${domains[weakest].total} đúng). Bài tiếp theo sẽ được chọn theo trình độ và điểm yếu này, không bắt buộc đi tuần tự từ bài chào hỏi.`;
+    state.placement = { score, level, recommendedLevel: track.level, track: track.band, domains, weakest, weakestRate, advice, known, unknown: diagnostic.length - known, confidence: known / diagnostic.length, at: Date.now() };
     state.startedAt ||= Date.now();
     state.diag = { answers: { ...session.answers }, at: Date.now() };
     state.diagnosticSession.active = false;
