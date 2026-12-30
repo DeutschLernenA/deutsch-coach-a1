@@ -131,6 +131,10 @@
     }
   }
 
+  // Persist the active learner's exact lesson/diagnostic state when the tab is hidden or closed.
+  window.addEventListener('pagehide', saveState);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') saveState(); });
+
   function localDateKey(date = new Date()) {
     const y = date.getFullYear();
     const m = String(date.getMonth() + 1).padStart(2, '0');
@@ -331,8 +335,8 @@
     const domainTopics = {
       vocab: ['Sich vorstellen', 'Zahlen', 'Wortschatz', 'Vokabel', 'Wortbildung'],
       verb: ['Verben im Präsens', 'Modalverben', 'Perfekt', 'Zeitformen'],
-      article: ['Artikel', 'Nomen', 'Plural'],
-      plural: ['Artikel', 'Nomen', 'Plural'],
+      article: ['Artikel', 'Nomen', 'Plural', 'der–die–das'],
+      plural: ['Artikel', 'Nomen', 'Plural', 'der–die–das'],
       question: ['Fragen', 'Fragesätze', 'Kommunikation'],
       case: ['Kasus', 'Akkusativ', 'Dativ', 'Präposition', 'Possessiv'],
       preposition: ['Präposition', 'Wegbeschreibung', 'Orte'],
@@ -343,18 +347,26 @@
       reading: ['Lesen', 'Nachrichten', 'Medien'],
       listening: ['Hören', 'Alltag', 'Gespräch']
     };
-    const weak = placement.weakest;
-    const preferredTopics = domainTopics[weak] || [];
-    const candidates = incomplete.filter(({ lesson }) => {
-      const level = String(lesson.level || '').replace('+', '');
-      return level === track.level || (track.level === 'A0' && level === 'A1');
-    });
-    const pool = candidates.length ? candidates : incomplete;
-    const targeted = pool.find(({ lesson }) => {
-      const text = [lesson.topic, lesson.title, lesson.goal].join(' ').toLocaleLowerCase();
-      return preferredTopics.some((term) => text.includes(term.toLocaleLowerCase()));
-    });
-    return (targeted || pool[0]).lesson;
+    const preferredTopics = domainTopics[placement.weakest] || [];
+    const matchesWeakness = ({ lesson }) => {
+      const searchable = [lesson.topic, lesson.title, lesson.goal, ...(lesson.skills || [])].join(' ').toLocaleLowerCase();
+      return preferredTopics.some((term) => searchable.includes(term.toLocaleLowerCase()));
+    };
+    // A diagnosed weak foundation topic outranks the nominal CEFR band. This avoids sending
+    // learners to a generic first lesson or skipping the exact A1 gap just because their total score is high.
+    const weakCandidates = incomplete.filter(matchesWeakness);
+    if (weakCandidates.length) {
+      const atOrBelowPlacement = weakCandidates.filter(({ lesson }) => {
+        const rank = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 }[String(lesson.level || '').replace('+', '')] || 1;
+        const target = { A0: 1, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 }[track.level] || 1;
+        return rank <= target;
+      });
+      return (atOrBelowPlacement[0] || weakCandidates[0]).lesson;
+    }
+    const rank = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };
+    const target = rank[track.level] || 1;
+    const candidates = incomplete.filter(({ lesson }) => (rank[String(lesson.level || '').replace('+', '')] || 1) <= target + 1);
+    return (candidates[0] || incomplete[0]).lesson;
   }
 
   function startDiagnostic(resume = false) {
