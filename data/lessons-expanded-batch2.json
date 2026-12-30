@@ -18,8 +18,8 @@
     "patterns": [
       {
         "de": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins.",
-        "vi": "Ví dụ trọng tâm: Liebe Frau Müller, ich schreibe Ihnen wegen des Termins.",
-        "en": "Core example: Liebe Frau Müller, ich schreibe Ihnen wegen des Termins.",
+        "vi": "Kính gửi bà Müller, tôi viết thư cho bà về cuộc hẹn.",
+        "en": "Dear Ms Müller, I am writing to you about the appointment.",
         "explanation": {
           "vi": "Lời chào, lời kết; câu hỏi và thông tin cá nhân. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Lời chào, lời kết; câu hỏi và thông tin cá nhân. Observe finite-verb placement and how the clause elements are connected."
@@ -27,8 +27,8 @@
       },
       {
         "de": "Könnten Sie mir bitte antworten?",
-        "vi": "Ví dụ thứ hai: Könnten Sie mir bitte antworten?",
-        "en": "Second example: Könnten Sie mir bitte antworten?",
+        "vi": "Bà có thể vui lòng trả lời tôi không?",
+        "en": "Could you please reply to me?",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -36,8 +36,8 @@
       },
       {
         "de": "Mit freundlichen Grüßen, Minh Nguyen.",
-        "vi": "Ví dụ vận dụng: Mit freundlichen Grüßen, Minh Nguyen.",
-        "en": "Applied example: Mit freundlichen Grüßen, Minh Nguyen.",
+        "vi": "Trân trọng, Minh Nguyen.",
+        "en": "Kind regards, Minh Nguyen.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -206,40 +206,40 @@
       {
         "speaker": "A",
         "de": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins.",
-        "vi": "Tin nhắn và biểu mẫu – câu mẫu 1.",
-        "en": "Tin nhắn và biểu mẫu – model sentence 1."
+        "vi": "Kính gửi bà Müller, tôi viết thư cho bà về cuộc hẹn.",
+        "en": "Dear Ms Müller, I am writing to you about the appointment."
       },
       {
         "speaker": "B",
         "de": "Könnten Sie mir bitte antworten?",
-        "vi": "Tin nhắn và biểu mẫu – câu mẫu 2.",
-        "en": "Tin nhắn và biểu mẫu – model sentence 2."
+        "vi": "Bà có thể vui lòng trả lời tôi không?",
+        "en": "Could you please reply to me?"
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Mit freundlichen Grüßen, Minh Nguyen.",
-        "vi": "Tin nhắn và biểu mẫu – câu mẫu 3.",
-        "en": "Tin nhắn và biểu mẫu – model sentence 3."
+        "vi": "Trân trọng, Minh Nguyen.",
+        "en": "Kind regards, Minh Nguyen."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Nachrichten und Formulare – Lesetext",
-      "text": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. Könnten Sie mir bitte antworten? Mit freundlichen Grüßen, Minh Nguyen. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. Könnten Sie mir bitte antworten? Mit freundlichen Grüßen, Minh Nguyen.",
       "translation": {
-        "vi": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. Könnten Sie mir bitte antworten? Mit freundlichen Grüßen, Minh Nguyen. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. Könnten Sie mir bitte antworten? Mit freundlichen Grüßen, Minh Nguyen. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Kính gửi bà Müller, tôi viết thư cho bà về cuộc hẹn. Bà có thể vui lòng trả lời tôi không? Trân trọng, Minh Nguyen.",
+        "en": "Dear Ms Müller, I am writing to you about the appointment. Could you please reply to me? Kind regards, Minh Nguyen."
       },
       "questions": [
         {
@@ -498,8 +498,8 @@
     "patterns": [
       {
         "de": "Ich bleibe zu Hause, weil ich krank bin.",
-        "vi": "Ví dụ trọng tâm: Ich bleibe zu Hause, weil ich krank bin.",
-        "en": "Core example: Ich bleibe zu Hause, weil ich krank bin.",
+        "vi": "Tôi ở nhà vì tôi bị ốm.",
+        "en": "I am staying at home because I am ill.",
         "explanation": {
           "vi": "weil và dass; động từ về cuối mệnh đề phụ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: weil và dass; động từ về cuối mệnh đề phụ. Observe finite-verb placement and how the clause elements are connected."
@@ -507,8 +507,8 @@
       },
       {
         "de": "Ich glaube, dass der Zug heute später kommt.",
-        "vi": "Ví dụ thứ hai: Ich glaube, dass der Zug heute später kommt.",
-        "en": "Second example: Ich glaube, dass der Zug heute später kommt.",
+        "vi": "Tôi nghĩ rằng hôm nay tàu đến muộn hơn.",
+        "en": "I think that the train will arrive later today.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -516,8 +516,8 @@
       },
       {
         "de": "Weil es regnet, nehmen wir ein Taxi.",
-        "vi": "Ví dụ vận dụng: Weil es regnet, nehmen wir ein Taxi.",
-        "en": "Applied example: Weil es regnet, nehmen wir ein Taxi.",
+        "vi": "Vì trời mưa nên chúng tôi đi taxi.",
+        "en": "Because it is raining, we are taking a taxi.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -686,40 +686,40 @@
       {
         "speaker": "A",
         "de": "Ich bleibe zu Hause, weil ich krank bin.",
-        "vi": "Nêu lý do – câu mẫu 1.",
-        "en": "Nêu lý do – model sentence 1."
+        "vi": "Tôi ở nhà vì tôi bị ốm.",
+        "en": "I am staying at home because I am ill."
       },
       {
         "speaker": "B",
         "de": "Ich glaube, dass der Zug heute später kommt.",
-        "vi": "Nêu lý do – câu mẫu 2.",
-        "en": "Nêu lý do – model sentence 2."
+        "vi": "Tôi nghĩ rằng hôm nay tàu đến muộn hơn.",
+        "en": "I think that the train will arrive later today."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Weil es regnet, nehmen wir ein Taxi.",
-        "vi": "Nêu lý do – câu mẫu 3.",
-        "en": "Nêu lý do – model sentence 3."
+        "vi": "Vì trời mưa nên chúng tôi đi taxi.",
+        "en": "Because it is raining, we are taking a taxi."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Gründe – Lesetext",
-      "text": "Ich bleibe zu Hause, weil ich krank bin. Ich glaube, dass der Zug heute später kommt. Weil es regnet, nehmen wir ein Taxi. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Ich bleibe zu Hause, weil ich krank bin. Ich glaube, dass der Zug heute später kommt. Weil es regnet, nehmen wir ein Taxi.",
       "translation": {
-        "vi": "Ich bleibe zu Hause, weil ich krank bin. Ich glaube, dass der Zug heute später kommt. Weil es regnet, nehmen wir ein Taxi. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Ich bleibe zu Hause, weil ich krank bin. Ich glaube, dass der Zug heute später kommt. Weil es regnet, nehmen wir ein Taxi. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tôi ở nhà vì tôi bị ốm. Tôi nghĩ rằng hôm nay tàu đến muộn hơn. Vì trời mưa nên chúng tôi đi taxi.",
+        "en": "I am staying at home because I am ill. I think that the train will arrive later today. Because it is raining, we are taking a taxi."
       },
       "questions": [
         {
@@ -982,8 +982,8 @@
     "patterns": [
       {
         "de": "Der Zug ist schneller als der Bus.",
-        "vi": "Ví dụ trọng tâm: Der Zug ist schneller als der Bus.",
-        "en": "Core example: Der Zug ist schneller als der Bus.",
+        "vi": "Tàu nhanh hơn xe buýt.",
+        "en": "The train is faster than the bus.",
         "explanation": {
           "vi": "Komparativ, Superlativ và als/am. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Komparativ, Superlativ và als/am. Observe finite-verb placement and how the clause elements are connected."
@@ -991,8 +991,8 @@
       },
       {
         "de": "Dieses Zimmer ist am hellsten.",
-        "vi": "Ví dụ thứ hai: Dieses Zimmer ist am hellsten.",
-        "en": "Second example: Dieses Zimmer ist am hellsten.",
+        "vi": "Căn phòng này sáng nhất.",
+        "en": "This room is the brightest.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -1000,8 +1000,8 @@
       },
       {
         "de": "Meine neue Wohnung ist größer als die alte.",
-        "vi": "Ví dụ vận dụng: Meine neue Wohnung ist größer als die alte.",
-        "en": "Applied example: Meine neue Wohnung ist größer als die alte.",
+        "vi": "Căn hộ mới của tôi lớn hơn căn hộ cũ.",
+        "en": "My new apartment is bigger than the old one.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -1170,40 +1170,40 @@
       {
         "speaker": "A",
         "de": "Der Zug ist schneller als der Bus.",
-        "vi": "So sánh – câu mẫu 1.",
-        "en": "So sánh – model sentence 1."
+        "vi": "Tàu nhanh hơn xe buýt.",
+        "en": "The train is faster than the bus."
       },
       {
         "speaker": "B",
         "de": "Dieses Zimmer ist am hellsten.",
-        "vi": "So sánh – câu mẫu 2.",
-        "en": "So sánh – model sentence 2."
+        "vi": "Căn phòng này sáng nhất.",
+        "en": "This room is the brightest."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Meine neue Wohnung ist größer als die alte.",
-        "vi": "So sánh – câu mẫu 3.",
-        "en": "So sánh – model sentence 3."
+        "vi": "Căn hộ mới của tôi lớn hơn căn hộ cũ.",
+        "en": "My new apartment is bigger than the old one."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Vergleichen – Lesetext",
-      "text": "Der Zug ist schneller als der Bus. Dieses Zimmer ist am hellsten. Meine neue Wohnung ist größer als die alte. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Der Zug ist schneller als der Bus. Dieses Zimmer ist am hellsten. Meine neue Wohnung ist größer als die alte.",
       "translation": {
-        "vi": "Der Zug ist schneller als der Bus. Dieses Zimmer ist am hellsten. Meine neue Wohnung ist größer als die alte. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Der Zug ist schneller als der Bus. Dieses Zimmer ist am hellsten. Meine neue Wohnung ist größer als die alte. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tàu nhanh hơn xe buýt. Căn phòng này sáng nhất. Căn hộ mới của tôi lớn hơn căn hộ cũ.",
+        "en": "The train is faster than the bus. This room is the brightest. My new apartment is bigger than the old one."
       },
       "questions": [
         {
@@ -1463,8 +1463,8 @@
     "patterns": [
       {
         "de": "Ich freue mich auf den Urlaub.",
-        "vi": "Ví dụ trọng tâm: Ich freue mich auf den Urlaub.",
-        "en": "Core example: Ich freue mich auf den Urlaub.",
+        "vi": "Tôi mong chờ kỳ nghỉ.",
+        "en": "I am looking forward to the holiday.",
         "explanation": {
           "vi": "Động từ phản thân; sich freuen, sich ärgern, sich fühlen. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Động từ phản thân; sich freuen, sich ärgern, sich fühlen. Observe finite-verb placement and how the clause elements are connected."
@@ -1472,8 +1472,8 @@
       },
       {
         "de": "Sie ärgert sich über den Lärm.",
-        "vi": "Ví dụ thứ hai: Sie ärgert sich über den Lärm.",
-        "en": "Second example: Sie ärgert sich über den Lärm.",
+        "vi": "Cô ấy bực mình vì tiếng ồn.",
+        "en": "She is annoyed by the noise.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -1481,8 +1481,8 @@
       },
       {
         "de": "Wie fühlst du dich heute?",
-        "vi": "Ví dụ vận dụng: Wie fühlst du dich heute?",
-        "en": "Applied example: Wie fühlst du dich heute?",
+        "vi": "Hôm nay bạn cảm thấy thế nào?",
+        "en": "How are you feeling today?",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -1651,40 +1651,40 @@
       {
         "speaker": "A",
         "de": "Ich freue mich auf den Urlaub.",
-        "vi": "Cảm xúc – câu mẫu 1.",
-        "en": "Cảm xúc – model sentence 1."
+        "vi": "Tôi mong chờ kỳ nghỉ.",
+        "en": "I am looking forward to the holiday."
       },
       {
         "speaker": "B",
         "de": "Sie ärgert sich über den Lärm.",
-        "vi": "Cảm xúc – câu mẫu 2.",
-        "en": "Cảm xúc – model sentence 2."
+        "vi": "Cô ấy bực mình vì tiếng ồn.",
+        "en": "She is annoyed by the noise."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Wie fühlst du dich heute?",
-        "vi": "Cảm xúc – câu mẫu 3.",
-        "en": "Cảm xúc – model sentence 3."
+        "vi": "Hôm nay bạn cảm thấy thế nào?",
+        "en": "How are you feeling today?"
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Gefühle – Lesetext",
-      "text": "Ich freue mich auf den Urlaub. Sie ärgert sich über den Lärm. Wie fühlst du dich heute? In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Ich freue mich auf den Urlaub. Sie ärgert sich über den Lärm. Wie fühlst du dich heute?",
       "translation": {
-        "vi": "Ich freue mich auf den Urlaub. Sie ärgert sich über den Lärm. Wie fühlst du dich heute? Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Ich freue mich auf den Urlaub. Sie ärgert sich über den Lärm. Wie fühlst du dich heute? In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tôi mong chờ kỳ nghỉ. Cô ấy bực mình vì tiếng ồn. Hôm nay bạn cảm thấy thế nào?",
+        "en": "I am looking forward to the holiday. She is annoyed by the noise. How are you feeling today?"
       },
       "questions": [
         {
@@ -1941,8 +1941,8 @@
     "patterns": [
       {
         "de": "Ich suche eine helle Wohnung.",
-        "vi": "Ví dụ trọng tâm: Ich suche eine helle Wohnung.",
-        "en": "Core example: Ich suche eine helle Wohnung.",
+        "vi": "Tôi đang tìm một căn hộ sáng sủa.",
+        "en": "I am looking for a bright apartment.",
         "explanation": {
           "vi": "Đuôi tính từ sau mạo từ xác định và không xác định. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Đuôi tính từ sau mạo từ xác định và không xác định. Observe finite-verb placement and how the clause elements are connected."
@@ -1950,8 +1950,8 @@
       },
       {
         "de": "Die kleine Küche ist neu renoviert.",
-        "vi": "Ví dụ thứ hai: Die kleine Küche ist neu renoviert.",
-        "en": "Second example: Die kleine Küche ist neu renoviert.",
+        "vi": "Nhà bếp nhỏ đã được cải tạo mới.",
+        "en": "The small kitchen has been renovated.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -1959,8 +1959,8 @@
       },
       {
         "de": "Wir brauchen einen ruhigen Arbeitsplatz.",
-        "vi": "Ví dụ vận dụng: Wir brauchen einen ruhigen Arbeitsplatz.",
-        "en": "Applied example: Wir brauchen einen ruhigen Arbeitsplatz.",
+        "vi": "Chúng tôi cần một nơi làm việc yên tĩnh.",
+        "en": "We need a quiet workspace.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -2129,40 +2129,40 @@
       {
         "speaker": "A",
         "de": "Ich suche eine helle Wohnung.",
-        "vi": "Tìm nhà – câu mẫu 1.",
-        "en": "Tìm nhà – model sentence 1."
+        "vi": "Tôi đang tìm một căn hộ sáng sủa.",
+        "en": "I am looking for a bright apartment."
       },
       {
         "speaker": "B",
         "de": "Die kleine Küche ist neu renoviert.",
-        "vi": "Tìm nhà – câu mẫu 2.",
-        "en": "Tìm nhà – model sentence 2."
+        "vi": "Nhà bếp nhỏ đã được cải tạo mới.",
+        "en": "The small kitchen has been renovated."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Wir brauchen einen ruhigen Arbeitsplatz.",
-        "vi": "Tìm nhà – câu mẫu 3.",
-        "en": "Tìm nhà – model sentence 3."
+        "vi": "Chúng tôi cần một nơi làm việc yên tĩnh.",
+        "en": "We need a quiet workspace."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Wohnungssuche – Lesetext",
-      "text": "Ich suche eine helle Wohnung. Die kleine Küche ist neu renoviert. Wir brauchen einen ruhigen Arbeitsplatz. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Ich suche eine helle Wohnung. Die kleine Küche ist neu renoviert. Wir brauchen einen ruhigen Arbeitsplatz.",
       "translation": {
-        "vi": "Ich suche eine helle Wohnung. Die kleine Küche ist neu renoviert. Wir brauchen einen ruhigen Arbeitsplatz. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Ich suche eine helle Wohnung. Die kleine Küche ist neu renoviert. Wir brauchen einen ruhigen Arbeitsplatz. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tôi đang tìm một căn hộ sáng sủa. Nhà bếp nhỏ đã được cải tạo mới. Chúng tôi cần một nơi làm việc yên tĩnh.",
+        "en": "I am looking for a bright apartment. The small kitchen has been renovated. We need a quiet workspace."
       },
       "questions": [
         {
@@ -2418,8 +2418,8 @@
     "patterns": [
       {
         "de": "Wenn ich früh aufstehe, frühstücke ich zu Hause.",
-        "vi": "Ví dụ trọng tâm: Wenn ich früh aufstehe, frühstücke ich zu Hause.",
-        "en": "Core example: Wenn ich früh aufstehe, frühstücke ich zu Hause.",
+        "vi": "Khi tôi dậy sớm, tôi ăn sáng ở nhà.",
+        "en": "When I get up early, I have breakfast at home.",
         "explanation": {
           "vi": "wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ. Observe finite-verb placement and how the clause elements are connected."
@@ -2427,8 +2427,8 @@
       },
       {
         "de": "Wenn es kalt ist, trinke ich gern Tee.",
-        "vi": "Ví dụ thứ hai: Wenn es kalt ist, trinke ich gern Tee.",
-        "en": "Second example: Wenn es kalt ist, trinke ich gern Tee.",
+        "vi": "Khi trời lạnh, tôi thích uống trà.",
+        "en": "When it is cold, I like drinking tea.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -2436,8 +2436,8 @@
       },
       {
         "de": "Ich höre Musik, wenn ich arbeite.",
-        "vi": "Ví dụ vận dụng: Ich höre Musik, wenn ich arbeite.",
-        "en": "Applied example: Ich höre Musik, wenn ich arbeite.",
+        "vi": "Tôi nghe nhạc khi làm việc.",
+        "en": "I listen to music when I work.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -2606,40 +2606,40 @@
       {
         "speaker": "A",
         "de": "Wenn ich früh aufstehe, frühstücke ich zu Hause.",
-        "vi": "Thói quen – câu mẫu 1.",
-        "en": "Thói quen – model sentence 1."
+        "vi": "Khi tôi dậy sớm, tôi ăn sáng ở nhà.",
+        "en": "When I get up early, I have breakfast at home."
       },
       {
         "speaker": "B",
         "de": "Wenn es kalt ist, trinke ich gern Tee.",
-        "vi": "Thói quen – câu mẫu 2.",
-        "en": "Thói quen – model sentence 2."
+        "vi": "Khi trời lạnh, tôi thích uống trà.",
+        "en": "When it is cold, I like drinking tea."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Ich höre Musik, wenn ich arbeite.",
-        "vi": "Thói quen – câu mẫu 3.",
-        "en": "Thói quen – model sentence 3."
+        "vi": "Tôi nghe nhạc khi làm việc.",
+        "en": "I listen to music when I work."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Gewohnheiten – Lesetext",
-      "text": "Wenn ich früh aufstehe, frühstücke ich zu Hause. Wenn es kalt ist, trinke ich gern Tee. Ich höre Musik, wenn ich arbeite. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Wenn ich früh aufstehe, frühstücke ich zu Hause. Wenn es kalt ist, trinke ich gern Tee. Ich höre Musik, wenn ich arbeite.",
       "translation": {
-        "vi": "Wenn ich früh aufstehe, frühstücke ich zu Hause. Wenn es kalt ist, trinke ich gern Tee. Ich höre Musik, wenn ich arbeite. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Wenn ich früh aufstehe, frühstücke ich zu Hause. Wenn es kalt ist, trinke ich gern Tee. Ich höre Musik, wenn ich arbeite. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Khi tôi dậy sớm, tôi ăn sáng ở nhà. Khi trời lạnh, tôi thích uống trà. Tôi nghe nhạc khi làm việc.",
+        "en": "When I get up early, I have breakfast at home. When it is cold, I like drinking tea. I listen to music when I work."
       },
       "questions": [
         {
@@ -2901,8 +2901,8 @@
     "patterns": [
       {
         "de": "Als Kind durfte ich lange draußen spielen.",
-        "vi": "Ví dụ trọng tâm: Als Kind durfte ich lange draußen spielen.",
-        "en": "Core example: Als Kind durfte ich lange draußen spielen.",
+        "vi": "Khi còn nhỏ, tôi được phép chơi ngoài trời đến muộn.",
+        "en": "As a child, I was allowed to play outside until late.",
         "explanation": {
           "vi": "Präteritum của modal verbs: konnte, musste, durfte, wollte. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Präteritum của modal verbs: konnte, musste, durfte, wollte. Observe finite-verb placement and how the clause elements are connected."
@@ -2910,8 +2910,8 @@
       },
       {
         "de": "Früher musste mein Vater am Samstag arbeiten.",
-        "vi": "Ví dụ thứ hai: Früher musste mein Vater am Samstag arbeiten.",
-        "en": "Second example: Früher musste mein Vater am Samstag arbeiten.",
+        "vi": "Trước đây bố tôi phải làm việc vào thứ Bảy.",
+        "en": "My father used to have to work on Saturdays.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -2919,8 +2919,8 @@
       },
       {
         "de": "Wir wollten ans Meer fahren.",
-        "vi": "Ví dụ vận dụng: Wir wollten ans Meer fahren.",
-        "en": "Applied example: Wir wollten ans Meer fahren.",
+        "vi": "Chúng tôi đã muốn đi biển.",
+        "en": "We wanted to go to the seaside.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -3089,40 +3089,40 @@
       {
         "speaker": "A",
         "de": "Als Kind durfte ich lange draußen spielen.",
-        "vi": "Trước đây – câu mẫu 1.",
-        "en": "Trước đây – model sentence 1."
+        "vi": "Khi còn nhỏ, tôi được phép chơi ngoài trời đến muộn.",
+        "en": "As a child, I was allowed to play outside until late."
       },
       {
         "speaker": "B",
         "de": "Früher musste mein Vater am Samstag arbeiten.",
-        "vi": "Trước đây – câu mẫu 2.",
-        "en": "Trước đây – model sentence 2."
+        "vi": "Trước đây bố tôi phải làm việc vào thứ Bảy.",
+        "en": "My father used to have to work on Saturdays."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Wir wollten ans Meer fahren.",
-        "vi": "Trước đây – câu mẫu 3.",
-        "en": "Trước đây – model sentence 3."
+        "vi": "Chúng tôi đã muốn đi biển.",
+        "en": "We wanted to go to the seaside."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Früher – Lesetext",
-      "text": "Als Kind durfte ich lange draußen spielen. Früher musste mein Vater am Samstag arbeiten. Wir wollten ans Meer fahren. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Als Kind durfte ich lange draußen spielen. Früher musste mein Vater am Samstag arbeiten. Wir wollten ans Meer fahren.",
       "translation": {
-        "vi": "Als Kind durfte ich lange draußen spielen. Früher musste mein Vater am Samstag arbeiten. Wir wollten ans Meer fahren. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Als Kind durfte ich lange draußen spielen. Früher musste mein Vater am Samstag arbeiten. Wir wollten ans Meer fahren. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Khi còn nhỏ, tôi được phép chơi ngoài trời đến muộn. Trước đây bố tôi phải làm việc vào thứ Bảy. Chúng tôi đã muốn đi biển.",
+        "en": "As a child, I was allowed to play outside until late. My father used to have to work on Saturdays. We wanted to go to the seaside."
       },
       "questions": [
         {
@@ -3381,8 +3381,8 @@
     "patterns": [
       {
         "de": "Könnten Sie mir bitte helfen?",
-        "vi": "Ví dụ trọng tâm: Könnten Sie mir bitte helfen?",
-        "en": "Core example: Könnten Sie mir bitte helfen?",
+        "vi": "Ông/bà có thể vui lòng giúp tôi không?",
+        "en": "Could you please help me?",
         "explanation": {
           "vi": "Konjunktiv II: könnte, würde; lời đề nghị lịch sự. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Konjunktiv II: könnte, würde; lời đề nghị lịch sự. Observe finite-verb placement and how the clause elements are connected."
@@ -3390,8 +3390,8 @@
       },
       {
         "de": "Würden Sie das Fenster öffnen?",
-        "vi": "Ví dụ thứ hai: Würden Sie das Fenster öffnen?",
-        "en": "Second example: Würden Sie das Fenster öffnen?",
+        "vi": "Ông/bà có thể mở cửa sổ được không?",
+        "en": "Would you open the window, please?",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -3399,8 +3399,8 @@
       },
       {
         "de": "Ich hätte gern einen Termin am Montag.",
-        "vi": "Ví dụ vận dụng: Ich hätte gern einen Termin am Montag.",
-        "en": "Applied example: Ich hätte gern einen Termin am Montag.",
+        "vi": "Tôi muốn đặt một cuộc hẹn vào thứ Hai.",
+        "en": "I would like an appointment on Monday.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -3569,40 +3569,40 @@
       {
         "speaker": "A",
         "de": "Könnten Sie mir bitte helfen?",
-        "vi": "Nhờ vả lịch sự – câu mẫu 1.",
-        "en": "Nhờ vả lịch sự – model sentence 1."
+        "vi": "Ông/bà có thể vui lòng giúp tôi không?",
+        "en": "Could you please help me?"
       },
       {
         "speaker": "B",
         "de": "Würden Sie das Fenster öffnen?",
-        "vi": "Nhờ vả lịch sự – câu mẫu 2.",
-        "en": "Nhờ vả lịch sự – model sentence 2."
+        "vi": "Ông/bà có thể mở cửa sổ được không?",
+        "en": "Would you open the window, please?"
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Ich hätte gern einen Termin am Montag.",
-        "vi": "Nhờ vả lịch sự – câu mẫu 3.",
-        "en": "Nhờ vả lịch sự – model sentence 3."
+        "vi": "Tôi muốn đặt một cuộc hẹn vào thứ Hai.",
+        "en": "I would like an appointment on Monday."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Höflich bitten – Lesetext",
-      "text": "Könnten Sie mir bitte helfen? Würden Sie das Fenster öffnen? Ich hätte gern einen Termin am Montag. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Könnten Sie mir bitte helfen? Würden Sie das Fenster öffnen? Ich hätte gern einen Termin am Montag.",
       "translation": {
-        "vi": "Könnten Sie mir bitte helfen? Würden Sie das Fenster öffnen? Ich hätte gern einen Termin am Montag. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Könnten Sie mir bitte helfen? Würden Sie das Fenster öffnen? Ich hätte gern einen Termin am Montag. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Ông/bà có thể vui lòng giúp tôi không? Ông/bà có thể mở cửa sổ được không? Tôi muốn đặt một cuộc hẹn vào thứ Hai.",
+        "en": "Could you please help me? Would you open the window, please? I would like an appointment on Monday."
       },
       "questions": [
         {
@@ -3859,8 +3859,8 @@
     "patterns": [
       {
         "de": "In der Innenstadt werden neue Wohnungen gebaut.",
-        "vi": "Ví dụ trọng tâm: In der Innenstadt werden neue Wohnungen gebaut.",
-        "en": "Core example: In der Innenstadt werden neue Wohnungen gebaut.",
+        "vi": "Những căn hộ mới đang được xây dựng ở trung tâm thành phố.",
+        "en": "New apartments are being built in the city centre.",
         "explanation": {
           "vi": "Passiv Präsens và Präteritum; werden + Partizip II. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Passiv Präsens và Präteritum; werden + Partizip II. Observe finite-verb placement and how the clause elements are connected."
@@ -3868,8 +3868,8 @@
       },
       {
         "de": "Die alte Brücke wurde im letzten Jahr renoviert.",
-        "vi": "Ví dụ thứ hai: Die alte Brücke wurde im letzten Jahr renoviert.",
-        "en": "Second example: Die alte Brücke wurde im letzten Jahr renoviert.",
+        "vi": "Cây cầu cũ đã được cải tạo vào năm ngoái.",
+        "en": "The old bridge was renovated last year.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -3877,8 +3877,8 @@
       },
       {
         "de": "Der Verkehr soll künftig reduziert werden.",
-        "vi": "Ví dụ vận dụng: Der Verkehr soll künftig reduziert werden.",
-        "en": "Applied example: Der Verkehr soll künftig reduziert werden.",
+        "vi": "Giao thông sẽ được giảm bớt trong tương lai.",
+        "en": "Traffic is to be reduced in the future.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -4047,40 +4047,40 @@
       {
         "speaker": "A",
         "de": "In der Innenstadt werden neue Wohnungen gebaut.",
-        "vi": "Đô thị thay đổi – câu mẫu 1.",
-        "en": "Đô thị thay đổi – model sentence 1."
+        "vi": "Những căn hộ mới đang được xây dựng ở trung tâm thành phố.",
+        "en": "New apartments are being built in the city centre."
       },
       {
         "speaker": "B",
         "de": "Die alte Brücke wurde im letzten Jahr renoviert.",
-        "vi": "Đô thị thay đổi – câu mẫu 2.",
-        "en": "Đô thị thay đổi – model sentence 2."
+        "vi": "Cây cầu cũ đã được cải tạo vào năm ngoái.",
+        "en": "The old bridge was renovated last year."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Der Verkehr soll künftig reduziert werden.",
-        "vi": "Đô thị thay đổi – câu mẫu 3.",
-        "en": "Đô thị thay đổi – model sentence 3."
+        "vi": "Giao thông sẽ được giảm bớt trong tương lai.",
+        "en": "Traffic is to be reduced in the future."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Stadt im Wandel – Lesetext",
-      "text": "In der Innenstadt werden neue Wohnungen gebaut. Die alte Brücke wurde im letzten Jahr renoviert. Der Verkehr soll künftig reduziert werden. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "In der Innenstadt werden neue Wohnungen gebaut. Die alte Brücke wurde im letzten Jahr renoviert. Der Verkehr soll künftig reduziert werden.",
       "translation": {
-        "vi": "In der Innenstadt werden neue Wohnungen gebaut. Die alte Brücke wurde im letzten Jahr renoviert. Der Verkehr soll künftig reduziert werden. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "In der Innenstadt werden neue Wohnungen gebaut. Die alte Brücke wurde im letzten Jahr renoviert. Der Verkehr soll künftig reduziert werden. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Những căn hộ mới đang được xây dựng ở trung tâm thành phố. Cây cầu cũ đã được cải tạo vào năm ngoái. Giao thông sẽ được giảm bớt trong tương lai.",
+        "en": "New apartments are being built in the city centre. The old bridge was renovated last year. Traffic is to be reduced in the future."
       },
       "questions": [
         {
@@ -4341,8 +4341,8 @@
     "patterns": [
       {
         "de": "Das ist die Kollegin, die neben mir arbeitet.",
-        "vi": "Ví dụ trọng tâm: Das ist die Kollegin, die neben mir arbeitet.",
-        "en": "Core example: Das ist die Kollegin, die neben mir arbeitet.",
+        "vi": "Đó là nữ đồng nghiệp làm việc cạnh tôi.",
+        "en": "That is the colleague who works next to me.",
         "explanation": {
           "vi": "Relativsätze với der/die/das và giới từ + đại từ quan hệ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Relativsätze với der/die/das và giới từ + đại từ quan hệ. Observe finite-verb placement and how the clause elements are connected."
@@ -4350,8 +4350,8 @@
       },
       {
         "de": "Ich kenne einen Mann, mit dem du studiert hast.",
-        "vi": "Ví dụ thứ hai: Ich kenne einen Mann, mit dem du studiert hast.",
-        "en": "Second example: Ich kenne einen Mann, mit dem du studiert hast.",
+        "vi": "Tôi biết một người đàn ông mà bạn đã học cùng.",
+        "en": "I know a man with whom you studied.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -4359,8 +4359,8 @@
       },
       {
         "de": "Das Buch, das auf dem Tisch liegt, gehört mir.",
-        "vi": "Ví dụ vận dụng: Das Buch, das auf dem Tisch liegt, gehört mir.",
-        "en": "Applied example: Das Buch, das auf dem Tisch liegt, gehört mir.",
+        "vi": "Cuốn sách nằm trên bàn là của tôi.",
+        "en": "The book that is lying on the table belongs to me.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -4529,40 +4529,40 @@
       {
         "speaker": "A",
         "de": "Das ist die Kollegin, die neben mir arbeitet.",
-        "vi": "Mô tả con người – câu mẫu 1.",
-        "en": "Mô tả con người – model sentence 1."
+        "vi": "Đó là nữ đồng nghiệp làm việc cạnh tôi.",
+        "en": "That is the colleague who works next to me."
       },
       {
         "speaker": "B",
         "de": "Ich kenne einen Mann, mit dem du studiert hast.",
-        "vi": "Mô tả con người – câu mẫu 2.",
-        "en": "Mô tả con người – model sentence 2."
+        "vi": "Tôi biết một người đàn ông mà bạn đã học cùng.",
+        "en": "I know a man with whom you studied."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Das Buch, das auf dem Tisch liegt, gehört mir.",
-        "vi": "Mô tả con người – câu mẫu 3.",
-        "en": "Mô tả con người – model sentence 3."
+        "vi": "Cuốn sách nằm trên bàn là của tôi.",
+        "en": "The book that is lying on the table belongs to me."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Menschen beschreiben – Lesetext",
-      "text": "Das ist die Kollegin, die neben mir arbeitet. Ich kenne einen Mann, mit dem du studiert hast. Das Buch, das auf dem Tisch liegt, gehört mir. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Das ist die Kollegin, die neben mir arbeitet. Ich kenne einen Mann, mit dem du studiert hast. Das Buch, das auf dem Tisch liegt, gehört mir.",
       "translation": {
-        "vi": "Das ist die Kollegin, die neben mir arbeitet. Ich kenne einen Mann, mit dem du studiert hast. Das Buch, das auf dem Tisch liegt, gehört mir. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Das ist die Kollegin, die neben mir arbeitet. Ich kenne einen Mann, mit dem du studiert hast. Das Buch, das auf dem Tisch liegt, gehört mir. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Đó là nữ đồng nghiệp làm việc cạnh tôi. Tôi biết một người đàn ông mà bạn đã học cùng. Cuốn sách nằm trên bàn là của tôi.",
+        "en": "That is the colleague who works next to me. I know a man with whom you studied. The book that is lying on the table belongs to me."
       },
       "questions": [
         {
@@ -4828,8 +4828,8 @@
     "patterns": [
       {
         "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
-        "vi": "Ví dụ trọng tâm: Ich lerne Deutsch, um in Deutschland zu arbeiten.",
-        "en": "Core example: Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+        "vi": "Tôi học tiếng Đức để làm việc ở Đức.",
+        "en": "I am learning German in order to work in Germany.",
         "explanation": {
           "vi": "um ... zu và damit; chủ ngữ giống/khác nhau. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: um ... zu và damit; chủ ngữ giống/khác nhau. Observe finite-verb placement and how the clause elements are connected."
@@ -4837,8 +4837,8 @@
       },
       {
         "de": "Wir erklären die Regeln, damit alle sie verstehen.",
-        "vi": "Ví dụ thứ hai: Wir erklären die Regeln, damit alle sie verstehen.",
-        "en": "Second example: Wir erklären die Regeln, damit alle sie verstehen.",
+        "vi": "Chúng tôi giải thích các quy tắc để mọi người hiểu chúng.",
+        "en": "We explain the rules so that everyone understands them.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -4846,8 +4846,8 @@
       },
       {
         "de": "Sie spart Geld, um später ein Auto zu kaufen.",
-        "vi": "Ví dụ vận dụng: Sie spart Geld, um später ein Auto zu kaufen.",
-        "en": "Applied example: Sie spart Geld, um später ein Auto zu kaufen.",
+        "vi": "Cô ấy tiết kiệm tiền để sau này mua ô tô.",
+        "en": "She is saving money to buy a car later.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -5016,40 +5016,40 @@
       {
         "speaker": "A",
         "de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
-        "vi": "Mục tiêu – câu mẫu 1.",
-        "en": "Mục tiêu – model sentence 1."
+        "vi": "Tôi học tiếng Đức để làm việc ở Đức.",
+        "en": "I am learning German in order to work in Germany."
       },
       {
         "speaker": "B",
         "de": "Wir erklären die Regeln, damit alle sie verstehen.",
-        "vi": "Mục tiêu – câu mẫu 2.",
-        "en": "Mục tiêu – model sentence 2."
+        "vi": "Chúng tôi giải thích các quy tắc để mọi người hiểu chúng.",
+        "en": "We explain the rules so that everyone understands them."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Sie spart Geld, um später ein Auto zu kaufen.",
-        "vi": "Mục tiêu – câu mẫu 3.",
-        "en": "Mục tiêu – model sentence 3."
+        "vi": "Cô ấy tiết kiệm tiền để sau này mua ô tô.",
+        "en": "She is saving money to buy a car later."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Ziele – Lesetext",
-      "text": "Ich lerne Deutsch, um in Deutschland zu arbeiten. Wir erklären die Regeln, damit alle sie verstehen. Sie spart Geld, um später ein Auto zu kaufen. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Ich lerne Deutsch, um in Deutschland zu arbeiten. Wir erklären die Regeln, damit alle sie verstehen. Sie spart Geld, um später ein Auto zu kaufen.",
       "translation": {
-        "vi": "Ich lerne Deutsch, um in Deutschland zu arbeiten. Wir erklären die Regeln, damit alle sie verstehen. Sie spart Geld, um später ein Auto zu kaufen. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Ich lerne Deutsch, um in Deutschland zu arbeiten. Wir erklären die Regeln, damit alle sie verstehen. Sie spart Geld, um später ein Auto zu kaufen. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tôi học tiếng Đức để làm việc ở Đức. Chúng tôi giải thích các quy tắc để mọi người hiểu chúng. Cô ấy tiết kiệm tiền để sau này mua ô tô.",
+        "en": "I am learning German in order to work in Germany. We explain the rules so that everyone understands them. She is saving money to buy a car later."
       },
       "questions": [
         {
@@ -5314,8 +5314,8 @@
     "patterns": [
       {
         "de": "Wegen des starken Regens bleiben wir zu Hause.",
-        "vi": "Ví dụ trọng tâm: Wegen des starken Regens bleiben wir zu Hause.",
-        "en": "Core example: Wegen des starken Regens bleiben wir zu Hause.",
+        "vi": "Vì mưa lớn nên chúng tôi ở nhà.",
+        "en": "Because of the heavy rain, we are staying at home.",
         "explanation": {
           "vi": "Genitiv; wegen và trotz; biến cách mạo từ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Genitiv; wegen và trotz; biến cách mạo từ. Observe finite-verb placement and how the clause elements are connected."
@@ -5323,8 +5323,8 @@
       },
       {
         "de": "Trotz der hohen Kosten lohnt sich die Reise.",
-        "vi": "Ví dụ thứ hai: Trotz der hohen Kosten lohnt sich die Reise.",
-        "en": "Second example: Trotz der hohen Kosten lohnt sich die Reise.",
+        "vi": "Bất chấp chi phí cao, chuyến đi vẫn đáng giá.",
+        "en": "Despite the high costs, the trip is worthwhile.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -5332,8 +5332,8 @@
       },
       {
         "de": "Aufgrund eines technischen Problems fällt der Zug aus.",
-        "vi": "Ví dụ vận dụng: Aufgrund eines technischen Problems fällt der Zug aus.",
-        "en": "Applied example: Aufgrund eines technischen Problems fällt der Zug aus.",
+        "vi": "Do một sự cố kỹ thuật, chuyến tàu bị hủy.",
+        "en": "Due to a technical problem, the train is cancelled.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -5502,40 +5502,40 @@
       {
         "speaker": "A",
         "de": "Wegen des starken Regens bleiben wir zu Hause.",
-        "vi": "Bất chấp – câu mẫu 1.",
-        "en": "Bất chấp – model sentence 1."
+        "vi": "Vì mưa lớn nên chúng tôi ở nhà.",
+        "en": "Because of the heavy rain, we are staying at home."
       },
       {
         "speaker": "B",
         "de": "Trotz der hohen Kosten lohnt sich die Reise.",
-        "vi": "Bất chấp – câu mẫu 2.",
-        "en": "Bất chấp – model sentence 2."
+        "vi": "Bất chấp chi phí cao, chuyến đi vẫn đáng giá.",
+        "en": "Despite the high costs, the trip is worthwhile."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Aufgrund eines technischen Problems fällt der Zug aus.",
-        "vi": "Bất chấp – câu mẫu 3.",
-        "en": "Bất chấp – model sentence 3."
+        "vi": "Do một sự cố kỹ thuật, chuyến tàu bị hủy.",
+        "en": "Due to a technical problem, the train is cancelled."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Trotz allem – Lesetext",
-      "text": "Wegen des starken Regens bleiben wir zu Hause. Trotz der hohen Kosten lohnt sich die Reise. Aufgrund eines technischen Problems fällt der Zug aus. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Wegen des starken Regens bleiben wir zu Hause. Trotz der hohen Kosten lohnt sich die Reise. Aufgrund eines technischen Problems fällt der Zug aus.",
       "translation": {
-        "vi": "Wegen des starken Regens bleiben wir zu Hause. Trotz der hohen Kosten lohnt sich die Reise. Aufgrund eines technischen Problems fällt der Zug aus. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Wegen des starken Regens bleiben wir zu Hause. Trotz der hohen Kosten lohnt sich die Reise. Aufgrund eines technischen Problems fällt der Zug aus. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Vì mưa lớn nên chúng tôi ở nhà. Bất chấp chi phí cao, chuyến đi vẫn đáng giá. Do một sự cố kỹ thuật, chuyến tàu bị hủy.",
+        "en": "Because of the heavy rain, we are staying at home. Despite the high costs, the trip is worthwhile. Due to a technical problem, the train is cancelled."
       },
       "questions": [
         {
@@ -5799,8 +5799,8 @@
     "patterns": [
       {
         "de": "Obwohl es regnet, gehen wir spazieren.",
-        "vi": "Ví dụ trọng tâm: Obwohl es regnet, gehen wir spazieren.",
-        "en": "Core example: Obwohl es regnet, gehen wir spazieren.",
+        "vi": "Mặc dù trời mưa, chúng tôi vẫn đi dạo.",
+        "en": "Although it is raining, we are going for a walk.",
         "explanation": {
           "vi": "obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết. Observe finite-verb placement and how the clause elements are connected."
@@ -5808,8 +5808,8 @@
       },
       {
         "de": "Es regnet; trotzdem gehen wir spazieren.",
-        "vi": "Ví dụ thứ hai: Es regnet; trotzdem gehen wir spazieren.",
-        "en": "Second example: Es regnet; trotzdem gehen wir spazieren.",
+        "vi": "Trời mưa; tuy vậy chúng tôi vẫn đi dạo.",
+        "en": "It is raining; nevertheless, we are going for a walk.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -5817,8 +5817,8 @@
       },
       {
         "de": "Der Zug fällt aus, deshalb nehmen wir den Bus.",
-        "vi": "Ví dụ vận dụng: Der Zug fällt aus, deshalb nehmen wir den Bus.",
-        "en": "Applied example: Der Zug fällt aus, deshalb nehmen wir den Bus.",
+        "vi": "Tàu bị hủy, vì vậy chúng tôi đi xe buýt.",
+        "en": "The train is cancelled, so we are taking the bus.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -5987,40 +5987,40 @@
       {
         "speaker": "A",
         "de": "Obwohl es regnet, gehen wir spazieren.",
-        "vi": "Tương phản – câu mẫu 1.",
-        "en": "Tương phản – model sentence 1."
+        "vi": "Mặc dù trời mưa, chúng tôi vẫn đi dạo.",
+        "en": "Although it is raining, we are going for a walk."
       },
       {
         "speaker": "B",
         "de": "Es regnet; trotzdem gehen wir spazieren.",
-        "vi": "Tương phản – câu mẫu 2.",
-        "en": "Tương phản – model sentence 2."
+        "vi": "Trời mưa; tuy vậy chúng tôi vẫn đi dạo.",
+        "en": "It is raining; nevertheless, we are going for a walk."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Der Zug fällt aus, deshalb nehmen wir den Bus.",
-        "vi": "Tương phản – câu mẫu 3.",
-        "en": "Tương phản – model sentence 3."
+        "vi": "Tàu bị hủy, vì vậy chúng tôi đi xe buýt.",
+        "en": "The train is cancelled, so we are taking the bus."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Gegensätze – Lesetext",
-      "text": "Obwohl es regnet, gehen wir spazieren. Es regnet; trotzdem gehen wir spazieren. Der Zug fällt aus, deshalb nehmen wir den Bus. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Obwohl es regnet, gehen wir spazieren. Es regnet; trotzdem gehen wir spazieren. Der Zug fällt aus, deshalb nehmen wir den Bus.",
       "translation": {
-        "vi": "Obwohl es regnet, gehen wir spazieren. Es regnet; trotzdem gehen wir spazieren. Der Zug fällt aus, deshalb nehmen wir den Bus. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Obwohl es regnet, gehen wir spazieren. Es regnet; trotzdem gehen wir spazieren. Der Zug fällt aus, deshalb nehmen wir den Bus. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Mặc dù trời mưa, chúng tôi vẫn đi dạo. Trời mưa; tuy vậy chúng tôi vẫn đi dạo. Tàu bị hủy, vì vậy chúng tôi đi xe buýt.",
+        "en": "Although it is raining, we are going for a walk. It is raining; nevertheless, we are going for a walk. The train is cancelled, so we are taking the bus."
       },
       "questions": [
         {
@@ -6281,8 +6281,8 @@
     "patterns": [
       {
         "de": "Ich interessiere mich für moderne Technik.",
-        "vi": "Ví dụ trọng tâm: Ich interessiere mich für moderne Technik.",
-        "en": "Core example: Ich interessiere mich für moderne Technik.",
+        "vi": "Tôi quan tâm đến công nghệ hiện đại.",
+        "en": "I am interested in modern technology.",
         "explanation": {
           "vi": "Động từ + giới từ; worauf, wofür, daran, darüber. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Động từ + giới từ; worauf, wofür, daran, darüber. Observe finite-verb placement and how the clause elements are connected."
@@ -6290,8 +6290,8 @@
       },
       {
         "de": "Worauf wartest du? – Auf den Bus.",
-        "vi": "Ví dụ thứ hai: Worauf wartest du? – Auf den Bus.",
-        "en": "Second example: Worauf wartest du? – Auf den Bus.",
+        "vi": "Bạn đang chờ điều gì? – Chờ xe buýt.",
+        "en": "What are you waiting for? – The bus.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -6299,8 +6299,8 @@
       },
       {
         "de": "Sie denkt oft an ihre Zukunft.",
-        "vi": "Ví dụ vận dụng: Sie denkt oft an ihre Zukunft.",
-        "en": "Applied example: Sie denkt oft an ihre Zukunft.",
+        "vi": "Cô ấy thường nghĩ về tương lai của mình.",
+        "en": "She often thinks about her future.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -6469,40 +6469,40 @@
       {
         "speaker": "A",
         "de": "Ich interessiere mich für moderne Technik.",
-        "vi": "Mối quan tâm – câu mẫu 1.",
-        "en": "Mối quan tâm – model sentence 1."
+        "vi": "Tôi quan tâm đến công nghệ hiện đại.",
+        "en": "I am interested in modern technology."
       },
       {
         "speaker": "B",
         "de": "Worauf wartest du? – Auf den Bus.",
-        "vi": "Mối quan tâm – câu mẫu 2.",
-        "en": "Mối quan tâm – model sentence 2."
+        "vi": "Bạn đang chờ điều gì? – Chờ xe buýt.",
+        "en": "What are you waiting for? – The bus."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Sie denkt oft an ihre Zukunft.",
-        "vi": "Mối quan tâm – câu mẫu 3.",
-        "en": "Mối quan tâm – model sentence 3."
+        "vi": "Cô ấy thường nghĩ về tương lai của mình.",
+        "en": "She often thinks about her future."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Interessen – Lesetext",
-      "text": "Ich interessiere mich für moderne Technik. Worauf wartest du? – Auf den Bus. Sie denkt oft an ihre Zukunft. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Ich interessiere mich für moderne Technik. Worauf wartest du? – Auf den Bus. Sie denkt oft an ihre Zukunft.",
       "translation": {
-        "vi": "Ich interessiere mich für moderne Technik. Worauf wartest du? – Auf den Bus. Sie denkt oft an ihre Zukunft. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Ich interessiere mich für moderne Technik. Worauf wartest du? – Auf den Bus. Sie denkt oft an ihre Zukunft. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Tôi quan tâm đến công nghệ hiện đại. Bạn đang chờ điều gì? – Chờ xe buýt. Cô ấy thường nghĩ về tương lai của mình.",
+        "en": "I am interested in modern technology. What are you waiting for? – The bus. She often thinks about her future."
       },
       "questions": [
         {
@@ -6761,8 +6761,8 @@
     "patterns": [
       {
         "de": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein.",
-        "vi": "Ví dụ trọng tâm: Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein.",
-        "en": "Core example: Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein.",
+        "vi": "Theo ý kiến của tôi, giao thông công cộng nên rẻ hơn.",
+        "en": "In my opinion, public transport should be cheaper.",
         "explanation": {
           "vi": "Nêu ý kiến, đồng tình/phản đối và lập luận. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Nêu ý kiến, đồng tình/phản đối và lập luận. Observe finite-verb placement and how the clause elements are connected."
@@ -6770,8 +6770,8 @@
       },
       {
         "de": "Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile.",
-        "vi": "Ví dụ thứ hai: Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile.",
-        "en": "Second example: Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile.",
+        "vi": "Tôi đồng ý với bạn một phần, tuy nhiên tôi cũng thấy có những nhược điểm.",
+        "en": "I partly agree with you; however, I also see disadvantages.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -6779,8 +6779,8 @@
       },
       {
         "de": "Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
-        "vi": "Ví dụ vận dụng: Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
-        "en": "Applied example: Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
+        "vi": "Một luận điểm quan trọng ủng hộ điều đó là khả năng tiếp cận tốt hơn.",
+        "en": "An important argument in favour of it is better accessibility.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -6949,40 +6949,40 @@
       {
         "speaker": "A",
         "de": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein.",
-        "vi": "Thảo luận – câu mẫu 1.",
-        "en": "Thảo luận – model sentence 1."
+        "vi": "Theo ý kiến của tôi, giao thông công cộng nên rẻ hơn.",
+        "en": "In my opinion, public transport should be cheaper."
       },
       {
         "speaker": "B",
         "de": "Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile.",
-        "vi": "Thảo luận – câu mẫu 2.",
-        "en": "Thảo luận – model sentence 2."
+        "vi": "Tôi đồng ý với bạn một phần, tuy nhiên tôi cũng thấy có những nhược điểm.",
+        "en": "I partly agree with you; however, I also see disadvantages."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
-        "vi": "Thảo luận – câu mẫu 3.",
-        "en": "Thảo luận – model sentence 3."
+        "vi": "Một luận điểm quan trọng ủng hộ điều đó là khả năng tiếp cận tốt hơn.",
+        "en": "An important argument in favour of it is better accessibility."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Diskutieren – Lesetext",
-      "text": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile. Ein wichtiges Argument dafür ist die bessere Erreichbarkeit. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile. Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
       "translation": {
-        "vi": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile. Ein wichtiges Argument dafür ist die bessere Erreichbarkeit. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. Ich stimme dir teilweise zu, allerdings sehe ich auch Nachteile. Ein wichtiges Argument dafür ist die bessere Erreichbarkeit. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Theo ý kiến của tôi, giao thông công cộng nên rẻ hơn. Tôi đồng ý với bạn một phần, tuy nhiên tôi cũng thấy có những nhược điểm. Một luận điểm quan trọng ủng hộ điều đó là khả năng tiếp cận tốt hơn.",
+        "en": "In my opinion, public transport should be cheaper. I partly agree with you; however, I also see disadvantages. An important argument in favour of it is better accessibility."
       },
       "questions": [
         {
@@ -7249,8 +7249,8 @@
     "patterns": [
       {
         "de": "Nach der Ankunft des Zuges begann das Einsteigen.",
-        "vi": "Ví dụ trọng tâm: Nach der Ankunft des Zuges begann das Einsteigen.",
-        "en": "Core example: Nach der Ankunft des Zuges begann das Einsteigen.",
+        "vi": "Sau khi tàu đến, việc lên tàu bắt đầu.",
+        "en": "After the train's arrival, boarding began.",
         "explanation": {
           "vi": "Nominalisierung; cụm danh từ và giới từ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Nominalisierung; cụm danh từ và giới từ. Observe finite-verb placement and how the clause elements are connected."
@@ -7258,8 +7258,8 @@
       },
       {
         "de": "Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs.",
-        "vi": "Ví dụ thứ hai: Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs.",
-        "en": "Second example: Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs.",
+        "vi": "Việc áp dụng vùng môi trường đã dẫn đến giảm lưu lượng giao thông.",
+        "en": "The introduction of an environmental zone led to a reduction in traffic.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -7267,8 +7267,8 @@
       },
       {
         "de": "Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
-        "vi": "Ví dụ vận dụng: Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
-        "en": "Applied example: Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
+        "vi": "Do việc sử dụng phương tiện công cộng ngày càng tăng, áp lực giảm xuống.",
+        "en": "Due to the increasing use of public transport, the burden is decreasing.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -7437,40 +7437,40 @@
       {
         "speaker": "A",
         "de": "Nach der Ankunft des Zuges begann das Einsteigen.",
-        "vi": "Đi lại và giao thông – câu mẫu 1.",
-        "en": "Đi lại và giao thông – model sentence 1."
+        "vi": "Sau khi tàu đến, việc lên tàu bắt đầu.",
+        "en": "After the train's arrival, boarding began."
       },
       {
         "speaker": "B",
         "de": "Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs.",
-        "vi": "Đi lại và giao thông – câu mẫu 2.",
-        "en": "Đi lại và giao thông – model sentence 2."
+        "vi": "Việc áp dụng vùng môi trường đã dẫn đến giảm lưu lượng giao thông.",
+        "en": "The introduction of an environmental zone led to a reduction in traffic."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
-        "vi": "Đi lại và giao thông – câu mẫu 3.",
-        "en": "Đi lại và giao thông – model sentence 3."
+        "vi": "Do việc sử dụng phương tiện công cộng ngày càng tăng, áp lực giảm xuống.",
+        "en": "Due to the increasing use of public transport, the burden is decreasing."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Reisen und Verkehr – Lesetext",
-      "text": "Nach der Ankunft des Zuges begann das Einsteigen. Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs. Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Nach der Ankunft des Zuges begann das Einsteigen. Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs. Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
       "translation": {
-        "vi": "Nach der Ankunft des Zuges begann das Einsteigen. Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs. Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Nach der Ankunft des Zuges begann das Einsteigen. Die Einführung einer Umweltzone führte zur Verringerung des Verkehrs. Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Sau khi tàu đến, việc lên tàu bắt đầu. Việc áp dụng vùng môi trường đã dẫn đến giảm lưu lượng giao thông. Do việc sử dụng phương tiện công cộng ngày càng tăng, áp lực giảm xuống.",
+        "en": "After the train's arrival, boarding began. The introduction of an environmental zone led to a reduction in traffic. Due to the increasing use of public transport, the burden is decreasing."
       },
       "questions": [
         {
@@ -7736,8 +7736,8 @@
     "patterns": [
       {
         "de": "Die ständig steigenden Mieten belasten viele Haushalte.",
-        "vi": "Ví dụ trọng tâm: Die ständig steigenden Mieten belasten viele Haushalte.",
-        "en": "Core example: Die ständig steigenden Mieten belasten viele Haushalte.",
+        "vi": "Giá thuê nhà liên tục tăng đang gây áp lực lên nhiều hộ gia đình.",
+        "en": "Continuously rising rents are putting pressure on many households.",
         "explanation": {
           "vi": "Partizipialattribute; rút gọn mệnh đề quan hệ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Partizipialattribute; rút gọn mệnh đề quan hệ. Observe finite-verb placement and how the clause elements are connected."
@@ -7745,8 +7745,8 @@
       },
       {
         "de": "Die im Zentrum gelegenen Wohnungen sind besonders gefragt.",
-        "vi": "Ví dụ thứ hai: Die im Zentrum gelegenen Wohnungen sind besonders gefragt.",
-        "en": "Second example: Die im Zentrum gelegenen Wohnungen sind besonders gefragt.",
+        "vi": "Những căn hộ nằm ở trung tâm đặc biệt được săn đón.",
+        "en": "The apartments located in the centre are particularly sought after.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -7754,8 +7754,8 @@
       },
       {
         "de": "Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
-        "vi": "Ví dụ vận dụng: Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
-        "en": "Applied example: Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
+        "vi": "Các dự án được thành phố hỗ trợ tạo thêm không gian nhà ở.",
+        "en": "The projects funded by the city are creating additional housing.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -7924,40 +7924,40 @@
       {
         "speaker": "A",
         "de": "Die ständig steigenden Mieten belasten viele Haushalte.",
-        "vi": "Sống ở đô thị – câu mẫu 1.",
-        "en": "Sống ở đô thị – model sentence 1."
+        "vi": "Giá thuê nhà liên tục tăng đang gây áp lực lên nhiều hộ gia đình.",
+        "en": "Continuously rising rents are putting pressure on many households."
       },
       {
         "speaker": "B",
         "de": "Die im Zentrum gelegenen Wohnungen sind besonders gefragt.",
-        "vi": "Sống ở đô thị – câu mẫu 2.",
-        "en": "Sống ở đô thị – model sentence 2."
+        "vi": "Những căn hộ nằm ở trung tâm đặc biệt được săn đón.",
+        "en": "The apartments located in the centre are particularly sought after."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
-        "vi": "Sống ở đô thị – câu mẫu 3.",
-        "en": "Sống ở đô thị – model sentence 3."
+        "vi": "Các dự án được thành phố hỗ trợ tạo thêm không gian nhà ở.",
+        "en": "The projects funded by the city are creating additional housing."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Wohnen in der Stadt – Lesetext",
-      "text": "Die ständig steigenden Mieten belasten viele Haushalte. Die im Zentrum gelegenen Wohnungen sind besonders gefragt. Die von der Stadt geförderten Projekte schaffen neuen Wohnraum. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Die ständig steigenden Mieten belasten viele Haushalte. Die im Zentrum gelegenen Wohnungen sind besonders gefragt. Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
       "translation": {
-        "vi": "Die ständig steigenden Mieten belasten viele Haushalte. Die im Zentrum gelegenen Wohnungen sind besonders gefragt. Die von der Stadt geförderten Projekte schaffen neuen Wohnraum. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Die ständig steigenden Mieten belasten viele Haushalte. Die im Zentrum gelegenen Wohnungen sind besonders gefragt. Die von der Stadt geförderten Projekte schaffen neuen Wohnraum. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Giá thuê nhà liên tục tăng đang gây áp lực lên nhiều hộ gia đình. Những căn hộ nằm ở trung tâm đặc biệt được săn đón. Các dự án được thành phố hỗ trợ tạo thêm không gian nhà ở.",
+        "en": "Continuously rising rents are putting pressure on many households. The apartments located in the centre are particularly sought after. The projects funded by the city are creating additional housing."
       },
       "questions": [
         {
@@ -8221,8 +8221,8 @@
     "patterns": [
       {
         "de": "Er wird wahrscheinlich schon zu Hause sein.",
-        "vi": "Ví dụ trọng tâm: Er wird wahrscheinlich schon zu Hause sein.",
-        "en": "Core example: Er wird wahrscheinlich schon zu Hause sein.",
+        "vi": "Có lẽ anh ấy đã ở nhà rồi.",
+        "en": "He is probably already at home.",
         "explanation": {
           "vi": "Futur I và Futur II để dự đoán, suy đoán. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Futur I và Futur II để dự đoán, suy đoán. Observe finite-verb placement and how the clause elements are connected."
@@ -8230,8 +8230,8 @@
       },
       {
         "de": "Sie wird den Bericht bis morgen geschrieben haben.",
-        "vi": "Ví dụ thứ hai: Sie wird den Bericht bis morgen geschrieben haben.",
-        "en": "Second example: Sie wird den Bericht bis morgen geschrieben haben.",
+        "vi": "Cô ấy sẽ hoàn thành báo cáo trước ngày mai.",
+        "en": "She will have completed the report by tomorrow.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -8239,8 +8239,8 @@
       },
       {
         "de": "Das dürfte die Ursache des Problems sein.",
-        "vi": "Ví dụ vận dụng: Das dürfte die Ursache des Problems sein.",
-        "en": "Applied example: Das dürfte die Ursache des Problems sein.",
+        "vi": "Đó hẳn là nguyên nhân của vấn đề.",
+        "en": "That is likely to be the cause of the problem.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -8409,40 +8409,40 @@
       {
         "speaker": "A",
         "de": "Er wird wahrscheinlich schon zu Hause sein.",
-        "vi": "Phỏng đoán – câu mẫu 1.",
-        "en": "Phỏng đoán – model sentence 1."
+        "vi": "Có lẽ anh ấy đã ở nhà rồi.",
+        "en": "He is probably already at home."
       },
       {
         "speaker": "B",
         "de": "Sie wird den Bericht bis morgen geschrieben haben.",
-        "vi": "Phỏng đoán – câu mẫu 2.",
-        "en": "Phỏng đoán – model sentence 2."
+        "vi": "Cô ấy sẽ hoàn thành báo cáo trước ngày mai.",
+        "en": "She will have completed the report by tomorrow."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Das dürfte die Ursache des Problems sein.",
-        "vi": "Phỏng đoán – câu mẫu 3.",
-        "en": "Phỏng đoán – model sentence 3."
+        "vi": "Đó hẳn là nguyên nhân của vấn đề.",
+        "en": "That is likely to be the cause of the problem."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Vermutungen – Lesetext",
-      "text": "Er wird wahrscheinlich schon zu Hause sein. Sie wird den Bericht bis morgen geschrieben haben. Das dürfte die Ursache des Problems sein. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Er wird wahrscheinlich schon zu Hause sein. Sie wird den Bericht bis morgen geschrieben haben. Das dürfte die Ursache des Problems sein.",
       "translation": {
-        "vi": "Er wird wahrscheinlich schon zu Hause sein. Sie wird den Bericht bis morgen geschrieben haben. Das dürfte die Ursache des Problems sein. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Er wird wahrscheinlich schon zu Hause sein. Sie wird den Bericht bis morgen geschrieben haben. Das dürfte die Ursache des Problems sein. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Có lẽ anh ấy đã ở nhà rồi. Cô ấy sẽ hoàn thành báo cáo trước ngày mai. Đó hẳn là nguyên nhân của vấn đề.",
+        "en": "He is probably already at home. She will have completed the report by tomorrow. That is likely to be the cause of the problem."
       },
       "questions": [
         {
@@ -8704,8 +8704,8 @@
     "patterns": [
       {
         "de": "Die Sprecherin erklärte, die Lage sei unter Kontrolle.",
-        "vi": "Ví dụ trọng tâm: Die Sprecherin erklärte, die Lage sei unter Kontrolle.",
-        "en": "Core example: Die Sprecherin erklärte, die Lage sei unter Kontrolle.",
+        "vi": "Người phát ngôn giải thích rằng tình hình đang được kiểm soát.",
+        "en": "The spokesperson explained that the situation was under control.",
         "explanation": {
           "vi": "Indirekte Rede và Konjunktiv I; tường thuật phát ngôn. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Indirekte Rede và Konjunktiv I; tường thuật phát ngôn. Observe finite-verb placement and how the clause elements are connected."
@@ -8713,8 +8713,8 @@
       },
       {
         "de": "Der Minister sagte, die Gespräche hätten begonnen.",
-        "vi": "Ví dụ thứ hai: Der Minister sagte, die Gespräche hätten begonnen.",
-        "en": "Second example: Der Minister sagte, die Gespräche hätten begonnen.",
+        "vi": "Bộ trưởng nói rằng các cuộc đàm phán đã bắt đầu.",
+        "en": "The minister said that the talks had begun.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -8722,8 +8722,8 @@
       },
       {
         "de": "Die Zeitung berichtet, das Unternehmen werde investieren.",
-        "vi": "Ví dụ vận dụng: Die Zeitung berichtet, das Unternehmen werde investieren.",
-        "en": "Applied example: Die Zeitung berichtet, das Unternehmen werde investieren.",
+        "vi": "Tờ báo đưa tin rằng công ty sẽ đầu tư.",
+        "en": "The newspaper reports that the company will invest.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -8892,40 +8892,40 @@
       {
         "speaker": "A",
         "de": "Die Sprecherin erklärte, die Lage sei unter Kontrolle.",
-        "vi": "Truyền thông – câu mẫu 1.",
-        "en": "Truyền thông – model sentence 1."
+        "vi": "Người phát ngôn giải thích rằng tình hình đang được kiểm soát.",
+        "en": "The spokesperson explained that the situation was under control."
       },
       {
         "speaker": "B",
         "de": "Der Minister sagte, die Gespräche hätten begonnen.",
-        "vi": "Truyền thông – câu mẫu 2.",
-        "en": "Truyền thông – model sentence 2."
+        "vi": "Bộ trưởng nói rằng các cuộc đàm phán đã bắt đầu.",
+        "en": "The minister said that the talks had begun."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Die Zeitung berichtet, das Unternehmen werde investieren.",
-        "vi": "Truyền thông – câu mẫu 3.",
-        "en": "Truyền thông – model sentence 3."
+        "vi": "Tờ báo đưa tin rằng công ty sẽ đầu tư.",
+        "en": "The newspaper reports that the company will invest."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Medien – Lesetext",
-      "text": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. Der Minister sagte, die Gespräche hätten begonnen. Die Zeitung berichtet, das Unternehmen werde investieren. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. Der Minister sagte, die Gespräche hätten begonnen. Die Zeitung berichtet, das Unternehmen werde investieren.",
       "translation": {
-        "vi": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. Der Minister sagte, die Gespräche hätten begonnen. Die Zeitung berichtet, das Unternehmen werde investieren. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. Der Minister sagte, die Gespräche hätten begonnen. Die Zeitung berichtet, das Unternehmen werde investieren. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Người phát ngôn giải thích rằng tình hình đang được kiểm soát. Bộ trưởng nói rằng các cuộc đàm phán đã bắt đầu. Tờ báo đưa tin rằng công ty sẽ đầu tư.",
+        "en": "The spokesperson explained that the situation was under control. The minister said that the talks had begun. The newspaper reports that the company will invest."
       },
       "questions": [
         {
@@ -9187,8 +9187,8 @@
     "patterns": [
       {
         "de": "Wir müssen eine endgültige Entscheidung treffen.",
-        "vi": "Ví dụ trọng tâm: Wir müssen eine endgültige Entscheidung treffen.",
-        "en": "Core example: Wir müssen eine endgültige Entscheidung treffen.",
+        "vi": "Chúng ta phải đưa ra quyết định cuối cùng.",
+        "en": "We have to make a final decision.",
         "explanation": {
           "vi": "Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen. Observe finite-verb placement and how the clause elements are connected."
@@ -9196,8 +9196,8 @@
       },
       {
         "de": "Die Maßnahme hat erhebliche Auswirkungen auf den Alltag.",
-        "vi": "Ví dụ thứ hai: Die Maßnahme hat erhebliche Auswirkungen auf den Alltag.",
-        "en": "Second example: Die Maßnahme hat erhebliche Auswirkungen auf den Alltag.",
+        "vi": "Biện pháp này có ảnh hưởng đáng kể đến cuộc sống hằng ngày.",
+        "en": "This measure has a considerable impact on everyday life.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -9205,8 +9205,8 @@
       },
       {
         "de": "Der Ausschuss nimmt Einfluss auf die weitere Planung.",
-        "vi": "Ví dụ vận dụng: Der Ausschuss nimmt Einfluss auf die weitere Planung.",
-        "en": "Applied example: Der Ausschuss nimmt Einfluss auf die weitere Planung.",
+        "vi": "Ủy ban tác động đến kế hoạch tiếp theo.",
+        "en": "The committee exerts influence on the further planning.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -9375,40 +9375,40 @@
       {
         "speaker": "A",
         "de": "Wir müssen eine endgültige Entscheidung treffen.",
-        "vi": "Quyết định – câu mẫu 1.",
-        "en": "Quyết định – model sentence 1."
+        "vi": "Chúng ta phải đưa ra quyết định cuối cùng.",
+        "en": "We have to make a final decision."
       },
       {
         "speaker": "B",
         "de": "Die Maßnahme hat erhebliche Auswirkungen auf den Alltag.",
-        "vi": "Quyết định – câu mẫu 2.",
-        "en": "Quyết định – model sentence 2."
+        "vi": "Biện pháp này có ảnh hưởng đáng kể đến cuộc sống hằng ngày.",
+        "en": "This measure has a considerable impact on everyday life."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Der Ausschuss nimmt Einfluss auf die weitere Planung.",
-        "vi": "Quyết định – câu mẫu 3.",
-        "en": "Quyết định – model sentence 3."
+        "vi": "Ủy ban tác động đến kế hoạch tiếp theo.",
+        "en": "The committee exerts influence on the further planning."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Entscheidungen – Lesetext",
-      "text": "Wir müssen eine endgültige Entscheidung treffen. Die Maßnahme hat erhebliche Auswirkungen auf den Alltag. Der Ausschuss nimmt Einfluss auf die weitere Planung. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Wir müssen eine endgültige Entscheidung treffen. Die Maßnahme hat erhebliche Auswirkungen auf den Alltag. Der Ausschuss nimmt Einfluss auf die weitere Planung.",
       "translation": {
-        "vi": "Wir müssen eine endgültige Entscheidung treffen. Die Maßnahme hat erhebliche Auswirkungen auf den Alltag. Der Ausschuss nimmt Einfluss auf die weitere Planung. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Wir müssen eine endgültige Entscheidung treffen. Die Maßnahme hat erhebliche Auswirkungen auf den Alltag. Der Ausschuss nimmt Einfluss auf die weitere Planung. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Chúng ta phải đưa ra quyết định cuối cùng. Biện pháp này có ảnh hưởng đáng kể đến cuộc sống hằng ngày. Ủy ban tác động đến kế hoạch tiếp theo.",
+        "en": "We have to make a final decision. This measure has a considerable impact on everyday life. The committee exerts influence on the further planning."
       },
       "questions": [
         {
@@ -9670,8 +9670,8 @@
     "patterns": [
       {
         "de": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
-        "vi": "Ví dụ trọng tâm: Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
-        "en": "Core example: Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
+        "vi": "Bằng thư này, tôi xin ứng tuyển vào vị trí đang được tuyển dụng.",
+        "en": "I hereby apply for the advertised position.",
         "explanation": {
           "vi": "Thư trang trọng; Konjunktiv và cấu trúc lịch sự. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Thư trang trọng; Konjunktiv và cấu trúc lịch sự. Observe finite-verb placement and how the clause elements are connected."
@@ -9679,8 +9679,8 @@
       },
       {
         "de": "Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ...",
-        "vi": "Ví dụ thứ hai: Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ...",
-        "en": "Second example: Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ...",
+        "vi": "Dựa trên kinh nghiệm trước đây, tôi tin rằng ...",
+        "en": "Based on my previous experience, I am convinced that ...",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -9688,8 +9688,8 @@
       },
       {
         "de": "Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
-        "vi": "Ví dụ vận dụng: Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
-        "en": "Applied example: Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
+        "vi": "Tôi rất mong nhận được lời mời tham dự một buổi phỏng vấn trực tiếp.",
+        "en": "I would appreciate an invitation to a personal interview.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -9858,40 +9858,40 @@
       {
         "speaker": "A",
         "de": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
-        "vi": "Xin việc – câu mẫu 1.",
-        "en": "Xin việc – model sentence 1."
+        "vi": "Bằng thư này, tôi xin ứng tuyển vào vị trí đang được tuyển dụng.",
+        "en": "I hereby apply for the advertised position."
       },
       {
         "speaker": "B",
         "de": "Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ...",
-        "vi": "Xin việc – câu mẫu 2.",
-        "en": "Xin việc – model sentence 2."
+        "vi": "Dựa trên kinh nghiệm trước đây, tôi tin rằng ...",
+        "en": "Based on my previous experience, I am convinced that ..."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
-        "vi": "Xin việc – câu mẫu 3.",
-        "en": "Xin việc – model sentence 3."
+        "vi": "Tôi rất mong nhận được lời mời tham dự một buổi phỏng vấn trực tiếp.",
+        "en": "I would appreciate an invitation to a personal interview."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Bewerbung – Lesetext",
-      "text": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ... Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ... Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
       "translation": {
-        "vi": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ... Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. Aufgrund meiner bisherigen Erfahrung bin ich überzeugt, dass ... Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Bằng thư này, tôi xin ứng tuyển vào vị trí đang được tuyển dụng. Dựa trên kinh nghiệm trước đây, tôi tin rằng ... Tôi rất mong nhận được lời mời tham dự một buổi phỏng vấn trực tiếp.",
+        "en": "I hereby apply for the advertised position. Based on my previous experience, I am convinced that ... I would appreciate an invitation to a personal interview."
       },
       "questions": [
         {
@@ -10159,8 +10159,8 @@
     "patterns": [
       {
         "de": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024.",
-        "vi": "Ví dụ trọng tâm: Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024.",
-        "en": "Core example: Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024.",
+        "vi": "Biểu đồ cho thấy mức tăng rõ rệt trong giai đoạn từ 2020 đến 2024.",
+        "en": "The chart shows a significant increase between 2020 and 2024.",
         "explanation": {
           "vi": "So sánh số liệu, xu hướng, tỷ lệ và lập luận. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: So sánh số liệu, xu hướng, tỷ lệ và lập luận. Observe finite-verb placement and how the clause elements are connected."
@@ -10168,8 +10168,8 @@
       },
       {
         "de": "Im Vergleich zum Vorjahr ist der Anteil leicht gesunken.",
-        "vi": "Ví dụ thứ hai: Im Vergleich zum Vorjahr ist der Anteil leicht gesunken.",
-        "en": "Second example: Im Vergleich zum Vorjahr ist der Anteil leicht gesunken.",
+        "vi": "So với năm trước, tỷ trọng đã giảm nhẹ.",
+        "en": "Compared with the previous year, the share has decreased slightly.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -10177,8 +10177,8 @@
       },
       {
         "de": "Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
-        "vi": "Ví dụ vận dụng: Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
-        "en": "Applied example: Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
+        "vi": "Điều đáng chú ý là các giá trị vẫn ổn định kể từ năm 2022.",
+        "en": "What is striking is that the values have remained stable since 2022.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -10347,40 +10347,40 @@
       {
         "speaker": "A",
         "de": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024.",
-        "vi": "Mô tả biểu đồ – câu mẫu 1.",
-        "en": "Mô tả biểu đồ – model sentence 1."
+        "vi": "Biểu đồ cho thấy mức tăng rõ rệt trong giai đoạn từ 2020 đến 2024.",
+        "en": "The chart shows a significant increase between 2020 and 2024."
       },
       {
         "speaker": "B",
         "de": "Im Vergleich zum Vorjahr ist der Anteil leicht gesunken.",
-        "vi": "Mô tả biểu đồ – câu mẫu 2.",
-        "en": "Mô tả biểu đồ – model sentence 2."
+        "vi": "So với năm trước, tỷ trọng đã giảm nhẹ.",
+        "en": "Compared with the previous year, the share has decreased slightly."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
-        "vi": "Mô tả biểu đồ – câu mẫu 3.",
-        "en": "Mô tả biểu đồ – model sentence 3."
+        "vi": "Điều đáng chú ý là các giá trị vẫn ổn định kể từ năm 2022.",
+        "en": "What is striking is that the values have remained stable since 2022."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Grafiken – Lesetext",
-      "text": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. Im Vergleich zum Vorjahr ist der Anteil leicht gesunken. Auffällig ist, dass die Werte seit 2022 stabil bleiben. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. Im Vergleich zum Vorjahr ist der Anteil leicht gesunken. Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
       "translation": {
-        "vi": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. Im Vergleich zum Vorjahr ist der Anteil leicht gesunken. Auffällig ist, dass die Werte seit 2022 stabil bleiben. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. Im Vergleich zum Vorjahr ist der Anteil leicht gesunken. Auffällig ist, dass die Werte seit 2022 stabil bleiben. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Biểu đồ cho thấy mức tăng rõ rệt trong giai đoạn từ 2020 đến 2024. So với năm trước, tỷ trọng đã giảm nhẹ. Điều đáng chú ý là các giá trị vẫn ổn định kể từ năm 2022.",
+        "en": "The chart shows a significant increase between 2020 and 2024. Compared with the previous year, the share has decreased slightly. What is striking is that the values have remained stable since 2022."
       },
       "questions": [
         {
@@ -10648,8 +10648,8 @@
     "patterns": [
       {
         "de": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft.",
-        "vi": "Ví dụ trọng tâm: Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft.",
-        "en": "Core example: Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft.",
+        "vi": "Với điều kiện không có ý kiến phản đối, quy định sẽ có hiệu lực vào ngày mai.",
+        "en": "Provided that no objections are raised, the regulation will enter into force tomorrow.",
         "explanation": {
           "vi": "sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ. Observe finite-verb placement and how the clause elements are connected."
@@ -10657,8 +10657,8 @@
       },
       {
         "de": "Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest.",
-        "vi": "Ví dụ thứ hai: Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest.",
-        "en": "Second example: Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest.",
+        "vi": "Bất chấp những lời chỉ trích, ủy ban vẫn kiên định với đề xuất của mình.",
+        "en": "Regardless of the criticism, the commission is standing by its proposal.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -10666,8 +10666,8 @@
       },
       {
         "de": "Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
-        "vi": "Ví dụ vận dụng: Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
-        "en": "Applied example: Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
+        "vi": "Biện pháp này hợp lý ở chỗ nó giúp giảm chi phí dài hạn.",
+        "en": "The measure is sensible insofar as it reduces long-term costs.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -10836,40 +10836,40 @@
       {
         "speaker": "A",
         "de": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft.",
-        "vi": "Văn phong trang trọng – câu mẫu 1.",
-        "en": "Văn phong trang trọng – model sentence 1."
+        "vi": "Với điều kiện không có ý kiến phản đối, quy định sẽ có hiệu lực vào ngày mai.",
+        "en": "Provided that no objections are raised, the regulation will enter into force tomorrow."
       },
       {
         "speaker": "B",
         "de": "Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest.",
-        "vi": "Văn phong trang trọng – câu mẫu 2.",
-        "en": "Văn phong trang trọng – model sentence 2."
+        "vi": "Bất chấp những lời chỉ trích, ủy ban vẫn kiên định với đề xuất của mình.",
+        "en": "Regardless of the criticism, the commission is standing by its proposal."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
-        "vi": "Văn phong trang trọng – câu mẫu 3.",
-        "en": "Văn phong trang trọng – model sentence 3."
+        "vi": "Biện pháp này hợp lý ở chỗ nó giúp giảm chi phí dài hạn.",
+        "en": "The measure is sensible insofar as it reduces long-term costs."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Formelles – Lesetext",
-      "text": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest. Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest. Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
       "translation": {
-        "vi": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest. Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. Ungeachtet der Kritik hält die Kommission an ihrem Vorschlag fest. Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Với điều kiện không có ý kiến phản đối, quy định sẽ có hiệu lực vào ngày mai. Bất chấp những lời chỉ trích, ủy ban vẫn kiên định với đề xuất của mình. Biện pháp này hợp lý ở chỗ nó giúp giảm chi phí dài hạn.",
+        "en": "Provided that no objections are raised, the regulation will enter into force tomorrow. Regardless of the criticism, the commission is standing by its proposal. The measure is sensible insofar as it reduces long-term costs."
       },
       "questions": [
         {
@@ -11140,8 +11140,8 @@
     "patterns": [
       {
         "de": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht.",
-        "vi": "Ví dụ trọng tâm: Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht.",
-        "en": "Core example: Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht.",
+        "vi": "Nghiên cứu này gợi ý rằng có tồn tại một mối liên hệ.",
+        "en": "The present study suggests that a correlation exists.",
         "explanation": {
           "vi": "Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng. Observe finite-verb placement and how the clause elements are connected."
@@ -11149,8 +11149,8 @@
       },
       {
         "de": "Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen.",
-        "vi": "Ví dụ thứ hai: Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen.",
-        "en": "Second example: Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen.",
+        "vi": "Theo Müller (2022), hiệu ứng này chỉ có thể được chứng minh một phần.",
+        "en": "According to Müller (2022), this effect can only be demonstrated in part.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -11158,8 +11158,8 @@
       },
       {
         "de": "Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
-        "vi": "Ví dụ vận dụng: Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
-        "en": "Applied example: Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
+        "vi": "Do cỡ mẫu hạn chế, không thể khái quát hóa các kết quả.",
+        "en": "The results cannot be generalized because of the limited sample size.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -11328,40 +11328,40 @@
       {
         "speaker": "A",
         "de": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht.",
-        "vi": "Văn phong khoa học – câu mẫu 1.",
-        "en": "Văn phong khoa học – model sentence 1."
+        "vi": "Nghiên cứu này gợi ý rằng có tồn tại một mối liên hệ.",
+        "en": "The present study suggests that a correlation exists."
       },
       {
         "speaker": "B",
         "de": "Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen.",
-        "vi": "Văn phong khoa học – câu mẫu 2.",
-        "en": "Văn phong khoa học – model sentence 2."
+        "vi": "Theo Müller (2022), hiệu ứng này chỉ có thể được chứng minh một phần.",
+        "en": "According to Müller (2022), this effect can only be demonstrated in part."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
-        "vi": "Văn phong khoa học – câu mẫu 3.",
-        "en": "Văn phong khoa học – model sentence 3."
+        "vi": "Do cỡ mẫu hạn chế, không thể khái quát hóa các kết quả.",
+        "en": "The results cannot be generalized because of the limited sample size."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Wissenschaft – Lesetext",
-      "text": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen. Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen. Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
       "translation": {
-        "vi": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen. Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. Laut Müller (2022) lässt sich dieser Effekt nur teilweise nachweisen. Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Nghiên cứu này gợi ý rằng có tồn tại một mối liên hệ. Theo Müller (2022), hiệu ứng này chỉ có thể được chứng minh một phần. Do cỡ mẫu hạn chế, không thể khái quát hóa các kết quả.",
+        "en": "The present study suggests that a correlation exists. According to Müller (2022), this effect can only be demonstrated in part. The results cannot be generalized because of the limited sample size."
       },
       "questions": [
         {
@@ -11630,8 +11630,8 @@
     "patterns": [
       {
         "de": "Das kommt überhaupt nicht infrage.",
-        "vi": "Ví dụ trọng tâm: Das kommt überhaupt nicht infrage.",
-        "en": "Core example: Das kommt überhaupt nicht infrage.",
+        "vi": "Điều đó hoàn toàn không được đặt ra.",
+        "en": "That is completely out of the question.",
         "explanation": {
           "vi": "Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh. Observe finite-verb placement and how the clause elements are connected."
@@ -11639,8 +11639,8 @@
       },
       {
         "de": "Er hat die Angelegenheit auf die lange Bank geschoben.",
-        "vi": "Ví dụ thứ hai: Er hat die Angelegenheit auf die lange Bank geschoben.",
-        "en": "Second example: Er hat die Angelegenheit auf die lange Bank geschoben.",
+        "vi": "Anh ấy đã trì hoãn vấn đề này hết lần này đến lần khác.",
+        "en": "He has kept putting the matter off.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -11648,8 +11648,8 @@
       },
       {
         "de": "Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
-        "vi": "Ví dụ vận dụng: Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
-        "en": "Applied example: Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
+        "vi": "Với phát biểu này, cô ấy đã nói trúng vấn đề.",
+        "en": "With this statement, she hit the nail on the head.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -11818,40 +11818,40 @@
       {
         "speaker": "A",
         "de": "Das kommt überhaupt nicht infrage.",
-        "vi": "Thành ngữ và sắc thái – câu mẫu 1.",
-        "en": "Thành ngữ và sắc thái – model sentence 1."
+        "vi": "Điều đó hoàn toàn không được đặt ra.",
+        "en": "That is completely out of the question."
       },
       {
         "speaker": "B",
         "de": "Er hat die Angelegenheit auf die lange Bank geschoben.",
-        "vi": "Thành ngữ và sắc thái – câu mẫu 2.",
-        "en": "Thành ngữ và sắc thái – model sentence 2."
+        "vi": "Anh ấy đã trì hoãn vấn đề này hết lần này đến lần khác.",
+        "en": "He has kept putting the matter off."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
-        "vi": "Thành ngữ và sắc thái – câu mẫu 3.",
-        "en": "Thành ngữ và sắc thái – model sentence 3."
+        "vi": "Với phát biểu này, cô ấy đã nói trúng vấn đề.",
+        "en": "With this statement, she hit the nail on the head."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Redewendungen – Lesetext",
-      "text": "Das kommt überhaupt nicht infrage. Er hat die Angelegenheit auf die lange Bank geschoben. Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Das kommt überhaupt nicht infrage. Er hat die Angelegenheit auf die lange Bank geschoben. Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
       "translation": {
-        "vi": "Das kommt überhaupt nicht infrage. Er hat die Angelegenheit auf die lange Bank geschoben. Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Das kommt überhaupt nicht infrage. Er hat die Angelegenheit auf die lange Bank geschoben. Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Điều đó hoàn toàn không được đặt ra. Anh ấy đã trì hoãn vấn đề này hết lần này đến lần khác. Với phát biểu này, cô ấy đã nói trúng vấn đề.",
+        "en": "That is completely out of the question. He has kept putting the matter off. With this statement, she hit the nail on the head."
       },
       "questions": [
         {
@@ -12116,8 +12116,8 @@
     "patterns": [
       {
         "de": "Zunächst möchte ich den Hintergrund des Themas skizzieren.",
-        "vi": "Ví dụ trọng tâm: Zunächst möchte ich den Hintergrund des Themas skizzieren.",
-        "en": "Core example: Zunächst möchte ich den Hintergrund des Themas skizzieren.",
+        "vi": "Trước hết, tôi muốn phác thảo bối cảnh của chủ đề.",
+        "en": "First, I would like to outline the background to the topic.",
         "explanation": {
           "vi": "Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận. Observe finite-verb placement and how the clause elements are connected."
@@ -12125,8 +12125,8 @@
       },
       {
         "de": "Im Folgenden gehe ich auf zwei zentrale Aspekte ein.",
-        "vi": "Ví dụ thứ hai: Im Folgenden gehe ich auf zwei zentrale Aspekte ein.",
-        "en": "Second example: Im Folgenden gehe ich auf zwei zentrale Aspekte ein.",
+        "vi": "Sau đây, tôi sẽ đề cập đến hai khía cạnh trọng tâm.",
+        "en": "In the following, I will address two central aspects.",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -12134,8 +12134,8 @@
       },
       {
         "de": "Abschließend lässt sich festhalten, dass ...",
-        "vi": "Ví dụ vận dụng: Abschließend lässt sich festhalten, dass ...",
-        "en": "Applied example: Abschließend lässt sich festhalten, dass ...",
+        "vi": "Cuối cùng, có thể kết luận rằng ...",
+        "en": "To conclude, it can be stated that ...",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -12304,40 +12304,40 @@
       {
         "speaker": "A",
         "de": "Zunächst möchte ich den Hintergrund des Themas skizzieren.",
-        "vi": "Thuyết trình – câu mẫu 1.",
-        "en": "Thuyết trình – model sentence 1."
+        "vi": "Trước hết, tôi muốn phác thảo bối cảnh của chủ đề.",
+        "en": "First, I would like to outline the background to the topic."
       },
       {
         "speaker": "B",
         "de": "Im Folgenden gehe ich auf zwei zentrale Aspekte ein.",
-        "vi": "Thuyết trình – câu mẫu 2.",
-        "en": "Thuyết trình – model sentence 2."
+        "vi": "Sau đây, tôi sẽ đề cập đến hai khía cạnh trọng tâm.",
+        "en": "In the following, I will address two central aspects."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Abschließend lässt sich festhalten, dass ...",
-        "vi": "Thuyết trình – câu mẫu 3.",
-        "en": "Thuyết trình – model sentence 3."
+        "vi": "Cuối cùng, có thể kết luận rằng ...",
+        "en": "To conclude, it can be stated that ..."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Vortrag – Lesetext",
-      "text": "Zunächst möchte ich den Hintergrund des Themas skizzieren. Im Folgenden gehe ich auf zwei zentrale Aspekte ein. Abschließend lässt sich festhalten, dass ... In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Zunächst möchte ich den Hintergrund des Themas skizzieren. Im Folgenden gehe ich auf zwei zentrale Aspekte ein. Abschließend lässt sich festhalten, dass ...",
       "translation": {
-        "vi": "Zunächst möchte ich den Hintergrund des Themas skizzieren. Im Folgenden gehe ich auf zwei zentrale Aspekte ein. Abschließend lässt sich festhalten, dass ... Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Zunächst möchte ich den Hintergrund des Themas skizzieren. Im Folgenden gehe ich auf zwei zentrale Aspekte ein. Abschließend lässt sich festhalten, dass ... In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Trước hết, tôi muốn phác thảo bối cảnh của chủ đề. Sau đây, tôi sẽ đề cập đến hai khía cạnh trọng tâm. Cuối cùng, có thể kết luận rằng ...",
+        "en": "First, I would like to outline the background to the topic. In the following, I will address two central aspects. To conclude, it can be stated that ..."
       },
       "questions": [
         {
@@ -12600,8 +12600,8 @@
     "patterns": [
       {
         "de": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz.",
-        "vi": "Ví dụ trọng tâm: Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz.",
-        "en": "Core example: Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz.",
+        "vi": "Lập luận này tuy có thể hiểu được, nhưng vẫn chưa xem xét đầy đủ vấn đề.",
+        "en": "Although the argument is understandable, it does not go far enough.",
         "explanation": {
           "vi": "Liên kết lập luận, phản biện và kết luận có điều kiện. Quan sát vị trí động từ đã chia và cách liên kết các thành phần trong câu.",
           "en": "Focus: Liên kết lập luận, phản biện và kết luận có điều kiện. Observe finite-verb placement and how the clause elements are connected."
@@ -12609,8 +12609,8 @@
       },
       {
         "de": "Daraus folgt jedoch nicht zwangsläufig, dass ...",
-        "vi": "Ví dụ thứ hai: Daraus folgt jedoch nicht zwangsläufig, dass ...",
-        "en": "Second example: Daraus folgt jedoch nicht zwangsläufig, dass ...",
+        "vi": "Tuy nhiên, từ đó không nhất thiết suy ra rằng ...",
+        "en": "However, it does not necessarily follow from this that ...",
         "explanation": {
           "vi": "So sánh cấu trúc này với câu chính; chú ý dấu hiệu ngữ pháp quyết định cách dùng.",
           "en": "Compare this structure with a main clause and identify the grammatical cue governing its use."
@@ -12618,8 +12618,8 @@
       },
       {
         "de": "Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
-        "vi": "Ví dụ vận dụng: Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
-        "en": "Applied example: Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
+        "vi": "Sau khi cân nhắc mọi khía cạnh, giải pháp này có vẻ có thể chấp nhận được.",
+        "en": "Having weighed all aspects, the solution appears defensible.",
         "explanation": {
           "vi": "Dùng mẫu câu trong tình huống thực tế; thay thông tin nhưng giữ nguyên cấu trúc cốt lõi.",
           "en": "Apply the pattern in context: substitute the information while retaining the core structure."
@@ -12788,40 +12788,40 @@
       {
         "speaker": "A",
         "de": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz.",
-        "vi": "Bài luận quan điểm – câu mẫu 1.",
-        "en": "Bài luận quan điểm – model sentence 1."
+        "vi": "Lập luận này tuy có thể hiểu được, nhưng vẫn chưa xem xét đầy đủ vấn đề.",
+        "en": "Although the argument is understandable, it does not go far enough."
       },
       {
         "speaker": "B",
         "de": "Daraus folgt jedoch nicht zwangsläufig, dass ...",
-        "vi": "Bài luận quan điểm – câu mẫu 2.",
-        "en": "Bài luận quan điểm – model sentence 2."
+        "vi": "Tuy nhiên, từ đó không nhất thiết suy ra rằng ...",
+        "en": "However, it does not necessarily follow from this that ..."
       },
       {
         "speaker": "A",
         "de": "Können Sie das bitte genauer erklären?",
-        "vi": "Bạn có thể giải thích điều đó cụ thể hơn không?",
-        "en": "Could you explain that in more detail, please?"
+        "vi": "Bạn có thể vui lòng giải thích điều đó cụ thể hơn không?",
+        "en": "Could you please explain that in more detail?"
       },
       {
         "speaker": "B",
         "de": "Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
-        "vi": "Bài luận quan điểm – câu mẫu 3.",
-        "en": "Bài luận quan điểm – model sentence 3."
+        "vi": "Sau khi cân nhắc mọi khía cạnh, giải pháp này có vẻ có thể chấp nhận được.",
+        "en": "Having weighed all aspects, the solution appears defensible."
       },
       {
         "speaker": "A",
         "de": "Vielen Dank. Jetzt ist es klarer.",
-        "vi": "Cảm ơn. Bây giờ đã rõ hơn.",
+        "vi": "Cảm ơn. Bây giờ mọi thứ đã rõ hơn.",
         "en": "Thank you. It is clearer now."
       }
     ],
     "reading": {
       "title": "Stellungnahme – Lesetext",
-      "text": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. Daraus folgt jedoch nicht zwangsläufig, dass ... Unter Abwägung aller Aspekte erscheint die Lösung vertretbar. In diesem Zusammenhang ist es wichtig, die passenden Begriffe zu verwenden und die Aussage klar zu begründen.",
+      "text": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. Daraus folgt jedoch nicht zwangsläufig, dass ... Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
       "translation": {
-        "vi": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. Daraus folgt jedoch nicht zwangsläufig, dass ... Unter Abwägung aller Aspekte erscheint die Lösung vertretbar. Trong ngữ cảnh này, điều quan trọng là sử dụng thuật ngữ phù hợp và giải thích rõ ý kiến.",
-        "en": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. Daraus folgt jedoch nicht zwangsläufig, dass ... Unter Abwägung aller Aspekte erscheint die Lösung vertretbar. In this context, it is important to use appropriate terms and explain the point clearly."
+        "vi": "Lập luận này tuy có thể hiểu được, nhưng vẫn chưa xem xét đầy đủ vấn đề. Tuy nhiên, từ đó không nhất thiết suy ra rằng ... Sau khi cân nhắc mọi khía cạnh, giải pháp này có vẻ có thể chấp nhận được.",
+        "en": "Although the argument is understandable, it does not go far enough. However, it does not necessarily follow from this that ... Having weighed all aspects, the solution appears defensible."
       },
       "questions": [
         {
