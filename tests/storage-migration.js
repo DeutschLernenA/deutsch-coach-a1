@@ -72,7 +72,7 @@ vm.runInNewContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context, 
 
 setTimeout(() => {
   const migrated = JSON.parse(storage.get('deutschCoach90'));
-  assert.equal(migrated.version, 6);
+  assert.equal(migrated.version, 7);\n  assert.ok(Array.isArray(migrated.completedLessonIds));
   assert.deepEqual(Array.from(migrated.completed), [1, 4]);
   assert.equal(migrated.activeLesson, 3);
   assert.equal(migrated.activeStep, 3);
@@ -83,5 +83,5 @@ setTimeout(() => {
   assert.equal(migrated.mistakes[0].id, 'old-mistake');
   assert.deepEqual(Array.from(migrated.studyDays), ['2026-12-29']);
   assert.equal(document.getElementById('lessonStat').textContent, 2);
-  console.log('PASS: localStorage v4 → v6 migration preserves completed lessons, active lesson, reviews, mistakes and study dates.');
+  console.log('PASS: localStorage v4 → v7 migration preserves legacy progress and writes stable lesson references.');
 }, 100);
