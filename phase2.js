@@ -1,0 +1,58 @@
+(() => {
+'use strict';
+const $=id=>document.getElementById(id);
+const passages=[
+{id:'r1',title:'Ein normaler Arbeitstag',text:'Ich heiße Lara und wohne in München. Von Montag bis Freitag arbeite ich in einem Büro. Ich fahre mit dem Bus zur Arbeit. Um acht Uhr beginnt mein Arbeitstag. In der Mittagspause esse ich mit meinen Kollegen. Um fünf Uhr fahre ich nach Hause.',vi:'Tôi tên Lara và sống ở Munich. Từ thứ Hai đến thứ Sáu tôi làm việc trong văn phòng. Tôi đi xe buýt đến chỗ làm. Ngày làm việc bắt đầu lúc tám giờ. Trong giờ nghỉ trưa tôi ăn cùng đồng nghiệp. Lúc năm giờ tôi về nhà.',q:[['Wo wohnt Lara?',['Berlin','München','Hamburg'],1],['Wie fährt sie zur Arbeit?',['Mit dem Bus','Mit dem Zug','Zu Fuß'],0],['Wann beginnt ihr Arbeitstag?',['Um sieben Uhr','Um acht Uhr','Um neun Uhr'],1]]},
+{id:'r2',title:'Ein Wochenende in Köln',text:'Am Samstag besucht Tom seine Freundin Mia in Köln. Sie treffen sich um zehn Uhr am Bahnhof. Zuerst trinken sie Kaffee. Danach gehen sie in die Altstadt und machen Fotos. Am Nachmittag essen sie Pizza. Am Sonntag fährt Tom mit dem Zug nach Bonn zurück.',vi:'Thứ Bảy Tom đến thăm bạn Mia ở Cologne. Họ gặp nhau lúc mười giờ tại nhà ga. Đầu tiên họ uống cà phê. Sau đó họ đi vào phố cổ và chụp ảnh. Buổi chiều họ ăn pizza. Chủ nhật Tom đi tàu về Bonn.',q:[['Wen besucht Tom?',['Mia','Seinen Bruder','Seine Mutter'],0],['Wo treffen sie sich?',['Im Café','Am Bahnhof','Im Park'],1],['Wann fährt Tom zurück?',['Am Samstag','Am Sonntag','Am Montag'],1]]},
+{id:'r3',title:'Eine neue Wohnung',text:'Nina sucht eine neue Wohnung. Sie arbeitet in Frankfurt und möchte in der Nähe vom Bahnhof wohnen. Die Wohnung hat zwei Zimmer, eine Küche und ein kleines Bad. Die Miete kostet 650 Euro im Monat. Am Freitag besichtigt Nina die Wohnung.',vi:'Nina đang tìm căn hộ mới. Cô làm việc ở Frankfurt và muốn sống gần nhà ga. Căn hộ có hai phòng, một bếp và phòng tắm nhỏ. Tiền thuê là 650 euro mỗi tháng. Thứ Sáu Nina đi xem căn hộ.',q:[['Wo arbeitet Nina?',['In Köln','In Frankfurt','In Bonn'],1],['Wie viele Zimmer hat die Wohnung?',['Ein','Zwei','Drei'],1],['Wie viel kostet die Miete?',['560 Euro','600 Euro','650 Euro'],2]]}
+];
+const prompts=[
+['Stell dich kurz vor','Giới thiệu tên, nơi sống, công việc/học tập và một sở thích.','Ich heiße ... Ich wohne in ...'],
+['Mein Tagesablauf','Mô tả giờ thức dậy, học/làm, bữa ăn và buổi tối.','Ich stehe um ... Uhr auf. Danach ...'],
+['Meine Stadt','Giới thiệu thành phố, phương tiện đi lại và một địa điểm yêu thích.','Ich wohne in ... In meiner Stadt ...']
+];
+let timer=null;
+const get=()=>window.DeutschCoach&&window.DeutschCoach.getState();
+const persist=()=>window.DeutschCoach&&window.DeutschCoach.saveState();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const count=s=>(String(s).trim().match(/\S+/g)||[]).length;
+function ensure(){const s=get();if(!s)return null;s.phase2=s.phase2&&typeof s.phase2==='object'?s.phase2:{reading:null,writing:[]};if(!Array.isArray(s.phase2.writing))s.phase2.writing=[];return s;}
+function remain(x){return Math.max(0,x.duration-(Date.now()-x.started));}
+function renderReading(){
+ const s=ensure(),host=$('p2Reading');if(!s||!host)return;
+ const x=s.phase2.reading;
+ if(!x||x.done){
+  host.innerHTML=(x&&x.done?'<p class="notice">Kết quả gần nhất: '+x.score+'/'+x.total+' câu đúng.</p>':'')+'<label>Thời lượng <select id="p2Duration" class="input"><option value="5">5 phút</option><option value="8" selected>8 phút</option><option value="10">10 phút</option></select></label>'+passages.map(p=>'<div class="wordcard"><b>'+esc(p.title)+'</b><p class="small muted">'+p.q.length+' câu hỏi · A1</p><button class="btn primary" data-p2-start="'+p.id+'">Bắt đầu</button></div>').join('');
+  host.querySelectorAll('[data-p2-start]').forEach(b=>b.onclick=()=>{const p=passages.find(v=>v.id===b.dataset.p2Start);s.phase2.reading={id:p.id,started:Date.now(),duration:Number($('p2Duration').value)*60000,answers:{},done:false};persist();renderReading();});
+  return;
+ }
+ const p=passages.find(v=>v.id===x.id)||passages[0];
+ host.innerHTML='<div class="row"><b>'+esc(p.title)+'</b><span class="p2-timer" id="p2Timer"></span></div><p class="reading-text">'+esc(p.text)+'</p><details><summary>Bản dịch tiếng Việt</summary><p>'+esc(p.vi)+'</p></details>'+p.q.map((q,i)=>'<div class="p2-question"><b>'+(i+1)+'. '+esc(q[0])+'</b>'+q[1].map((v,j)=>'<label><input type="radio" name="p2q'+i+'" value="'+j+'" '+(x.answers[i]===j?'checked':'')+'> '+esc(v)+'</label>').join('')+'</div>').join('')+'<p class="small muted">Hết giờ không khóa bài. Bạn vẫn có thể nộp bài.</p><button class="btn primary" id="p2Submit">Nộp bài đọc</button>';
+ host.querySelectorAll('input[type=radio]').forEach(el=>el.onchange=()=>{x.answers[Number(el.name.slice(3))]=Number(el.value);persist();});
+ $('p2Submit').onclick=()=>{x.score=p.q.reduce((n,q,i)=>n+(x.answers[i]===q[2]?1:0),0);x.total=p.q.length;x.done=true;x.finished=Date.now();s.mistakes=Array.isArray(s.mistakes)?s.mistakes:[];p.q.forEach((q,i)=>{if(x.answers[i]!==undefined&&x.answers[i]!==q[2])s.mistakes.push({id:'p2-'+p.id+'-'+i+'-'+Date.now(),title:q[0],detail:'Đáp án đúng: '+q[1][q[2]],domain:'reading',at:Date.now()});});persist();renderReading();renderDiagnosis();};
+ if(timer)clearInterval(timer);
+ const tick=()=>{const el=$('p2Timer');if(!el)return;const ms=remain(x);el.textContent=ms===0?'Hết giờ':String(Math.floor(ms/60000)).padStart(2,'0')+':'+String(Math.floor(ms%60000/1000)).padStart(2,'0');};
+ tick();timer=setInterval(tick,1000);
+}
+function renderWriting(){
+ const s=ensure(),host=$('p2Writing');if(!s||!host)return;
+ const old=s.phase2.writing[0]||{},idx=Number.isInteger(old.promptIndex)?old.promptIndex:0,p=prompts[idx];
+ const rubric=[['task','Đáp ứng đủ các ý trong đề bài'],['order','Động từ và trật tự từ đúng'],['nouns','Danh từ viết hoa; mạo từ phù hợp'],['vocab','Từ vựng phù hợp, ít lặp từ'],['clarity','Chính tả, dấu câu và câu dễ hiểu']];
+ host.innerHTML='<label>Chủ đề <select id="p2Prompt" class="input">'+prompts.map((v,i)=>'<option value="'+i+'" '+(i===idx?'selected':'')+'>'+v[0]+'</option>').join('')+'</select></label><p id="p2Task">'+p[1]+'</p><p class="small muted">Gợi ý: '+p[2]+'</p><textarea id="p2Draft" class="input" rows="5" placeholder="Viết khoảng 30 từ bằng tiếng Đức...">'+esc(old.text||'')+'</textarea><p><b id="p2Count">'+count(old.text||'')+'</b> từ · mục tiêu khoảng 30 từ</p><div class="p2-meter"><i id="p2Meter" style="width:'+Math.min(100,count(old.text||'')/30*100)+'%"></i></div><h4>Rubric tự chấm · mỗi tiêu chí 0 hoặc 2 điểm</h4><div class="p2-rubric">'+rubric.map(([id,label])=>'<label><input type="checkbox" data-rubric="'+id+'" '+((old.rubric||[]).includes(id)?'checked':'')+'> '+label+'</label>').join('')+'</div><button class="btn primary" id="p2Save">Lưu bài và tự chấm</button><p id="p2Result" class="notice small">'+(old.savedAt?'Lần lưu trước: '+old.wordCount+' từ · '+(old.rubric||[]).length*2+'/10 điểm.':'Tự đánh dấu các tiêu chí bạn đã đáp ứng.')+'</p>';
+ $('p2Prompt').onchange=()=>{$('p2Task').textContent=prompts[Number($('p2Prompt').value)][1];};
+ $('p2Draft').oninput=()=>{$('p2Count').textContent=count($('p2Draft').value);$('p2Meter').style.width=Math.min(100,count($('p2Draft').value)/30*100)+'%';};
+ $('p2Save').onclick=()=>{const text=$('p2Draft').value.trim(),rubricIds=[...host.querySelectorAll('[data-rubric]:checked')].map(el=>el.dataset.rubric);s.phase2.writing.unshift({promptIndex:Number($('p2Prompt').value),text,wordCount:count(text),rubric:rubricIds,savedAt:Date.now()});s.phase2.writing=s.phase2.writing.slice(0,20);persist();$('p2Result').textContent='Đã lưu: '+count(text)+' từ · '+rubricIds.length*2+'/10 điểm tự chấm. Đây không phải điểm do hệ thống tự đánh giá.';};
+}
+function renderDiagnosis(){
+ const s=ensure(),host=$('p2Diagnosis');if(!s||!host)return;
+ const records=[...(s.mistakes||[]),...(s.reviews||[])],groups=[
+ ['Ngữ pháp / cấu trúc câu',r=>/grammar|syntax|verb|article|case|preposition|modal|past|ngữ pháp|động từ|mạo từ/i.test(String(r.domain||r.type||r.tag||''))],
+ ['Từ vựng',r=>/vocab|word|từ vựng/i.test(String(r.domain||r.type||r.tag||''))],
+ ['Đọc hiểu',r=>/reading|lesen|đọc hiểu/i.test(String(r.domain||r.type||r.tag||''))]
+ ];
+ const counts=groups.map(([label,test])=>({label,count:records.filter(test).length})).sort((a,b)=>b.count-a.count),tagged=counts.reduce((n,x)=>n+x.count,0);
+ if(tagged<3){host.innerHTML='<div class="notice">Chưa đủ dữ liệu để kết luận 3 điểm yếu đáng tin cậy. Có '+records.length+' bản ghi lỗi/ôn tập, nhưng chỉ '+tagged+' bản ghi phân loại được. Hãy tiếp tục luyện tập; chẩn đoán sẽ cập nhật khi dữ liệu tăng.</div>';return;}
+ host.innerHTML='<p class="small muted">'+tagged+'/'+records.length+' bản ghi được phân loại. Đây là số lần xuất hiện trong lịch sử, không phải tỷ lệ năng lực tuyệt đối.</p>'+counts.slice(0,3).map((x,i)=>'<div class="wordcard"><div class="row"><b>'+(i+1)+'. '+x.label+'</b><b>'+x.count+'</b></div><div class="p2-meter"><i style="width:'+Math.round(x.count/Math.max(...counts.map(v=>v.count))*100)+'%"></i></div></div>').join('');
+}
+window.renderPhase2=()=>{if(timer)clearInterval(timer);renderReading();renderWriting();renderDiagnosis();};
+})();
