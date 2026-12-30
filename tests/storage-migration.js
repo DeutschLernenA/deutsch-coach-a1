@@ -18,6 +18,7 @@ const original = {
   theme: 'light'
 };
 storage.set('deutschCoach90', JSON.stringify(original));
+storage.set('deutschCoachProfileV1', JSON.stringify({ id: 'test-profile', name: 'Test' }));
 
 class FakeElement {
   constructor(id) {
@@ -57,6 +58,7 @@ const context = {
   localStorage,
   fetch,
   structuredClone,
+  crypto: { randomUUID: () => 'test-profile' },
   console,
   Date,
   Math,
@@ -71,7 +73,7 @@ const context = {
 vm.runInNewContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context, { filename: 'app.js' });
 
 setTimeout(() => {
-  const migrated = JSON.parse(storage.get('deutschCoach90'));
+  const migrated = JSON.parse(storage.get('deutschCoachProgressV2:test-profile'));
   assert.equal(migrated.version, 7);
   assert.deepEqual(Array.from(migrated.completedLessonIds), ['A1-02', 'A1-06']);
   assert.equal(migrated.activeLessonId, 'A1-SUPP-01');
@@ -86,5 +88,5 @@ setTimeout(() => {
   assert.equal(migrated.mistakes[0].id, 'old-mistake');
   assert.deepEqual(Array.from(migrated.studyDays), ['2026-12-29']);
   assert.equal(document.getElementById('lessonStat').textContent, 2);
-  console.log('PASS: localStorage v4 → v7 migration preserves legacy progress and writes stable lesson references.');
+  console.log('PASS: legacy localStorage migrates into a profile-scoped key and preserves progress.');
 }, 100);
