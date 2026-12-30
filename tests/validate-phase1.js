@@ -184,7 +184,7 @@ assert.match(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0]
 
 assert.match(html, /id="startA0"/);
 assert.match(js, /startA0/);
-assert.match(js, /Sao chép câu hỏi để hỏi AI/);
+assert.match(html, /Sao chép câu hỏi/);
 
 assert.match(html, /data-page="practice"/);
 assert.match(html, /id="p2Reading"/);
