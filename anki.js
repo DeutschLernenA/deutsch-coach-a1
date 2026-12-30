@@ -2,74 +2,53 @@
   'use strict';
 
   const $ = (id) => document.getElementById(id);
-  const POS_LABELS = {
-    noun: 'Danh từ', verb: 'Động từ', adj: 'Tính từ', adv: 'Trạng từ', pron: 'Đại từ',
-    prep: 'Giới từ', conj: 'Liên từ', part: 'Tiểu từ', num: 'Số từ', aux: 'Trợ động từ',
-    art: 'Mạo từ', interj: 'Thán từ'
-  };
-  let dataset = null;
-  let loading = null;
-  let searchText = '';
-  let posFilter = 'all';
-  let showDrafts = true;
-  let levelFilter = 'all';
-  let visibleLimit = 100;
-
+  const engine = () => window.DeutschCoachVocabEngine;
+  const api = () => window.DeutschCoach || null;
+  const learnerState = () => api()?.getState?.() || null;
   const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
-  const api = () => window.DeutschCoach || null;
-  const state = () => api()?.getState?.() || null;
-  const hasGermanWord = (entry) => Boolean(entry?.german?.display || entry?.german?.lemma);
-  const isNoun = (entry) => (entry?.partOfSpeech || []).includes('noun');
-  const englishMeanings = (entry) => (entry?.meanings || []).map((meaning) => meaning.definitionEN).filter(Boolean);
-  const hasEnglishMeaning = (entry) => englishMeanings(entry).length > 0;
-  const primaryMeaning = (entry) => englishMeanings(entry)[0] || 'No English gloss in source';
-  const article = (entry) => entry?.german?.articleStatus === 'source-agrees'
-    ? (entry.german.article || entry.german.articleInDisplay || '') : '';
-  const pluralData = (entry) => entry?.plural || entry?.german?.plural || {};
-  const pluralForm = (entry) => pluralData(entry).status === 'explicit-form-present'
-    ? (pluralData(entry).fullForm || pluralData(entry).explicitForm || '') : '';
-  const LEVELS = ['A1', 'A2', 'B1', 'B2+'];
-  const levelFilterLabel = (level) => level === 'B2+' ? 'B2+ · nguồn gộp B2/C1' : level;
-  const FLAG_LABELS = {
-    possible_same_lemma_different_entry: 'Có cùng lemma nhưng khác từ loại/nghĩa; được giữ riêng.',
-    missing_or_ambiguous_plural_information: 'Nguồn thiếu hoặc không ghi rõ dạng số nhiều.',
-    ambiguous_gender: 'Nguồn có nhiều khả năng về giống danh từ.',
-    singular_article_not_available: 'Không có mạo từ số ít xác định trong nguồn.',
-    article_gender_conflict: 'Mạo từ hiển thị và trường giống trong nguồn mâu thuẫn.',
-    missing_primary_english_meaning: 'Thiếu nghĩa tiếng Anh chính.',
-    B2_plus_not_split_into_B2_and_C1: 'Nguồn chỉ ghi B2+; không thể xác định riêng B2 hay C1.',
-    missing_IPA: 'Nguồn thiếu phiên âm IPA.',
-    missing_verb_conjugation: 'Nguồn thiếu bảng chia động từ.'
-  };
 
-  const firstExample = (entry) => (entry?.examples || []).find((example) => example.de) || null;
+  let dataset = null;
+  let loading = null;
+  let mode = 'flashcards';
+  let searchText = '';
+  let levelFilter = 'all';
+  let posFilter = 'all';
+  let visibleLimit = 50;
+  let flashSession = null;
+  let quizSession = null;
+  let activeEntryId = null;
 
-  function loadDataset() {
-    if (dataset) return Promise.resolve(dataset);
+  const hasGermanWord = (entry) => Boolean(engine()?.wordOf(entry));
+  const hasEnglishMeaning = (entry) => engine()?.meaningsOf(entry).length > 0;
+  const entryId = (entry) => String(entry?.ankiNoteId ?? '');
+
+  async function loadDataset() {
+    if (dataset) return dataset;
     if (loading) return loading;
     loading = Promise.all(Array.from({ length: 6 }, (_, index) => {
-      const name = `data/anki-full-${String(index).padStart(2, '0')}.txt`;
+      const name = 'data/anki-full-' + String(index).padStart(2, '0') + '.txt';
       return fetch(name).then((response) => {
-        if (!response.ok) throw new Error(`Không tải được phần dữ liệu Anki ${index + 1}/6 (${response.status}).`);
+        if (!response.ok) throw new Error('Không tải được phần dữ liệu Anki ' + (index + 1) + '/6 (' + response.status + ').');
         return response.text();
       });
     })).then(async (chunks) => {
-      const base64 = chunks.join('').replace(/\s+/g, '');
-      const binary = atob(base64);
+      const encoded = chunks.join('').replace(/\s+/g, '');
+      const binary = atob(encoded);
       const bytes = new Uint8Array(binary.length);
       for (let index = 0; index < binary.length; index += 1) bytes[index] = binary.charCodeAt(index);
       if (typeof DecompressionStream === 'undefined') {
-        throw new Error('Trình duyệt chưa hỗ trợ giải nén bộ từ vựng ngoại tuyến. Hãy cập nhật Chrome, Edge, Firefox hoặc Safari.');
+        throw new Error('Trình duyệt chưa hỗ trợ giải nén bộ từ vựng. Hãy cập nhật Chrome, Edge, Firefox hoặc Safari.');
       }
-      const decompressed = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-      const data = await new Response(decompressed).json();
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      const data = await new Response(stream).json();
       if (data.schemaVersion !== 2 || !Array.isArray(data.entries) || data.entries.length !== 5009) {
-        throw new Error('Kho từ vựng toàn bộ không đúng phiên bản hoặc thiếu bản ghi (yêu cầu 5.009 mục).');
+        throw new Error('Kho từ vựng không đúng phiên bản hoặc thiếu bản ghi; cần đủ 5.009 mục.');
       }
-      const uniqueIds = new Set(data.entries.map((entry) => entry.ankiNoteId));
-      if (uniqueIds.size !== data.entries.length) throw new Error('Kho Anki có ID ghi chú bị trùng.');
+      if (new Set(data.entries.map(entryId)).size !== data.entries.length) {
+        throw new Error('Kho từ vựng có ID Anki trùng nhau; đã dừng để tránh ghi đè tiến độ.');
+      }
       dataset = data;
       return data;
     }).finally(() => { loading = null; });
@@ -80,86 +59,182 @@
     return dataset?.entries || [];
   }
 
-  function currentEntries() {
+  function filteredEntries() {
     return allEntries().filter((entry) => {
-      if (!showDrafts && !hasEnglishMeaning(entry)) return false;
       if (levelFilter !== 'all' && entry.level !== levelFilter) return false;
       if (posFilter !== 'all' && !(entry.partOfSpeech || []).includes(posFilter)) return false;
       if (!searchText) return true;
-      const haystack = [entry.german?.display, entry.german?.lemma, ...(entry.meanings || []).map((meaning) => meaning.definitionEN), ...(entry.examples || []).flatMap((example) => [example.de, example.en])].join(' ').toLocaleLowerCase();
+      const details = engine().explanationOf(entry);
+      const haystack = [
+        details.word, entry.german?.display, entry.german?.lemma, details.primaryMeaning,
+        ...details.meanings.map((meaning) => meaning.text),
+        ...details.examples.flatMap((example) => [example.de, example.en]),
+        details.ipa, details.level
+      ].join(' ').toLocaleLowerCase();
       return haystack.includes(searchText);
     });
+  }
+
+  function studyProgress() {
+    const state = learnerState();
+    if (!state) return { cards: {}, totalAnswers: 0, correctAnswers: 0 };
+    if (!state.vocabularyStudy || typeof state.vocabularyStudy !== 'object') {
+      state.vocabularyStudy = { cards: {}, totalAnswers: 0, correctAnswers: 0, lastStudyAt: 0 };
+    }
+    if (!state.vocabularyStudy.cards || typeof state.vocabularyStudy.cards !== 'object') state.vocabularyStudy.cards = {};
+    if (!Number.isFinite(state.vocabularyStudy.totalAnswers)) state.vocabularyStudy.totalAnswers = 0;
+    if (!Number.isFinite(state.vocabularyStudy.correctAnswers)) state.vocabularyStudy.correctAnswers = 0;
+    return state.vocabularyStudy;
+  }
+
+  function cardProgress(entry) {
+    const progress = studyProgress();
+    return engine().progressOf(progress, entryId(entry));
+  }
+
+  function saveProgress(entry, rating) {
+    const progress = studyProgress();
+    const previous = engine().progressOf(progress, entryId(entry));
+    progress.cards[entryId(entry)] = engine().applyRating(previous, rating);
+    progress.totalAnswers += 1;
+    if (rating !== 'again') progress.correctAnswers += 1;
+    progress.lastStudyAt = Date.now();
+    api()?.saveState?.();
+    return progress.cards[entryId(entry)];
+  }
+
+  function shuffle(values) {
+    const copy = [...values];
+    for (let index = copy.length - 1; index > 0; index -= 1) {
+      const swap = Math.floor(Math.random() * (index + 1));
+      [copy[index], copy[swap]] = [copy[swap], copy[index]];
+    }
+    return copy;
+  }
+
+  function pickStudyEntries(limit = 10, preferredId = null) {
+    const candidates = filteredEntries().filter((entry) => hasGermanWord(entry) && hasEnglishMeaning(entry));
+    if (preferredId) {
+      const preferred = candidates.find((entry) => entryId(entry) === String(preferredId));
+      if (preferred) return [preferred];
+    }
+    const now = Date.now();
+    const due = [];
+    const fresh = [];
+    const known = [];
+    candidates.forEach((entry) => {
+      const progress = cardProgress(entry);
+      if (!progress.seen) fresh.push(entry);
+      else if (Number(progress.dueAt) <= now) due.push(entry);
+      else known.push(entry);
+    });
+    due.sort((a, b) => {
+      const pa = cardProgress(a), pb = cardProgress(b);
+      const overdueA = now - (Number(pa.dueAt) || 0);
+      const overdueB = now - (Number(pb.dueAt) || 0);
+      return overdueB - overdueA || (Number(pb.incorrect) || 0) - (Number(pa.incorrect) || 0);
+    });
+    const picked = due.slice(0, limit);
+    const remaining = Math.max(0, limit - picked.length);
+    picked.push(...shuffle(fresh).slice(0, remaining));
+    if (picked.length < limit) picked.push(...shuffle(known).slice(0, limit - picked.length));
+    return picked;
   }
 
   function renderSummary() {
     const entries = allEntries();
     const counts = dataset?.auditSummary?.levels || {};
-    const withMeaning = entries.filter(hasEnglishMeaning).length;
-    const missingMeaning = entries.length - withMeaning;
-    const nounCount = entries.filter(isNoun).length;
-    const pluralUnknown = dataset?.auditSummary?.missingPluralInformation ?? 254;
-    const articleConflicts = dataset?.auditSummary?.articleGenderConflicts ?? 13;
-    const warningCount = entries.filter((entry) => (entry.quality?.flags || []).some((flag) => flag !== 'B2_plus_not_split_into_B2_and_C1')).length;
+    const progress = studyProgress();
+    const records = Object.values(progress.cards || {});
+    const known = records.filter((item) => item.status === 'known').length;
+    const learning = records.filter((item) => item.seen && item.status !== 'known').length;
+    const due = records.filter((item) => item.seen && Number(item.dueAt) <= Date.now()).length;
     const host = $('ankiSummary');
-    if (host) host.innerHTML = `<div class="notice small"><b>${entries.length.toLocaleString('vi-VN')} mục từ vựng từ gói Anki gốc</b> · A1 ${counts.A1 || 0} · A2 ${counts.A2 || 0} · B1 ${(counts.B1 || 0).toLocaleString('vi-VN')} · B2+ ${(counts['B2+'] || 0).toLocaleString('vi-VN')}.</div><p class="small muted">${withMeaning.toLocaleString('vi-VN')} mục có nghĩa tiếng Anh · ${missingMeaning} mục thiếu nghĩa chính · ${nounCount.toLocaleString('vi-VN')} danh từ · ${pluralUnknown} mục thiếu/không rõ số nhiều · ${articleConflicts} xung đột mạo từ. Có ${warningCount.toLocaleString('vi-VN')} mục mang cờ cần rà soát; vẫn hiển thị trong kho, nhưng chỉ kiểm tra mạo từ/số nhiều khi nguồn xác nhận.</p><p class="small muted">Nguồn gộp B2+: không thể tách chính xác B2 với C1. Gói gốc không có nghĩa tiếng Việt hoặc chủ đề chuẩn hóa; không tự bịa các trường này.</p>`;
-    const level = $('ankiLevelFilter');
-    if (level && level.options.length <= 1) {
-      LEVELS.forEach((tag) => {
-        const option = document.createElement('option');
-        option.value = tag;
-        option.textContent = `${levelFilterLabel(tag)} (${(counts[tag] || 0).toLocaleString('vi-VN')})`;
-        level.append(option);
-      });
-    }
+    if (!host) return;
+    host.innerHTML =
+      '<div class="vocab-stats">' +
+        '<div class="vocab-stat"><b>' + entries.length.toLocaleString('vi-VN') + '</b><span>Thẻ trong thư viện</span></div>' +
+        '<div class="vocab-stat"><b>' + known.toLocaleString('vi-VN') + '</b><span>Đã nhớ vững</span></div>' +
+        '<div class="vocab-stat"><b>' + learning.toLocaleString('vi-VN') + '</b><span>Đang học</span></div>' +
+        '<div class="vocab-stat"><b>' + due.toLocaleString('vi-VN') + '</b><span>Đến hạn ôn</span></div>' +
+      '</div>' +
+      '<div class="vocab-level-summary">A1 ' + (counts.A1 || 0) + ' · A2 ' + (counts.A2 || 0) +
+      ' · B1 ' + (counts.B1 || 0).toLocaleString('vi-VN') + ' · B2+ ' + (counts['B2+'] || 0).toLocaleString('vi-VN') +
+      ' <span> · nguồn Anki 5.009 mục</span></div>';
     const pos = $('ankiPosFilter');
     if (pos && pos.options.length <= 1) {
-      const posCounts = new Map();
-      entries.forEach((entry) => (entry.partOfSpeech || []).forEach((tag) => posCounts.set(tag, (posCounts.get(tag) || 0) + 1)));
-      [...posCounts.entries()].sort((a, b) => b[1] - a[1]).forEach(([tag, count]) => {
+      const totals = new Map();
+      entries.forEach((entry) => (entry.partOfSpeech || []).forEach((tag) => totals.set(tag, (totals.get(tag) || 0) + 1)));
+      [...totals.entries()].sort((a, b) => b[1] - a[1]).forEach(([tag, count]) => {
         const option = document.createElement('option');
         option.value = tag;
-        option.textContent = `${POS_LABELS[tag] || tag} (${count.toLocaleString('vi-VN')})`;
+        option.textContent = (engine().POS_LABELS[tag] || tag) + ' (' + count + ')';
         pos.append(option);
       });
     }
   }
 
-  function renderEntry(entry) {
-    const meaning = englishMeanings(entry).slice(0, 3).join('; ') || 'Không có nghĩa tiếng Anh trong nguồn.';
-    const example = firstExample(entry);
-    const nounArticle = article(entry);
-    const pluralInfo = pluralData(entry);
-    const plural = pluralInfo.sourceNotation
-      ? `<div class="small muted">Ký hiệu số nhiều từ nguồn: <b>${esc(pluralInfo.sourceNotation)}</b> · chưa tự khai triển thành dạng đầy đủ</div>`
-      : (pluralForm(entry) ? `<div class="small muted">Số nhiều theo nguồn: <b>${esc(pluralForm(entry))}</b></div>` : (isNoun(entry) ? '<div class="small muted">Nguồn không cung cấp dạng số nhiều rõ ràng.</div>' : ''));
-    const flags = (entry.quality?.flags || []).filter((flag) => FLAG_LABELS[flag] && flag !== 'B2_plus_not_split_into_B2_and_C1');
-    const status = flags.length
-      ? `<span class="pill warning">${esc(entry.level || 'Chưa phân loại')} · cần lưu ý</span>`
-      : `<span class="pill">${esc(entry.level || 'Chưa phân loại')}</span>`;
-    const exampleHtml = example ? `<div class="anki-example"><b>${esc(example.de || '')}</b>${example.en ? `<div class="small muted">${esc(example.en)}</div>` : ''}</div>` : '';
-    const conjugation = entry.conjugation?.forms?.length
-      ? `<details class="small"><summary>Bảng chia động từ theo nguồn</summary>${entry.conjugation.forms.map((form) => `<div>${esc(form.person)}: <b>${esc(form.form)}</b></div>`).join('')}</details>` : '';
-    const flagHtml = flags.length
-      ? `<details class="small mt-8"><summary>Lưu ý chất lượng dữ liệu (${flags.length})</summary><ul>${flags.map((flag) => `<li>${esc(FLAG_LABELS[flag] || flag)}</li>`).join('')}</ul></details>` : '';
-    const display = entry.german?.display || entry.german?.lemma || '—';
-    return `<article class="anki-entry"><div class="row"><span class="anki-pos">${esc((entry.partOfSpeech || []).map((tag) => POS_LABELS[tag] || tag).join(' · ') || 'Chưa rõ loại từ')}</span>${status}</div><h3>${esc(display)}</h3>${entry.ipa ? `<div class="small muted">/${esc(entry.ipa)}/</div>` : ''}${nounArticle ? `<div class="small">Mạo từ theo nguồn: <b>${esc(nounArticle)}</b></div>` : (isNoun(entry) ? '<div class="small muted">Mạo từ chưa đủ căn cứ để đưa vào câu hỏi kiểm tra.</div>' : '')}<p>${esc(meaning)}</p>${plural}${exampleHtml}${conjugation}${flagHtml}<div class="actions"><button class="btn small" data-anki-speak="${esc(display)}">🔊 Nghe</button><button class="btn small" data-anki-add="${esc(entry.ankiNoteId)}">＋ Thêm vào SRS</button></div></article>`;
+  function renderExamples(details) {
+    if (!details.examples.length) return '<p class="small muted">Nguồn không có câu ví dụ cho mục này.</p>';
+    return '<div class="vocab-examples"><h4>Ví dụ trong ngữ cảnh</h4>' + details.examples.map((example, index) =>
+      '<div class="vocab-example"><div class="vocab-example-number">Ví dụ ' + (index + 1) + '</div>' +
+      '<div class="vocab-example-de">' + esc(example.de) + '</div>' +
+      (example.en ? '<div class="vocab-example-en">' + esc(example.en) + '</div>' : '') +
+      '</div>'
+    ).join('') + '</div>';
   }
 
-  function renderList() {
-    const host = $('ankiList');
-    if (!host) return;
-    const filtered = currentEntries();
-    const visible = filtered.slice(0, visibleLimit);
-    host.innerHTML = `<div class="small muted mb-8">Đang hiển thị ${visible.length.toLocaleString('vi-VN')}/${filtered.length.toLocaleString('vi-VN')} mục · ${levelFilter === 'all' ? 'mọi cấp độ' : levelFilterLabel(levelFilter)} · ${showDrafts ? 'bao gồm cả mục có cờ cần rà soát.' : 'đã ẩn mục không có nghĩa tiếng Anh.'}</div>` +
-      (visible.length ? visible.map(renderEntry).join('') : '<div class="notice">Không tìm thấy từ phù hợp.</div>') +
-      (filtered.length > visible.length ? '<button class="btn" id="ankiShowMore">Xem thêm 100 từ</button>' : '');
-    host.querySelectorAll('[data-anki-speak]').forEach((button) => button.onclick = () => speak(button.dataset.ankiSpeak));
-    host.querySelectorAll('[data-anki-add]').forEach((button) => button.onclick = () => addEntryToSrs(button.dataset.ankiAdd, button));
-    const more = $('ankiShowMore');
-    if (more) more.onclick = () => { visibleLimit += 100; renderList(); };
+  function renderGrammar(details, entry) {
+    const parts = [];
+    const pos = details.pos.join(' · ') || 'Chưa phân loại';
+    parts.push('<div class="vocab-fact"><span>Từ loại</span><b>' + esc(pos) + '</b></div>');
+    if (details.article) parts.push('<div class="vocab-fact"><span>Mạo từ / giống</span><b>' + esc(details.article) + ' · ' + (details.article === 'der' ? 'giống đực' : (details.article === 'die' ? 'giống cái' : 'giống trung')) + '</b></div>');
+    else if ((entry.partOfSpeech || []).includes('noun')) parts.push('<div class="vocab-fact"><span>Mạo từ / giống</span><b>Chưa đủ căn cứ trong nguồn</b></div>');
+    if (details.explicitPlural) parts.push('<div class="vocab-fact"><span>Số nhiều</span><b>' + esc(details.explicitPlural) + '</b></div>');
+    else if (details.pluralNotation) parts.push('<div class="vocab-fact"><span>Ký hiệu số nhiều nguồn</span><b>' + esc(details.pluralNotation) + '</b></div>');
+    if (details.ipa) parts.push('<div class="vocab-fact"><span>IPA</span><b>/' + esc(details.ipa) + '/</b></div>');
+    if (details.level) parts.push('<div class="vocab-fact"><span>CEFR</span><b>' + esc(details.level) + '</b></div>');
+    let html = '<div class="vocab-facts">' + parts.join('') + '</div>';
+    if (details.conjugationForms.length) {
+      html += '<div class="vocab-conjugation"><h4>Chia động từ · Präsens</h4><div class="vocab-forms">' +
+        details.conjugationForms.map((form) =>
+          '<div class="vocab-form"><span>' + esc(form.person) + '</span><b>' + esc(form.form) + '</b></div>'
+        ).join('') + '</div></div>';
+    }
+    if (details.conjugationText) {
+      html += '<details class="vocab-source-detail"><summary>Dạng quá khứ và ghi chú chia động từ</summary><p>' + esc(details.conjugationText) + '</p></details>';
+    }
+    if (details.wordFamily) {
+      const family = Array.isArray(details.wordFamily) ? details.wordFamily.join(' · ') : String(details.wordFamily);
+      html += '<div class="vocab-source-detail"><b>Word family:</b> ' + esc(family) + '</div>';
+    }
+    if (details.qualityFlags.length) {
+      html += '<details class="vocab-source-detail"><summary>Lưu ý chất lượng nguồn (' + details.qualityFlags.length + ')</summary><ul>' +
+        details.qualityFlags.map((flag) => '<li>' + esc(flag.replaceAll('_', ' ')) + '</li>').join('') + '</ul></details>';
+    }
+    return html;
   }
 
-  function speak(text) {
+  function renderCardExplanation(entry, feedback = false) {
+    const details = engine().explanationOf(entry);
+    const meaningHtml = details.meanings.length
+      ? '<div class="vocab-meaning-list">' + details.meanings.map((meaning, index) =>
+          '<div class="vocab-meaning"><span class="vocab-meaning-index">' + (index + 1) + '</span><div><b>' + esc(meaning.text) + '</b>' +
+          (meaning.partOfSpeech ? '<span class="small muted"> · ' + esc(meaning.partOfSpeech) + '</span>' : '') + '</div></div>'
+        ).join('') + '</div>'
+      : '<p class="small muted">Bản gốc không có nghĩa tiếng Anh cho mục này.</p>';
+    return '<div class="vocab-answer-detail' + (feedback ? ' in-feedback' : '') + '">' +
+      '<div class="vocab-answer-heading"><span>ĐÁP ÁN & GIẢI THÍCH</span><span class="pill">' + esc(details.level) + '</span></div>' +
+      '<h3 class="vocab-answer-word">' + esc(details.word) + '</h3>' +
+      (details.ipa ? '<div class="vocab-answer-ipa">/' + esc(details.ipa) + '/</div>' : '') +
+      '<h4>Nghĩa của từ</h4>' + meaningHtml +
+      renderGrammar(details, entry) +
+      renderExamples(details) +
+      '<p class="vocab-source-note">Nghĩa và ví dụ tiếng Anh được giữ từ bộ Anki gốc. Phần nào nguồn không cung cấp sẽ không được tự suy đoán.</p>' +
+      '</div>';
+  }
+
+  function speech(text) {
     if (!('speechSynthesis' in window) || !text) return;
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
@@ -170,214 +245,375 @@
     window.speechSynthesis.speak(utterance);
   }
 
-  function addEntryToSrs(noteId, button) {
-    const entry = allEntries().find((item) => String(item.ankiNoteId) === String(noteId));
-    const coach = api();
-    if (!entry || !coach?.addReview) return;
-    const word = entry.german?.display || entry.german?.lemma;
-    coach.addReview({
-      id: `anki-${entry.ankiNoteId}-meaning`,
-      type: 'vocabulary',
-      skillTag: 'wortschatz',
-      topicTag: `Anki ${entry.level || 'CEFR'} · Wortschatz`,
-      level: entry.level || null,
-      prompt: `What does “${word}” mean?`,
-      answer: primaryMeaning(entry),
-      explanation: `English meaning from the supplied Anki deck. Vietnamese translation is not present in the source. ${firstExample(entry)?.de || ''}`,
-      step: 0,
-      due: Date.now() + 86_400_000
+  function renderModeTabs() {
+    document.querySelectorAll('[data-vocab-mode]').forEach((button) => {
+      button.classList.toggle('active', button.dataset.vocabMode === mode);
+      button.setAttribute('aria-pressed', button.dataset.vocabMode === mode ? 'true' : 'false');
     });
-    coach.saveState();
-    button.textContent = 'Đã thêm vào SRS ✓';
-    button.disabled = true;
+    const list = $('ankiList');
+    const study = $('ankiStudyArea');
+    if (list) list.classList.toggle('hide', mode !== 'library');
+    if (study) study.classList.toggle('hide', mode === 'library');
   }
 
-  function getCandidatePool() {
-    return allEntries().filter((entry) => hasGermanWord(entry) && hasEnglishMeaning(entry)
-      && (levelFilter === 'all' || entry.level === levelFilter)
-      && (posFilter === 'all' || (entry.partOfSpeech || []).includes(posFilter)));
+  function createFlashSession(preferredId = null) {
+    const entries = pickStudyEntries(10, preferredId);
+    flashSession = { queue: entries.map(entryId), index: 0, flipped: false, repeatCounts: {}, rated: 0, startedAt: Date.now() };
+    activeEntryId = preferredId ? String(preferredId) : null;
   }
 
-  function uniqueDistractors(pool, entry, getValue, answer, count = 3) {
-    const values = [...new Set(pool.filter((item) => item.ankiNoteId !== entry.ankiNoteId).map(getValue).filter((value) => value && value !== answer))];
-    for (let i = values.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [values[i], values[j]] = [values[j], values[i]];
-    }
-    return values.slice(0, count);
-  }
-
-  function buildQuestion(entry, type, pool) {
-    const word = entry.german.display || entry.german.lemma;
-    const example = firstExample(entry);
-    let answer = '';
-    let prompt = '';
-    let skillTag = 'wortschatz';
-    let explanation = '';
-    if (type === 'article') {
-      answer = article(entry);
-      if (!answer) return null;
-      prompt = `Welcher Artikel passt zu „${entry.german.lemma || word}“?`;
-      skillTag = 'artikel';
-      explanation = `Nguồn Anki xác nhận mạo từ ${answer} qua trường hiển thị và trường giống danh từ. Hãy học danh từ cùng mạo từ.`;
-      return { id: `anki-${entry.ankiNoteId}-article`, type, prompt, answer, options: ['der', 'die', 'das'], skillTag, explanation, sourceEntryId: entry.ankiNoteId };
-    }
-    if (type === 'plural') {
-      answer = pluralForm(entry);
-      if (!answer) return null;
-      prompt = `Welche Pluralform ist in der Quelle für „${word}“ ausdrücklich angegeben?`;
-      skillTag = 'plural';
-      explanation = 'Dạng số nhiều được lấy từ trường explicit của dữ liệu nguồn; ứng dụng không tự tạo dạng số nhiều.';
-      const distractors = uniqueDistractors(pool, entry, (item) => pluralForm(item), answer, 3);
-      if (distractors.length < 2) return null;
-      return { id: `anki-${entry.ankiNoteId}-plural`, type, prompt, answer, options: [answer, ...distractors], skillTag, explanation, sourceEntryId: entry.ankiNoteId };
-    }
-    if (type === 'context' && example?.de && entry.german?.lemma) {
-      const lemma = entry.german.lemma.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const match = new RegExp(`(^|[^\\p{L}])(${lemma})(?=$|[^\\p{L}])`, 'iu').exec(example.de);
-      if (match) {
-        answer = match[2];
-        const sentence = example.de.slice(0, match.index) + match[1] + '_____ ' + example.de.slice(match.index + match[0].length).trimStart();
-        prompt = `Welches Wort fehlt im Satz?\n${sentence}`;
-        const distractors = uniqueDistractors(pool.filter((item) => item.partOfSpeech?.some((p) => (entry.partOfSpeech || []).includes(p))), entry, (item) => item.german?.lemma, answer, 3);
-        if (distractors.length >= 2) return { id: `anki-${entry.ankiNoteId}-context`, type, prompt, answer, options: [answer, ...distractors], skillTag, explanation: example.en ? `Example meaning: ${example.en}` : 'Chọn từ đúng theo ngữ cảnh câu mẫu.', sourceEntryId: entry.ankiNoteId };
-      }
-    }
-    if (type === 'word') {
-      answer = word;
-      const meaning = primaryMeaning(entry);
-      prompt = `Which German expression matches “${meaning}”?`;
-      explanation = `“${word}” = ${meaning}. Đây là nghĩa tiếng Anh trong Anki; nguồn không có bản dịch tiếng Việt.`;
-      const distractors = uniqueDistractors(pool.filter((item) => item.partOfSpeech?.some((p) => (entry.partOfSpeech || []).includes(p))), entry, (item) => item.german?.display, answer, 3);
-      if (distractors.length < 2) return null;
-      return { id: `anki-${entry.ankiNoteId}-word`, type, prompt, answer, options: [answer, ...distractors], skillTag, explanation, sourceEntryId: entry.ankiNoteId };
-    }
-    answer = primaryMeaning(entry);
-    prompt = `What does “${word}” mean?`;
-    explanation = `English gloss from the source: ${answer}. ${example?.en || ''}`;
-    const distractors = uniqueDistractors(pool.filter((item) => item.partOfSpeech?.some((p) => (entry.partOfSpeech || []).includes(p))), entry, primaryMeaning, answer, 3);
-    if (distractors.length < 2) return null;
-    return { id: `anki-${entry.ankiNoteId}-meaning`, type: 'meaning', prompt, answer, options: [answer, ...distractors], skillTag, explanation, sourceEntryId: entry.ankiNoteId };
-  }
-
-  function shuffle(values) {
-    const copy = [...values];
-    for (let i = copy.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
-  }
-
-  function prepareQuestionOptions(question) {
-    const options = shuffle([...new Set(question.options)]);
-    return { ...question, options, answerIndex: options.indexOf(question.answer) };
-  }
-
-  function createSession() {
-    const pool = getCandidatePool();
-    const sampled = shuffle(pool).slice(0, 100);
-    const queue = [];
-    const types = ['meaning', 'word', 'context', 'article', 'meaning', 'word', 'context', 'plural', 'meaning', 'word'];
-    for (let i = 0; i < types.length && queue.length < 10; i += 1) {
-      const type = types[i];
-      let question = null;
-      for (const entry of sampled) {
-        if (queue.some((item) => item.sourceEntryId === entry.ankiNoteId)) continue;
-        question = buildQuestion(entry, type, pool);
-        if (question) break;
-      }
-      if (!question) {
-        for (const entry of sampled) {
-          if (queue.some((item) => item.sourceEntryId === entry.ankiNoteId)) continue;
-          question = buildQuestion(entry, 'meaning', pool) || buildQuestion(entry, 'word', pool);
-          if (question) break;
-        }
-      }
-      if (question) queue.push(prepareQuestionOptions(question));
-    }
-    return { queue, index: 0, answers: {}, score: 0, startedAt: Date.now(), done: false };
-  }
-
-  function renderPractice() {
-    const host = $('ankiPractice');
+  function renderFlashcard() {
+    const host = $('ankiStudyArea');
     if (!host) return;
-    const s = state();
-    const session = s?.ankiSession;
-    if (!session || !Array.isArray(session.queue) || !session.queue.length) {
-      host.innerHTML = '<div class="wordcard"><b>Luyện từ vựng 10 câu · A1–B2+</b><p class="small muted">Câu hỏi được trộn giữa nghĩa, nhận diện từ, ngữ cảnh và mạo từ/số nhiều khi nguồn có dữ liệu xác nhận. Không lặp một thẻ trong cùng phiên.</p><button class="btn primary" id="ankiBegin">Bắt đầu luyện →</button></div>';
-      $('ankiBegin').onclick = () => { const coach = api(); if (!coach) return; const fresh = createSession(); if (fresh.queue.length < 5) { host.innerHTML = '<div class="notice">Kho từ vựng chưa đủ dữ liệu để tạo phiên luyện đa dạng.</div>'; return; } coach.getState().ankiSession = fresh; coach.saveState(); renderPractice(); };
+    if (!flashSession || !flashSession.queue.length) createFlashSession();
+    const entry = allEntries().find((item) => entryId(item) === flashSession.queue[flashSession.index]);
+    if (!entry) {
+      host.innerHTML = '<div class="vocab-empty">Không tìm thấy thẻ phù hợp với bộ lọc. Hãy đổi cấp độ hoặc từ loại.</div>';
       return;
     }
-    if (session.done) {
-      const total = session.queue.length;
-      host.innerHTML = `<div class="feedback ${session.score / total >= .7 ? 'good' : 'unknown'}"><h3>Hoàn thành phiên Anki · A1–B2+</h3><p><b>${session.score}/${total}</b> câu đúng (${Math.round(session.score / total * 100)}%).</p><p>Các câu sai hoặc chọn “Không biết” đã được thêm vào SRS để ôn lại.</p><button class="btn primary" id="ankiAgain">Luyện phiên mới →</button></div>`;
-      $('ankiAgain').onclick = () => { api().getState().ankiSession = null; api().saveState(); renderPractice(); };
-      return;
-    }
-    const index = Math.max(0, Math.min(session.queue.length - 1, Number(session.index) || 0));
-    const question = session.queue[index];
-    const chosen = session.answers[index];
-    const answered = chosen !== undefined;
-    host.innerHTML = `<div class="row"><span class="pill">Anki ${levelFilter === 'all' ? 'A1–B2+' : levelFilter} · ${index + 1}/${session.queue.length}</span><span class="small muted">${esc(question.type)}</span></div><div class="progress"><i style="width:${((index + 1) / session.queue.length) * 100}%"></i></div><div class="wordcard"><h3>${esc(question.prompt)}</h3><div class="options mt-8">${question.options.map((option, i) => `<button class="option ${answered && i === question.answerIndex ? 'correct' : ''} ${answered && chosen === i && chosen !== question.answerIndex ? 'wrong' : ''}" data-anki-answer="${i}" ${answered ? 'disabled' : ''}>${i + 1}. ${esc(option)}</button>`).join('')}<button class="option" data-anki-answer="-1" ${answered ? 'disabled' : ''}>? Không biết</button></div>${answered ? `<div class="feedback ${chosen === question.answerIndex ? 'good' : 'bad'}" aria-live="polite"><b>${chosen === question.answerIndex ? 'Chính xác!' : 'Chưa đúng.'}</b><p>Đáp án: <b>${esc(question.answer)}</b></p><p>${esc(question.explanation)}</p></div><button class="btn primary mt-8" id="ankiNext">${index === session.queue.length - 1 ? 'Xem kết quả' : 'Câu tiếp theo →'}</button>` : ''}</div>`;
-    host.querySelectorAll('[data-anki-answer]').forEach((button) => button.onclick = () => {
-      if (session.answers[index] !== undefined) return;
-      const choice = Number(button.dataset.ankiAnswer);
-      session.answers[index] = choice;
-      const correct = choice === question.answerIndex;
-      if (correct) session.score += 1;
-      const coach = api();
-      if (correct) coach?.recordSkillResult?.(question.skillTag, true);
-      else coach?.addMistake?.(question.id, question.prompt, question.answer, question.explanation, 'vocabulary', question.skillTag);
-      coach?.saveState?.();
-      renderPractice();
+    const details = engine().explanationOf(entry);
+    const flipped = flashSession.flipped;
+    const progress = cardProgress(entry);
+    const count = flashSession.index + 1;
+    host.innerHTML =
+      '<div class="vocab-study-top"><div><span class="vocab-mode-kicker">FLASHCARDS · THẺ GHI NHỚ</span><h3>Nhìn từ, tự nhớ nghĩa trước khi lật</h3></div>' +
+      '<div class="vocab-counter">' + count + ' / ' + flashSession.queue.length + '</div></div>' +
+      '<div class="progress vocab-progress"><i style="width:' + (count / flashSession.queue.length * 100) + '%"></i></div>' +
+      '<div class="vocab-flashcard ' + (flipped ? 'is-flipped' : '') + '" id="vocabFlashcard">' +
+        (flipped
+          ? '<div class="vocab-card-back">' + renderCardExplanation(entry) + '</div>'
+          : '<div class="vocab-card-front"><div class="vocab-card-meta"><span class="pill">' + esc(details.level) + '</span><span class="vocab-card-pos">' + esc(details.pos.join(' · ')) + '</span></div>' +
+            '<div class="vocab-card-term">' + esc(details.word) + '</div>' +
+            (details.ipa ? '<div class="vocab-card-ipa">/' + esc(details.ipa) + '/</div>' : '') +
+            '<div class="vocab-card-front-actions"><button class="btn small" id="vocabSpeakFront" type="button">🔊 Nghe phát âm</button></div>' +
+            '<div class="vocab-flip-hint">Nhớ nghĩa trong đầu rồi lật thẻ để kiểm tra</div></div>') +
+      '</div>' +
+      '<div class="vocab-card-actions">' +
+        (!flipped ? '<button class="btn primary vocab-flip-button" id="vocabFlip" type="button">Lật thẻ <span>Space</span></button>' :
+          '<div class="vocab-rating-title">Bạn nhớ từ này ở mức nào?</div>' +
+          '<div class="vocab-ratings">' +
+            '<button class="vocab-rate again" data-vocab-rating="again"><b>1 · Chưa nhớ</b><small>Lặp lại sau vài phút</small></button>' +
+            '<button class="vocab-rate hard" data-vocab-rating="hard"><b>2 · Khó nhớ</b><small>Ôn lại ngày mai</small></button>' +
+            '<button class="vocab-rate good" data-vocab-rating="good"><b>3 · Đã nhớ</b><small>Ôn theo lịch giãn cách</small></button>' +
+            '<button class="vocab-rate easy" data-vocab-rating="easy"><b>4 · Rất dễ</b><small>Tăng khoảng cách ôn</small></button>' +
+          '</div>') +
+      '</div>' +
+      '<div class="vocab-card-navigation"><button class="btn" id="vocabPrevious" ' + (flashSession.index === 0 ? 'disabled' : '') + '>← Trước</button>' +
+        '<span class="small muted">' + (progress.seen ? ('Đã gặp ' + progress.seen + ' lần') : 'Thẻ mới') + '</span>' +
+        '<button class="btn" id="vocabNext">Bỏ qua →</button></div>' +
+      '<div class="vocab-session-footer"><button class="btn small" id="vocabRestart">Trộn và học 10 thẻ mới</button><button class="btn small" data-vocab-mode="learn">Chuyển sang luyện kiểm tra →</button></div>';
+
+    const flip = () => { flashSession.flipped = !flashSession.flipped; renderFlashcard(); };
+    $('vocabFlip')?.addEventListener('click', flip);
+    $('vocabFlashcard')?.addEventListener('click', (event) => {
+      if (event.target.closest('button, summary, a')) return;
+      flip();
     });
-    const next = $('ankiNext');
-    if (next) next.onclick = () => {
-      if (index >= session.queue.length - 1) session.done = true;
-      else session.index = index + 1;
+    $('vocabSpeakFront')?.addEventListener('click', () => speech(details.word));
+    $('vocabPrevious')?.addEventListener('click', () => {
+      if (flashSession.index > 0) flashSession.index -= 1;
+      flashSession.flipped = false; renderFlashcard();
+    });
+    $('vocabNext')?.addEventListener('click', () => advanceFlashcard());
+    $('vocabRestart')?.addEventListener('click', () => { createFlashSession(); renderFlashcard(); });
+    host.querySelectorAll('[data-vocab-rating]').forEach((button) => button.addEventListener('click', () => rateFlashcard(button.dataset.vocabRating)));
+    host.querySelectorAll('[data-vocab-mode]').forEach((button) => button.addEventListener('click', () => switchMode(button.dataset.vocabMode)));
+  }
+
+  function rateFlashcard(rating) {
+    const id = flashSession?.queue?.[flashSession.index];
+    const entry = allEntries().find((item) => entryId(item) === id);
+    if (!entry) return;
+    saveProgress(entry, rating);
+    api()?.recordSkillResult?.('wortschatz', rating !== 'again');
+    if (rating === 'again' && (flashSession.repeatCounts[id] || 0) < 1) {
+      flashSession.repeatCounts[id] = 1;
+      flashSession.queue.splice(Math.min(flashSession.index + 4, flashSession.queue.length), 0, id);
+    }
+    flashSession.rated += 1;
+    advanceFlashcard();
+  }
+
+  function advanceFlashcard() {
+    if (!flashSession) return;
+    if (flashSession.index < flashSession.queue.length - 1) {
+      flashSession.index += 1;
+      flashSession.flipped = false;
+      renderFlashcard();
+      renderSummary();
+    } else {
+      renderFlashComplete();
+    }
+  }
+
+  function renderFlashComplete() {
+    const host = $('ankiStudyArea');
+    if (!host) return;
+    const progress = studyProgress();
+    const rated = flashSession?.rated || 0;
+    host.innerHTML =
+      '<div class="vocab-session-complete"><div class="vocab-complete-icon">✓</div><span class="vocab-mode-kicker">FLASHCARDS · HOÀN THÀNH</span>' +
+      '<h2>Đã xem hết phiên thẻ ghi nhớ</h2><p>Bạn đã tự đánh giá ' + rated + ' thẻ. Những thẻ chưa nhớ được sẽ quay lại sau và được ưu tiên ôn sớm.</p>' +
+      '<div class="vocab-complete-stats"><div><b>' + (progress.correctAnswers || 0) + '</b><span>Lượt nhớ đúng</span></div><div><b>' + Object.keys(progress.cards || {}).length + '</b><span>Thẻ đã chạm tới</span></div></div>' +
+      '<button class="btn primary" id="vocabRestart">Học 10 thẻ tiếp theo</button><button class="btn" id="vocabGoLearn">Luyện nhớ bằng câu hỏi →</button></div>';
+    $('vocabRestart')?.addEventListener('click', () => { createFlashSession(); renderFlashcard(); });
+    $('vocabGoLearn')?.addEventListener('click', () => switchMode('learn'));
+    renderSummary();
+  }
+
+  function createQuizSession() {
+    const pool = filteredEntries().filter((entry) => hasGermanWord(entry) && hasEnglishMeaning(entry));
+    const progress = studyProgress();
+    const now = Date.now();
+    const sorted = [...pool].sort((a, b) => {
+      const pa = engine().progressOf(progress, entryId(a));
+      const pb = engine().progressOf(progress, entryId(b));
+      const scoreA = (!pa.seen ? -1e12 : (Number(pa.dueAt) || 0) - now) + (Number(pa.incorrect) || 0) * -86400000;
+      const scoreB = (!pb.seen ? -1e12 : (Number(pb.dueAt) || 0) - now) + (Number(pb.incorrect) || 0) * -86400000;
+      return scoreA - scoreB;
+    });
+    const due = sorted.filter((entry) => {
+      const p = engine().progressOf(progress, entryId(entry));
+      return p.seen && Number(p.dueAt) <= now;
+    });
+    const fresh = shuffle(sorted.filter((entry) => !engine().progressOf(progress, entryId(entry)).seen));
+    const known = shuffle(sorted.filter((entry) => {
+      const p = engine().progressOf(progress, entryId(entry));
+      return p.seen && Number(p.dueAt) > now;
+    }));
+    const selected = [...due, ...fresh, ...known].slice(0, 12);
+    const queue = [];
+    selected.forEach((entry) => {
+      let question = engine().makeQuestion(entry, pool, 'mixed');
+      if (!question) question = engine().makeQuestion(entry, pool, 'meaning');
+      if (question) queue.push(question);
+    });
+    return { queue, index: 0, score: 0, answered: 0, selected: {}, repeats: {}, finished: false, startedAt: Date.now() };
+  }
+
+  function renderQuiz() {
+    const host = $('ankiStudyArea');
+    if (!host) return;
+    const session = quizSession;
+    if (!session || !session.queue.length) {
+      host.innerHTML = '<div class="vocab-empty">Bộ lọc hiện tại chưa đủ mục có nghĩa để tạo câu hỏi. Hãy chọn cấp độ khác.</div>';
+      return;
+    }
+    if (session.finished || session.index >= session.queue.length) {
+      renderQuizComplete();
+      return;
+    }
+    const question = session.queue[session.index];
+    const chosen = session.selected[session.index];
+    const answered = chosen !== undefined;
+    const entry = allEntries().find((item) => entryId(item) === question.sourceEntryId);
+    const completed = session.answered;
+    host.innerHTML =
+      '<div class="vocab-study-top"><div><span class="vocab-mode-kicker">LEARN MODE · LUYỆN NHỚ</span><h3>Đừng đoán theo mặt chữ — hãy nhớ nghĩa</h3></div>' +
+      '<div class="vocab-counter">' + Math.min(session.index + 1, session.queue.length) + ' / ' + session.queue.length + '</div></div>' +
+      '<div class="progress vocab-progress"><i style="width:' + (completed / Math.max(session.queue.length, 1) * 100) + '%"></i></div>' +
+      '<div class="vocab-question-card"><div class="vocab-question-kind">' + esc(question.promptLabel) + ' · ' + esc(entry?.level || '') + '</div>' +
+        '<h2>' + esc(question.prompt) + '</h2>' +
+        (question.explanation.ipa ? '<div class="vocab-question-ipa">/' + esc(question.explanation.ipa) + '/</div>' : '') +
+        '<div class="vocab-question-options">' + question.options.map((option, index) => {
+          let status = '';
+          if (answered && index === question.answerIndex) status = ' is-correct';
+          if (answered && index === chosen && chosen !== question.answerIndex) status = ' is-wrong';
+          return '<button class="vocab-answer-option' + status + '" data-vocab-answer="' + index + '" ' + (answered ? 'disabled' : '') + '>' +
+            '<span class="vocab-option-key">' + (index + 1) + '</span><span>' + esc(option) + '</span>' +
+            (answered && index === question.answerIndex ? '<span class="vocab-option-mark">✓</span>' : '') +
+            (answered && index === chosen && chosen !== question.answerIndex ? '<span class="vocab-option-mark">✕</span>' : '') +
+          '</button>';
+        }).join('') + '</div>' +
+        (answered ? renderQuizFeedback(question, chosen) : '<p class="vocab-question-hint">Chọn một đáp án. Phản hồi và giải thích sẽ xuất hiện ngay sau lựa chọn của bạn.</p>') +
+        (answered ? '<button class="btn primary vocab-next-question" id="vocabQuestionNext">Câu tiếp theo →</button>' : '') +
+      '</div>';
+    host.querySelectorAll('[data-vocab-answer]').forEach((button) => button.addEventListener('click', () => answerQuiz(Number(button.dataset.vocabAnswer))));
+    $('vocabQuestionNext')?.addEventListener('click', nextQuizQuestion);
+  }
+
+  function renderQuizFeedback(question, chosen) {
+    const correct = chosen === question.answerIndex;
+    const detail = question.explanation;
+    const chosenText = chosen === -1 ? 'Không biết' : question.options[chosen];
+    return '<div class="vocab-feedback ' + (correct ? 'is-correct' : 'is-wrong') + '" aria-live="polite">' +
+      '<div class="vocab-feedback-title"><span class="vocab-feedback-symbol">' + (correct ? '✓' : '✕') + '</span><div><b>' + (correct ? 'Chính xác!' : 'Chưa đúng — hãy ghi nhớ đáp án này') + '</b>' +
+      '<small>' + (correct ? 'Tốt! Bạn đã truy xuất đúng kiến thức.' : 'Bạn chọn: ' + esc(chosenText) + '. Đáp án đúng được đánh dấu màu xanh.') + '</small></div></div>' +
+      '<div class="vocab-feedback-answer"><span>Đáp án đúng</span><b>' + esc(question.answer) + '</b></div>' +
+      renderCardExplanation(allEntries().find((item) => entryId(item) === question.sourceEntryId), true) +
+      '</div>';
+  }
+
+  function answerQuiz(choice) {
+    const session = quizSession;
+    if (!session) return;
+    const question = session.queue[session.index];
+    if (!question || session.selected[session.index] !== undefined) return;
+    session.selected[session.index] = choice;
+    session.answered += 1;
+    const correct = choice === question.answerIndex;
+    if (correct) session.score += 1;
+    const entry = allEntries().find((item) => entryId(item) === question.sourceEntryId);
+    if (entry) {
+      saveProgress(entry, correct ? 'good' : 'again');
+      const feedbackText = 'Đáp án: ' + question.answer + '. Nghĩa: ' + question.explanation.primaryMeaning +
+        '. Ví dụ: ' + (question.explanation.examples[0]?.de || '') + ' / ' + (question.explanation.examples[0]?.en || '');
+      if (correct) api()?.recordSkillResult?.('wortschatz', true);
+      else api()?.addMistake?.(question.id, question.prompt, question.answer, feedbackText, 'vocabulary', 'wortschatz');
       api()?.saveState?.();
-      renderPractice();
-    };
+    }
+    if (!correct && !question.repeated && !session.repeats[question.sourceEntryId]) {
+      session.repeats[question.sourceEntryId] = 1;
+      const repeat = { ...question, repeated: true };
+      session.queue.splice(Math.min(session.index + 4, session.queue.length), 0, repeat);
+    }
+    renderQuiz();
+    renderSummary();
+  }
+
+  function nextQuizQuestion() {
+    if (!quizSession) return;
+    quizSession.index += 1;
+    if (quizSession.index >= quizSession.queue.length) quizSession.finished = true;
+    renderQuiz();
+  }
+
+  function renderQuizComplete() {
+    const host = $('ankiStudyArea');
+    if (!host || !quizSession) return;
+    const session = quizSession;
+    const accuracy = session.answered ? Math.round(session.score / session.answered * 100) : 0;
+    host.innerHTML =
+      '<div class="vocab-session-complete"><div class="vocab-complete-icon">✓</div><span class="vocab-mode-kicker">LEARN MODE · KẾT QUẢ</span>' +
+      '<h2>Hoàn thành phiên luyện nhớ</h2><p>Bạn trả lời đúng ' + session.score + ' / ' + session.answered + ' lượt (' + accuracy + '%). Thẻ trả lời sai đã được đưa vào lịch ôn và có thể xuất hiện lại.</p>' +
+      '<div class="vocab-complete-stats"><div><b>' + session.score + '</b><span>Đúng</span></div><div><b>' + (session.answered - session.score) + '</b><span>Cần ôn thêm</span></div></div>' +
+      '<button class="btn primary" id="vocabQuizAgain">Luyện phiên mới</button><button class="btn" id="vocabQuizFlash">Ôn bằng thẻ ghi nhớ →</button></div>';
+    $('vocabQuizAgain')?.addEventListener('click', () => { quizSession = createQuizSession(); renderQuiz(); });
+    $('vocabQuizFlash')?.addEventListener('click', () => switchMode('flashcards'));
+    renderSummary();
+  }
+
+  function renderLibrary() {
+    const host = $('ankiList');
+    if (!host) return;
+    const entries = filteredEntries();
+    const visible = entries.slice(0, visibleLimit);
+    host.innerHTML =
+      '<div class="vocab-library-heading"><div><h3>Tra cứu thư viện từ vựng</h3><p>' + entries.length.toLocaleString('vi-VN') + ' kết quả · chọn một mục để học thẻ đầy đủ</p></div></div>' +
+      (visible.length ? visible.map((entry) => {
+        const detail = engine().explanationOf(entry);
+        const primary = detail.primaryMeaning || 'Chưa có nghĩa tiếng Anh trong nguồn';
+        return '<article class="vocab-library-row"><div class="vocab-library-word"><b>' + esc(detail.word) + '</b><span>' + esc(detail.level) + ' · ' + esc(detail.pos.join(' / ')) + '</span></div>' +
+          '<div class="vocab-library-meaning">' + esc(primary) + '</div>' +
+          '<button class="btn small" data-vocab-open="' + esc(entryId(entry)) + '">Học thẻ này →</button></article>';
+      }).join('') : '<div class="vocab-empty">Không tìm thấy từ phù hợp.</div>') +
+      (visible.length < entries.length ? '<button class="btn vocab-more" id="vocabShowMore">Xem thêm 50 từ</button>' : '');
+    host.querySelectorAll('[data-vocab-open]').forEach((button) => button.addEventListener('click', () => {
+      createFlashSession(button.dataset.vocabOpen);
+      switchMode('flashcards');
+    }));
+    $('vocabShowMore')?.addEventListener('click', () => { visibleLimit += 50; renderLibrary(); });
+  }
+
+  function switchMode(nextMode) {
+    if (!['flashcards', 'learn', 'library'].includes(nextMode)) return;
+    mode = nextMode;
+    renderModeTabs();
+    if (mode === 'flashcards') {
+      if (!flashSession) createFlashSession();
+      renderFlashcard();
+    } else if (mode === 'learn') {
+      if (!quizSession || quizSession.finished) quizSession = createQuizSession();
+      renderQuiz();
+    } else renderLibrary();
   }
 
   async function renderAnkiPage() {
-    const list = $('ankiList');
-    if (!list) return;
+    const host = $('ankiStudyArea');
+    if (!host) return;
     if (!dataset) {
-      list.innerHTML = '<div class="notice">Đang tải toàn bộ 5.009 mục Anki A1–B2+…</div>';
-      try { await loadDataset(); renderSummary(); renderList(); renderPractice(); }
-      catch (error) { list.innerHTML = `<div class="notice">${esc(error.message)}</div>`; }
-      return;
+      host.innerHTML = '<div class="vocab-loading"><span class="vocab-spinner"></span><b>Đang tải 5.009 thẻ từ vựng…</b><p>Đang mở thư viện offline A1–B2+.</p></div>';
+      try {
+        await loadDataset();
+      } catch (error) {
+        host.innerHTML = '<div class="vocab-empty">' + esc(error.message) + '</div>';
+        return;
+      }
     }
     renderSummary();
-    renderList();
-    renderPractice();
+    renderModeTabs();
+    if (mode === 'flashcards') {
+      if (!flashSession) createFlashSession();
+      renderFlashcard();
+    } else if (mode === 'learn') {
+      if (!quizSession) quizSession = createQuizSession();
+      renderQuiz();
+    } else renderLibrary();
   }
 
-  document.addEventListener('DOMContentLoaded', () => {
+  function bindControls() {
     const search = $('ankiSearch');
-    const pos = $('ankiPosFilter');
-    const drafts = $('ankiShowDrafts');
     const level = $('ankiLevelFilter');
-    const practiceStart = $('ankiPracticeStart');
-    if (search) search.addEventListener('input', () => { searchText = search.value.trim().toLocaleLowerCase(); visibleLimit = 100; renderList(); });
-    if (pos) pos.addEventListener('change', () => { posFilter = pos.value; visibleLimit = 100; renderList(); });
-    if (drafts) drafts.addEventListener('change', () => { showDrafts = drafts.checked; visibleLimit = 100; renderList(); });
-    if (level) level.addEventListener('change', () => { levelFilter = level.value; visibleLimit = 100; renderList(); });
-    if (practiceStart) practiceStart.addEventListener('click', () => window.startAnkiSession());
-  });
+    const pos = $('ankiPosFilter');
+    if (search) search.addEventListener('input', () => {
+      searchText = search.value.trim().toLocaleLowerCase();
+      visibleLimit = 50;
+      if (mode === 'library') renderLibrary();
+    });
+    if (level) level.addEventListener('change', () => {
+      levelFilter = level.value;
+      visibleLimit = 50;
+      flashSession = null; quizSession = null;
+      if (dataset) {
+        if (mode === 'flashcards') { createFlashSession(); renderFlashcard(); }
+        if (mode === 'learn') { quizSession = createQuizSession(); renderQuiz(); }
+        if (mode === 'library') renderLibrary();
+      }
+    });
+    if (pos) pos.addEventListener('change', () => {
+      posFilter = pos.value;
+      visibleLimit = 50;
+      flashSession = null; quizSession = null;
+      if (dataset) {
+        if (mode === 'flashcards') { createFlashSession(); renderFlashcard(); }
+        if (mode === 'learn') { quizSession = createQuizSession(); renderQuiz(); }
+        if (mode === 'library') renderLibrary();
+      }
+    });
+    document.querySelectorAll('[data-vocab-mode]').forEach((button) =>
+      button.addEventListener('click', () => switchMode(button.dataset.vocabMode))
+    );
+  }
 
-  document.addEventListener('keydown', (event) => {
-    if (!['1', '2', '3', '4'].includes(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
-    const target = event.target;
-    if (target && (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName) || target.isContentEditable)) return;
+  function handleKeyboard(event) {
     const page = $('vocabularyPage');
     if (!page || page.classList.contains('hide')) return;
-    const options = [...page.querySelectorAll('[data-anki-answer]:not(:disabled)')];
-    options[Number(event.key) - 1]?.click();
-  });
+    const target = event.target;
+    if (target && (['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName) || target.isContentEditable)) return;
+    if (mode === 'flashcards' && flashSession) {
+      if (event.code === 'Space') {
+        event.preventDefault();
+        if (!flashSession.flipped) { flashSession.flipped = true; renderFlashcard(); }
+        else advanceFlashcard();
+      } else if (event.key === 'ArrowRight') advanceFlashcard();
+      else if (event.key === 'ArrowLeft' && flashSession.index > 0) {
+        flashSession.index -= 1; flashSession.flipped = false; renderFlashcard();
+      } else if (flashSession.flipped && ['1', '2', '3', '4'].includes(event.key)) {
+        rateFlashcard(({ '1':'again', '2':'hard', '3':'good', '4':'easy' })[event.key]);
+      }
+    } else if (mode === 'learn' && quizSession) {
+      if (!quizSession.selected[quizSession.index] === false) return;
+      if (['1', '2', '3', '4'].includes(event.key) && quizSession.selected[quizSession.index] === undefined) {
+        const button = document.querySelector('[data-vocab-answer="' + (Number(event.key) - 1) + '"]');
+        button?.click();
+      } else if (event.key === 'Enter' && quizSession.selected[quizSession.index] !== undefined) {
+        $('vocabQuestionNext')?.click();
+      }
+    }
+  }
 
+  document.addEventListener('DOMContentLoaded', bindControls);
+  document.addEventListener('keydown', handleKeyboard);
   window.renderAnkiPage = renderAnkiPage;
-  window.startAnkiSession = () => { const coach = api(); if (!coach) return; coach.getState().ankiSession = createSession(); coach.saveState(); renderPractice(); };
+  window.startAnkiSession = () => { quizSession = createQuizSession(); switchMode('learn'); };
 })();
