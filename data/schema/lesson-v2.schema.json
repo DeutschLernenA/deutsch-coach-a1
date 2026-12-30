@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutschlernena.github.io/deutsch-coach-a1/data/schema/lesson-v2.schema.json",
+  "title": "Deutsch Coach Lesson Schema v2",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "level",
+    "title",
+    "topic",
+    "goal",
+    "languages",
+    "translation",
+    "patterns",
+    "vocabulary",
+    "dialogue",
+    "reading",
+    "quiz",
+    "build",
+    "writing",
+    "summary"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(A1|A2|B1|B2|C1)-[0-9]{2}(-[a-z0-9-]+)?$"
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "goal": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "de",
+          "vi",
+          "en"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "translation": {
+      "type": "object",
+      "required": [
+        "vi",
+        "en"
+      ],
+      "properties": {
+        "vi": {
+          "type": "string"
+        },
+        "en": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "de",
+          "vi",
+          "explanation"
+        ],
+        "properties": {
+          "de": {
+            "type": "string"
+          },
+          "vi": {
+            "type": "string"
+          },
+          "en": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "object",
+            "required": [
+              "vi",
+              "en"
+            ],
+            "properties": {
+              "vi": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "word",
+          "translation"
+        ],
+        "properties": {
+          "word": {
+            "type": "string"
+          },
+          "article": {
+            "type": "string"
+          },
+          "plural": {
+            "type": "string"
+          },
+          "pos": {
+            "type": "string"
+          },
+          "translation": {
+            "type": "object",
+            "required": [
+              "vi",
+              "en"
+            ],
+            "properties": {
+              "vi": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "example": {
+            "type": "object",
+            "properties": {
+              "de": {
+                "type": "string"
+              },
+              "vi": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "emoji": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "de",
+          "vi",
+          "en"
+        ],
+        "properties": {
+          "speaker": {
+            "type": "string"
+          },
+          "de": {
+            "type": "string"
+          },
+          "vi": {
+            "type": "string"
+          },
+          "en": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reading": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "translation": {
+          "type": "object",
+          "required": [
+            "vi",
+            "en"
+          ],
+          "properties": {
+            "vi": {
+              "type": "string"
+            },
+            "en": {
+              "type": "string"
+            }
+          }
+        },
+        "questions": {
+          "type": "array"
+        }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "prompt",
+          "options",
+          "answerIndex",
+          "explanation"
+        ],
+        "properties": {
+          "prompt": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "answerIndex": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "explanation": {
+            "type": "object",
+            "required": [
+              "vi",
+              "en"
+            ],
+            "properties": {
+              "vi": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "category": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "build": {
+      "type": "array"
+    },
+    "writing": {
+      "type": "array"
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

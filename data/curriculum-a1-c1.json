@@ -217,8 +217,9 @@
           "Liebe Anna, danke für deine Einladung!",
           "Anna thân, cảm ơn lời mời của bạn!",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -287,8 +288,9 @@
           "Ich lerne Deutsch, weil ich dort studieren möchte.",
           "Tôi học tiếng Đức vì muốn du học ở đó.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -299,8 +301,9 @@
           "Der Zug ist schneller als der Bus.",
           "Tàu nhanh hơn xe buýt.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -311,8 +314,9 @@
           "Ich freue mich auf das Wochenende.",
           "Tôi mong đến cuối tuần.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -323,8 +327,9 @@
           "Ich suche eine kleine Wohnung.",
           "Tôi đang tìm một căn hộ nhỏ.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -335,8 +340,9 @@
           "Wenn ich Zeit habe, koche ich.",
           "Khi rảnh, tôi nấu ăn.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -347,8 +353,9 @@
           "Gestern konnte ich nicht kommen.",
           "Hôm qua tôi không đến được.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -359,8 +366,9 @@
           "Könnten Sie mir bitte helfen?",
           "Ông/bà giúp tôi được không ạ?",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ]
       ]
@@ -417,8 +425,9 @@
           "Das Haus wird renoviert.",
           "Ngôi nhà đang được sửa.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -429,8 +438,9 @@
           "Das ist der Kollege, mit dem ich arbeite.",
           "Đó là đồng nghiệp làm cùng tôi.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -441,8 +451,9 @@
           "Ich lerne Deutsch, um in Berlin zu arbeiten.",
           "Tôi học tiếng Đức để làm việc ở Berlin.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -453,8 +464,9 @@
           "Trotz des Regens gehen wir spazieren.",
           "Dù mưa chúng tôi vẫn đi dạo.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -465,8 +477,9 @@
           "Obwohl er müde ist, arbeitet er weiter.",
           "Dù mệt anh ấy vẫn làm tiếp.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -477,8 +490,9 @@
           "Ich interessiere mich für Umweltschutz.",
           "Tôi quan tâm đến bảo vệ môi trường.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -489,8 +503,9 @@
           "Meiner Meinung nach sollte man weniger Auto fahren.",
           "Theo tôi nên bớt đi ô tô.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ]
       ]
@@ -546,8 +561,9 @@
           "Nach der Ankunft fuhren wir ins Hotel.",
           "Sau khi đến nơi, chúng tôi về khách sạn.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -558,8 +574,9 @@
           "Die steigenden Mieten sind ein großes Problem.",
           "Giá thuê tăng là vấn đề lớn.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -570,8 +587,9 @@
           "Er wird den Bus verpasst haben.",
           "Chắc anh ấy đã lỡ xe.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -582,8 +600,9 @@
           "Der Sprecher sagte, die Lage sei stabil.",
           "Người phát ngôn nói tình hình ổn định.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -594,8 +613,9 @@
           "Wir müssen bald eine Entscheidung treffen.",
           "Chúng ta phải sớm quyết định.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -606,8 +626,9 @@
           "Hiermit bewerbe ich mich um die Stelle.",
           "Tôi xin ứng tuyển vị trí này.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -618,8 +639,9 @@
           "Die Grafik zeigt, wie sich der Verbrauch entwickelt hat.",
           "Biểu đồ cho thấy mức tiêu thụ đã biến đổi ra sao.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ]
       ]
@@ -675,8 +697,9 @@
           "Sofern keine Einwände bestehen, beginnen wir.",
           "Nếu không có ý kiến phản đối, ta bắt đầu.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -687,8 +710,9 @@
           "Die Autorin argumentiert, der Effekt sei gering.",
           "Tác giả lập luận rằng tác động nhỏ.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -699,8 +723,9 @@
           "Das kommt für mich nicht infrage.",
           "Với tôi chuyện đó không thể được.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -711,8 +736,9 @@
           "Darauf möchte ich im Folgenden näher eingehen.",
           "Sau đây tôi xin nói kỹ hơn về điều đó.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ],
         [
@@ -723,8 +749,9 @@
           "Zusammenfassend lässt sich sagen, dass beides Vorteile hat.",
           "Tóm lại, cả hai đều có ưu điểm.",
           {
-            "fullLessonAvailable": false,
-            "status": "outline"
+            "fullLessonAvailable": true,
+            "status": "complete",
+            "batch": 2
           }
         ]
       ]
