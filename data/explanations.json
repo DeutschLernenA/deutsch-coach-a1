@@ -1,0 +1,1000 @@
+{
+  "lesson0q0": {
+    "simple": "Abend là buổi tối.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Chào buổi tối. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Chào buổi tối is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q1": {
+    "simple": "Cụm cố định: Wie geht es dir?",
+    "example": "Ví dụ dùng trong ngữ cảnh: dir. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: dir is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q2": {
+    "simple": "Auf Wiedersehen lịch sự hơn Tschüss.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Auf Wiedersehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Auf Wiedersehen is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q3": {
+    "simple": "‘tên’ tương ứng với der Name. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Name. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Name is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q4": {
+    "simple": "‘ngày’ tương ứng với der Tag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Tag. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Tag is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q5": {
+    "simple": "‘buổi sáng’ tương ứng với der Morgen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Morgen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Morgen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q6": {
+    "simple": "‘buổi tối’ tương ứng với der Abend. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Abend. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Abend is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q7": {
+    "simple": "‘đêm’ tương ứng với die Nacht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Nacht. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Nacht is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q8": {
+    "simple": "‘tạm biệt lịch sự’ tương ứng với Auf Wiedersehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Auf Wiedersehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: Auf Wiedersehen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson0q9": {
+    "simple": "‘tạm biệt thân mật’ tương ứng với Tschüss. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Tschüss. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: Tschüss is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q0": {
+    "simple": "Ich heiße: động từ chia ngôi ich.",
+    "example": "Ví dụ dùng trong ngữ cảnh: heiße. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: heiße is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q1": {
+    "simple": "Cụm cố định: Jahre alt.",
+    "example": "Ví dụ dùng trong ngữ cảnh: alt. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: alt is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q2": {
+    "simple": "aus diễn đạt nguồn gốc.",
+    "example": "Ví dụ dùng trong ngữ cảnh: aus. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: aus is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q3": {
+    "simple": "‘tên’ tương ứng với der Vorname. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Vorname. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Vorname is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q4": {
+    "simple": "‘họ’ tương ứng với der Nachname. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Nachname. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Nachname is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q5": {
+    "simple": "‘tuổi’ tương ứng với das Alter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Alter. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Alter is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q6": {
+    "simple": "‘năm’ tương ứng với das Jahr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Jahr. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Jahr is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q7": {
+    "simple": "‘đất nước’ tương ứng với das Land. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Land. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Land is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q8": {
+    "simple": "‘thành phố’ tương ứng với die Stadt. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Stadt. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Stadt is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson1q9": {
+    "simple": "‘ngôn ngữ’ tương ứng với die Sprache. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Sprache. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Sprache is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q0": {
+    "simple": "17 là siebzehn; 70 là siebzig.",
+    "example": "Ví dụ dùng trong ngữ cảnh: siebzehn. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: siebzehn is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q1": {
+    "simple": "Wie alt = bao nhiêu tuổi.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Tuổi. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Tuổi is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q2": {
+    "simple": "Jahre alt là cụm diễn đạt tuổi.",
+    "example": "Ví dụ dùng trong ngữ cảnh: alt. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: alt is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q3": {
+    "simple": "‘con số’ tương ứng với die Zahl. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Zahl. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Zahl is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q4": {
+    "simple": "‘tuổi’ tương ứng với das Alter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Alter. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Alter is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q5": {
+    "simple": "‘số’ tương ứng với die Nummer. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Nummer. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Nummer is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q6": {
+    "simple": "‘số điện thoại’ tương ứng với die Telefonnummer. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Telefonnummer. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Telefonnummer is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q7": {
+    "simple": "‘không’ tương ứng với null. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: null. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: null is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q8": {
+    "simple": "‘mười’ tương ứng với zehn. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: zehn. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: zehn is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson2q9": {
+    "simple": "‘hai mươi’ tương ứng với zwanzig. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: zwanzig. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: zwanzig is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q0": {
+    "simple": "sein chia với er thành ist.",
+    "example": "Ví dụ dùng trong ngữ cảnh: ist. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: ist is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q1": {
+    "simple": "sein chia với wir thành sind.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sind. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: sind is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q2": {
+    "simple": "Sie lịch sự chia động từ giống ngôi thứ ba số nhiều: sind.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sind. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: sind is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q3": {
+    "simple": "‘tôi’ tương ứng với ich. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: ich. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: ich is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q4": {
+    "simple": "‘bạn thân mật’ tương ứng với du. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: du. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: du is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q5": {
+    "simple": "‘anh ấy’ tương ứng với er. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: er. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: er is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q6": {
+    "simple": "‘cô ấy / họ’ tương ứng với sie. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sie. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: sie is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q7": {
+    "simple": "‘nó’ tương ứng với es. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: es. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: es is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q8": {
+    "simple": "‘chúng tôi’ tương ứng với wir. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: wir. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: wir is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson3q9": {
+    "simple": "‘các bạn’ tương ứng với ihr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: ihr. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: ihr is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q0": {
+    "simple": "du thường có đuôi -st.",
+    "example": "Ví dụ dùng trong ngữ cảnh: lernst. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: lernst is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q1": {
+    "simple": "er thường có đuôi -t.",
+    "example": "Ví dụ dùng trong ngữ cảnh: wohnt. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: wohnt is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q2": {
+    "simple": "wir dùng dạng lernen.",
+    "example": "Ví dụ dùng trong ngữ cảnh: lernen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: lernen is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q3": {
+    "simple": "‘học’ tương ứng với lernen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: lernen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: lernen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q4": {
+    "simple": "‘sống’ tương ứng với wohnen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: wohnen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: wohnen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q5": {
+    "simple": "‘làm việc’ tương ứng với arbeiten. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: arbeiten. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: arbeiten is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q6": {
+    "simple": "‘làm’ tương ứng với machen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: machen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: machen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q7": {
+    "simple": "‘nói’ tương ứng với sprechen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sprechen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: sprechen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q8": {
+    "simple": "‘hiểu’ tương ứng với verstehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: verstehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: verstehen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson4q9": {
+    "simple": "‘công việc’ tương ứng với die Arbeit. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Arbeit. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Arbeit is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q0": {
+    "simple": "Buch là giống trung.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Das. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Das is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q1": {
+    "simple": "Số nhiều là Lampen.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Lampen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: die Lampen is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q2": {
+    "simple": "Tisch giống đực; Nominativ dùng ein Tisch.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Ein. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Ein is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q3": {
+    "simple": "‘bàn’ tương ứng với der Tisch. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Tisch. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Tisch is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q4": {
+    "simple": "‘đèn’ tương ứng với die Lampe. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Lampe. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Lampe is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q5": {
+    "simple": "‘sách’ tương ứng với das Buch. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Buch. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Buch is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q6": {
+    "simple": "‘ghế’ tương ứng với der Stuhl. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Stuhl. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Stuhl is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q7": {
+    "simple": "‘cửa’ tương ứng với die Tür. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Tür. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Tür is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q8": {
+    "simple": "‘cửa sổ’ tương ứng với das Fenster. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Fenster. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Fenster is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson5q9": {
+    "simple": "‘căn hộ’ tương ứng với die Wohnung. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Wohnung. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Wohnung is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q0": {
+    "simple": "Vater giống đực, Nominativ: mein Vater.",
+    "example": "Ví dụ dùng trong ngữ cảnh: mein. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: mein is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q1": {
+    "simple": "Schwester giống cái: meine Schwester.",
+    "example": "Ví dụ dùng trong ngữ cảnh: meine. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: meine is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q2": {
+    "simple": "Số nhiều là die Kinder.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Kinder. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Kinder is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q3": {
+    "simple": "‘mẹ’ tương ứng với die Mutter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Mutter. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Mutter is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q4": {
+    "simple": "‘bố’ tương ứng với der Vater. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Vater. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Vater is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q5": {
+    "simple": "‘anh/em trai’ tương ứng với der Bruder. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Bruder. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Bruder is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q6": {
+    "simple": "‘chị/em gái’ tương ứng với die Schwester. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Schwester. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Schwester is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q7": {
+    "simple": "‘bố mẹ’ tương ứng với die Eltern. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Eltern. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Eltern is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q8": {
+    "simple": "‘trẻ em’ tương ứng với das Kind. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Kind. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Kind is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson6q9": {
+    "simple": "‘gia đình’ tương ứng với die Familie. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Familie. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Familie is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q0": {
+    "simple": "Hund giống đực; phủ định Nominativ dùng kein Hund.",
+    "example": "Ví dụ dùng trong ngữ cảnh: kein. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: kein is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q1": {
+    "simple": "Câu hỏi có/không: động từ lên đầu; Lernst du...?",
+    "example": "Ví dụ dùng trong ngữ cảnh: Lernst. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Lernst is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q2": {
+    "simple": "nicht phủ định hành động/nơi ở trong câu này.",
+    "example": "Ví dụ dùng trong ngữ cảnh: nicht. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: nicht is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q3": {
+    "simple": "‘không’ tương ứng với nein. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: nein. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: nein is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q4": {
+    "simple": "‘không (phủ định)’ tương ứng với nicht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: nicht. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: nicht is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q5": {
+    "simple": "‘không có / không một’ tương ứng với kein. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: kein. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: kein is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q6": {
+    "simple": "‘ô tô’ tương ứng với das Auto. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Auto. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Auto is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q7": {
+    "simple": "‘câu hỏi’ tương ứng với die Frage. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Frage. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Frage is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q8": {
+    "simple": "‘vâng/có’ tương ứng với ja. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: ja. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: ja is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson7q9": {
+    "simple": "Ich habe kein Auto. — Tôi không có ô tô.. kein phủ định danh từ không có mạo từ xác định.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Ich habe kein Auto.. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Ich habe kein Auto. is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q0": {
+    "simple": "Kaffee giống đực, Akkusativ: einen.",
+    "example": "Ví dụ dùng trong ngữ cảnh: einen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: einen is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q1": {
+    "simple": "Pizza giống cái: eine Pizza.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Eine. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Eine is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q2": {
+    "simple": "kosten là có giá.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Cái này giá bao nhiêu?. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Cái này giá bao nhiêu? is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q3": {
+    "simple": "‘cà phê’ tương ứng với der Kaffee. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Kaffee. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Kaffee is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q4": {
+    "simple": "‘nước’ tương ứng với das Wasser. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Wasser. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Wasser is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q5": {
+    "simple": "‘pizza’ tương ứng với die Pizza. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Pizza. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Pizza is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q6": {
+    "simple": "‘trà’ tương ứng với der Tee. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Tee. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Tee is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q7": {
+    "simple": "‘hóa đơn’ tương ứng với die Rechnung. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Rechnung. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Rechnung is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q8": {
+    "simple": "‘bánh mì’ tương ứng với das Brot. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Brot. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Brot is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson8q9": {
+    "simple": "‘nước ép’ tương ứng với der Saft. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Saft. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Saft is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q0": {
+    "simple": "um dùng với giờ cụ thể.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Um. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Um is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q1": {
+    "simple": "am dùng với ngày trong tuần.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Am. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Am is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q2": {
+    "simple": "Câu hỏi về thời gian.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Mấy giờ. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Mấy giờ is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q3": {
+    "simple": "‘đồng hồ/giờ’ tương ứng với die Uhr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Uhr. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Uhr is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q4": {
+    "simple": "‘thứ Hai’ tương ứng với der Montag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Montag. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Montag is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q5": {
+    "simple": "‘thứ Ba’ tương ứng với der Dienstag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Dienstag. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Dienstag is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q6": {
+    "simple": "‘tuần’ tương ứng với die Woche. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Woche. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Woche is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q7": {
+    "simple": "‘lịch hẹn’ tương ứng với der Termin. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Termin. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Termin is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q8": {
+    "simple": "‘hôm nay’ tương ứng với heute. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: heute. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: heute is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson9q9": {
+    "simple": "‘ngày mai’ tương ứng với morgen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: morgen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: morgen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q0": {
+    "simple": "Wo hỏi ở đâu.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Nhà ga ở đâu?. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Nhà ga ở đâu? is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q1": {
+    "simple": "geradeaus là đi thẳng.",
+    "example": "Ví dụ dùng trong ngữ cảnh: geradeaus. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: geradeaus is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q2": {
+    "simple": "rechts là bên phải.",
+    "example": "Ví dụ dùng trong ngữ cảnh: rechts. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: rechts is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q3": {
+    "simple": "‘nhà ga’ tương ứng với der Bahnhof. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Bahnhof. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Bahnhof is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q4": {
+    "simple": "‘đường phố’ tương ứng với die Straße. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Straße. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Straße is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q5": {
+    "simple": "‘bên trái’ tương ứng với links. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: links. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: links is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q6": {
+    "simple": "‘bên phải’ tương ứng với rechts. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: rechts. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: rechts is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q7": {
+    "simple": "‘đi thẳng’ tương ứng với geradeaus. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: geradeaus. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: geradeaus is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q8": {
+    "simple": "‘hiệu thuốc’ tương ứng với die Apotheke. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Apotheke. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Apotheke is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson10q9": {
+    "simple": "Wo ist der Bahnhof? — Nhà ga ở đâu?. Wo hỏi vị trí.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Wo ist der Bahnhof?. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Wo ist der Bahnhof? is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q0": {
+    "simple": "ich kann; sprechen là nguyên mẫu ở cuối.",
+    "example": "Ví dụ dùng trong ngữ cảnh: kann. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: kann is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q1": {
+    "simple": "müssen chia với du thành musst.",
+    "example": "Ví dụ dùng trong ngữ cảnh: musst. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: musst is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q2": {
+    "simple": "Modalverb chia đứng vị trí 2; động từ chính nguyên mẫu ở cuối.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Cuối câu dạng nguyên mẫu. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Cuối câu dạng nguyên mẫu is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q3": {
+    "simple": "‘có thể’ tương ứng với können. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: können. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: können is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q4": {
+    "simple": "‘phải’ tương ứng với müssen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: müssen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: müssen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q5": {
+    "simple": "‘được phép’ tương ứng với dürfen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: dürfen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: dürfen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q6": {
+    "simple": "‘muốn’ tương ứng với wollen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: wollen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: wollen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q7": {
+    "simple": "‘nên/được yêu cầu’ tương ứng với sollen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sollen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: sollen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q8": {
+    "simple": "‘nói’ tương ứng với sprechen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: sprechen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: sprechen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson11q9": {
+    "simple": "‘làm việc’ tương ứng với arbeiten. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: arbeiten. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: arbeiten is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q0": {
+    "simple": "spielen dùng haben: ich habe gespielt.",
+    "example": "Ví dụ dùng trong ngữ cảnh: habe. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: habe is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q1": {
+    "simple": "Partizip II của gehen là gegangen.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gegangen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: gegangen is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q2": {
+    "simple": "Trong câu chính Perfekt, Partizip II ở cuối.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Cuối câu. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Cuối câu is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q3": {
+    "simple": "‘học – đã học’ tương ứng với gelernt. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gelernt. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: gelernt is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q4": {
+    "simple": "‘làm – đã làm’ tương ứng với gemacht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gemacht. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: gemacht is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q5": {
+    "simple": "‘đi – đã đi’ tương ứng với gegangen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gegangen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: gegangen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q6": {
+    "simple": "‘đến – đã đến’ tương ứng với gekommen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gekommen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: gekommen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q7": {
+    "simple": "‘nhìn – đã nhìn’ tương ứng với gesehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: gesehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: gesehen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q8": {
+    "simple": "‘có’ tương ứng với hatte. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: hatte. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: hatte is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson12q9": {
+    "simple": "‘là/ở’ tương ứng với war. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: war. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: war is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q0": {
+    "simple": "Was kostet...? hỏi giá.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Was. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm question.",
+    "en": "English support: Was is the correct form here. Check the question pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q1": {
+    "simple": "Tüte giống cái: eine Tüte.",
+    "example": "Ví dụ dùng trong ngữ cảnh: eine. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm case.",
+    "en": "English support: eine is the correct form here. Check the case pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q2": {
+    "simple": "Dùng Sie để giao tiếp với nhân viên cửa hàng.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Haben Sie Größe M?. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm pragmatics.",
+    "en": "English support: Haben Sie Größe M? is the correct form here. Check the pragmatics pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q3": {
+    "simple": "Chủ ngữ số nhiều die Schuhe → kosten.",
+    "example": "Ví dụ dùng trong ngữ cảnh: kosten. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm verb.",
+    "en": "English support: kosten is the correct form here. Check the verb pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q4": {
+    "simple": "teuer = expensive; günstig = affordable/cheap.",
+    "example": "Ví dụ dùng trong ngữ cảnh: günstig. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: günstig is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q5": {
+    "simple": "der Preis = giá (English: price).",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Preis. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Preis is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q6": {
+    "simple": "die Jacke = áo khoác (English: jacket).",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Jacke. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Jacke is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q7": {
+    "simple": "das Hemd = áo sơ mi (English: shirt).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Hemd. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Hemd is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q8": {
+    "simple": "die Hose = quần (English: trousers).",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Hose. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Hose is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson13q9": {
+    "simple": "die Größe = kích cỡ (English: size).",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Größe. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Größe is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q0": {
+    "simple": "Động từ chia đứng vị trí 2, tiền tố auf về cuối.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Ich stehe um sieben auf.. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm syntax.",
+    "en": "English support: Ich stehe um sieben auf. is the correct form here. Check the syntax pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q1": {
+    "simple": "ich stehe ... auf.",
+    "example": "Ví dụ dùng trong ngữ cảnh: stehe / auf. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm verb.",
+    "en": "English support: stehe / auf is the correct form here. Check the verb pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q2": {
+    "simple": "V2: vị trí 1 Danach, vị trí 2 frühstücke.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Danach frühstücke ich.. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm syntax.",
+    "en": "English support: Danach frühstücke ich. is the correct form here. Check the syntax pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q3": {
+    "simple": "halb sieben = nửa giờ trước bảy giờ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: 6:30. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm time.",
+    "en": "English support: 6:30 is the correct form here. Check the time pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q4": {
+    "simple": "Wann = when.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Thời điểm. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm question.",
+    "en": "English support: Thời điểm is the correct form here. Check the question pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q5": {
+    "simple": "der Wecker = đồng hồ báo thức (English: alarm clock).",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Wecker. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Wecker is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q6": {
+    "simple": "aufstehen = thức dậy (English: to get up).",
+    "example": "Ví dụ dùng trong ngữ cảnh: aufstehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: aufstehen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q7": {
+    "simple": "das Frühstück = bữa sáng (English: breakfast).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Frühstück. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Frühstück is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q8": {
+    "simple": "frühstücken = ăn sáng (English: to have breakfast).",
+    "example": "Ví dụ dùng trong ngữ cảnh: frühstücken. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: frühstücken is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson14q9": {
+    "simple": "duschen = tắm vòi sen (English: to shower).",
+    "example": "Ví dụ dùng trong ngữ cảnh: duschen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: duschen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q0": {
+    "simple": "Balkon giống đực và là Akkusativ sau es gibt.",
+    "example": "Ví dụ dùng trong ngữ cảnh: einen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm case.",
+    "en": "English support: einen is the correct form here. Check the case pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q1": {
+    "simple": "Wo? → Dativ; das Fenster → dem Fenster.",
+    "example": "Ví dụ dùng trong ngữ cảnh: dem. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm case.",
+    "en": "English support: dem is the correct form here. Check the case pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q2": {
+    "simple": "Wohin? → Akkusativ; der Tisch → den Tisch.",
+    "example": "Ví dụ dùng trong ngữ cảnh: den. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm case.",
+    "en": "English support: den is the correct form here. Check the case pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q3": {
+    "simple": "stehen mô tả vật ở vị trí nào đó.",
+    "example": "Ví dụ dùng trong ngữ cảnh: stehen. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: stehen is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q4": {
+    "simple": "Với Wechselpräpositionen, vị trí tĩnh thường dùng Dativ; hướng/chuyển động có đích dùng Akkusativ.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Wo: Dativ; Wohin: Akkusativ. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Wo: Dativ; Wohin: Akkusativ is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q5": {
+    "simple": "die Wohnung = căn hộ (English: apartment).",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Wohnung. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Wohnung is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q6": {
+    "simple": "das Wohnzimmer = phòng khách (English: living room).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Wohnzimmer. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Wohnzimmer is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q7": {
+    "simple": "das Schlafzimmer = phòng ngủ (English: bedroom).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Schlafzimmer. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Schlafzimmer is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q8": {
+    "simple": "der Balkon = ban công (English: balcony).",
+    "example": "Ví dụ dùng trong ngữ cảnh: der Balkon. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: der Balkon is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson15q9": {
+    "simple": "das Fenster = cửa sổ (English: window).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Fenster. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: das Fenster is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q0": {
+    "simple": "Với ich, hören chia thành höre.",
+    "example": "Ví dụ dùng trong ngữ cảnh: höre. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm verb.",
+    "en": "English support: höre is the correct form here. Check the verb pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q1": {
+    "simple": "Khi Am Sonntag đứng đầu, động từ chia đứng trước chủ ngữ: spiele ich.",
+    "example": "Ví dụ dùng trong ngữ cảnh: spiele. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm syntax.",
+    "en": "English support: spiele is the correct form here. Check the syntax pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q2": {
+    "simple": "Modalverb + Infinitiv ở cuối mệnh đề.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Động từ nguyên mẫu. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm grammar.",
+    "en": "English support: Động từ nguyên mẫu is the correct form here. Check the grammar pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q3": {
+    "simple": "am liebsten = most of all / favourite activity.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Thích nhất. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: Thích nhất is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q4": {
+    "simple": "gern thường đứng sau động từ được bổ nghĩa.",
+    "example": "Ví dụ dùng trong ngữ cảnh: Ich schwimme gern.. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm syntax.",
+    "en": "English support: Ich schwimme gern. is the correct form here. Check the syntax pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q5": {
+    "simple": "die Freizeit = thời gian rảnh (English: free time).",
+    "example": "Ví dụ dùng trong ngữ cảnh: die Freizeit. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
+    "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
+    "en": "English support: die Freizeit is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson16q6": {
+    "simple": "das Hobby = sở thích (English: hobby).",
+    "example": "Ví dụ dùng trong ngữ cảnh: das Hobby. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
