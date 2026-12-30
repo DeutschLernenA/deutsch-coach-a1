@@ -1,13 +1,17 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'deutschCoach90';
   const PROFILE_KEY = 'deutschCoachProfileV1';
+  const PROFILES_KEY = 'deutschCoachProfilesV1';
+  let profiles = (() => { try { const v = JSON.parse(localStorage.getItem(PROFILES_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch { return []; } })();
   function loadProfile() {
     try { return JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null') || { id: (crypto.randomUUID ? crypto.randomUUID() : `local-${Date.now()}-${Math.random().toString(36).slice(2)}`), name: '' }; }
     catch { return { id: `local-${Date.now()}`, name: '' }; }
   }
   let learnerProfile = loadProfile();
+  if (!profiles.some((p) => p.id === learnerProfile.id)) profiles.push(learnerProfile);
+  const storageKey = () => 'deutschCoachProgressV2:' + learnerProfile.id;
+  function persistProfiles() { localStorage.setItem(PROFILES_KEY, JSON.stringify(profiles)); localStorage.setItem(PROFILE_KEY, JSON.stringify(learnerProfile)); }
   const DAY = 86_400_000;
   const $ = (id) => document.getElementById(id);
   const defaultState = {
@@ -46,7 +50,9 @@
 
   function loadState() {
     try {
-      const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      let saved = localStorage.getItem(storageKey());
+      if (!saved && learnerProfile.id === profiles[0]?.id) { saved = localStorage.getItem('deutschCoach90'); if (saved) localStorage.setItem(storageKey(), saved); }
+      const raw = JSON.parse(saved || 'null');
       if (!raw || typeof raw !== 'object') return structuredClone(defaultState);
       const migrated = { ...structuredClone(defaultState), ...raw };
       const oldVersion = Number(raw.version || 4);
@@ -117,7 +123,7 @@
         state.activeLesson = state.lessonSession.lessonIndex;
         state.activeStep = state.lessonSession.step;
       }
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      localStorage.setItem(storageKey(), JSON.stringify(state));
       return true;
     } catch (error) {
       console.error('Không thể lưu dữ liệu học tập:', error);
@@ -277,10 +283,12 @@
     const identity = $('profileIdentity');
     if (greeting) greeting.textContent = learnerProfile.name ? `Chào mừng trở lại, ${learnerProfile.name}!` : 'Chào mừng bạn đến với Deutsch Coach!';
     if (nameInput && document.activeElement !== nameInput) nameInput.value = learnerProfile.name || '';
-    if (identity) identity.textContent = `Mã hồ sơ trên trình duyệt này: ${learnerProfile.id}`;
+    if (identity) identity.textContent = `Hồ sơ trên thiết bị này · ${profiles.length} hồ sơ`;
     const studyCount = (state.studyDays || []).length;
     $('levelPill').textContent = placement ? `Ước lượng ${placement.level} · ${placement.score}/${diagnostic.length}` : 'Chưa kiểm tra đầu vào';
-    $('dayStat').textContent = `${studyCount}/90`;
+    $('dayStat').textContent = String(studyCount);
+    const vocabularyCount = new Set(state.reviews.filter((item) => item.type === 'vocabulary').map((item) => item.id)).size;
+    $('vocabStat').textContent = String(vocabularyCount);
     $('lessonStat').textContent = state.completed.length;
     $('reviewStat').textContent = state.reviews.filter((item) => item.due <= Date.now()).length;
     $('mainProgress').style.width = `${Math.min(100, state.completed.length / lessons.length * 100)}%`;
@@ -668,7 +676,9 @@
       const name = $('profileName').value.trim();
       if (!name) { $('profileName').focus(); $('profileIdentity').textContent = 'Vui lòng nhập tên muốn sử dụng.'; return; }
       learnerProfile.name = name.slice(0, 60);
-      localStorage.setItem(PROFILE_KEY, JSON.stringify(learnerProfile));
+      const existing = profiles.find((p) => p.id === learnerProfile.id);
+      if (existing) existing.name = learnerProfile.name; else profiles.push(learnerProfile);
+      persistProfiles();
       renderHome();
     };
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
