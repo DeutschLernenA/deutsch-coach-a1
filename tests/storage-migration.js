@@ -1,0 +1,87 @@
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+
+const root = path.resolve(__dirname, '..');
+const storage = new Map();
+const original = {
+  version: 4,
+  completed: [1, 4],
+  activeLesson: 3,
+  activeStep: 2,
+  lessonProgress: { 1: true, 4: true },
+  reviews: [{ id: 'old-review', title: 'Câu cũ', detail: 'Ghi chú đã có', step: 1, due: 1000 }],
+  mistakes: [{ id: 'old-mistake', title: 'Lỗi cũ', detail: 'Giải thích cũ' }],
+  studyDays: ['2026-12-29'],
+  streak: 1,
+  theme: 'light'
+};
+storage.set('deutschCoach90', JSON.stringify(original));
+
+class FakeElement {
+  constructor(id) {
+    this.id = id;
+    this.dataset = {};
+    this.style = {};
+    this.classList = { toggle() {}, add() {}, remove() {} };
+    this.textContent = '';
+    this.innerHTML = '';
+    this.disabled = false;
+    this.onclick = null;
+  }
+  addEventListener() {}
+  querySelectorAll() { return []; }
+}
+const elements = new Map();
+const document = {
+  documentElement: { dataset: {} },
+  getElementById(id) {
+    if (!elements.has(id)) elements.set(id, new FakeElement(id));
+    return elements.get(id);
+  },
+  querySelectorAll() { return []; },
+  addEventListener() {},
+  createElement(tag) { return new FakeElement(tag); }
+};
+const localStorage = {
+  getItem(key) { return storage.has(key) ? storage.get(key) : null; },
+  setItem(key, value) { storage.set(key, String(value)); }
+};
+const fetch = async (url) => ({
+  ok: true,
+  async json() { return JSON.parse(fs.readFileSync(path.join(root, url), 'utf8')); }
+});
+const context = {
+  document,
+  localStorage,
+  fetch,
+  structuredClone,
+  console,
+  Date,
+  Math,
+  Set,
+  Map,
+  JSON,
+  Promise,
+  Blob: class Blob {},
+  URL: { createObjectURL() {}, revokeObjectURL() {} },
+  confirm: () => false
+};
+vm.runInNewContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context, { filename: 'app.js' });
+
+setTimeout(() => {
+  const migrated = JSON.parse(storage.get('deutschCoach90'));
+  assert.equal(migrated.version, 6);
+  assert.deepEqual(Array.from(migrated.completed), [1, 4]);
+  assert.equal(migrated.activeLesson, 3);
+  assert.equal(migrated.activeStep, 3);
+  assert.equal(migrated.lessonSession.lessonIndex, 3);
+  assert.equal(migrated.lessonSession.step, 3);
+  assert.equal(migrated.reviews[0].prompt, 'Câu cũ');
+  assert.equal(migrated.reviews[0].answer, 'Ghi chú đã có');
+  assert.equal(migrated.mistakes[0].id, 'old-mistake');
+  assert.deepEqual(Array.from(migrated.studyDays), ['2026-12-29']);
+  assert.equal(document.getElementById('lessonStat').textContent, 2);
+  console.log('PASS: localStorage v4 → v6 migration preserves completed lessons, active lesson, reviews, mistakes and study dates.');
+}, 100);
