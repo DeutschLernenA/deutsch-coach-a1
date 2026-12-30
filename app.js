@@ -725,6 +725,7 @@
       return `<div class="wordcard review-card" data-review-card="${esc(item.id)}"><div class="pill">${item.type === 'vocabulary' ? 'Từ vựng' : item.type === 'writing' ? 'Viết câu' : 'Câu hỏi'}</div><h3>${esc(item.prompt || item.title)}</h3><button class="btn" data-reveal-review="${esc(item.id)}" ${revealed ? 'disabled' : ''}>${revealed ? 'Đã mở đáp án' : 'Hiện đáp án'}</button><div class="answer-block" ${revealed ? '' : 'hidden'}><p><b>${esc(item.answer || item.detail || 'Xem lại ghi chú lỗi cũ.')}</b></p>${item.plural ? `<p class="small">${esc(item.plural)}</p>` : ''}${item.explanation ? `<p class="small muted">${esc(item.explanation)}</p>` : ''}<div class="review-actions"><button class="btn primary" data-review-result="remember" data-review-id="${esc(item.id)}">Tôi nhớ</button><button class="btn" data-review-result="forgot" data-review-id="${esc(item.id)}">Chưa nhớ</button></div></div></div>`;
     }).join('');
 
+    $('reviewItems').querySelectorAll('.review-card').forEach((card) => { const item = state.reviews.find((review) => review.id === card.dataset.reviewCard); if (!item) return; const copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn'; copy.textContent = 'Sao chép câu hỏi để hỏi AI'; copy.onclick = async () => { const text = 'Giải thích câu hỏi tiếng Đức bằng tiếng Việt, nêu quy tắc và một ví dụ đúng khác.\\nCâu hỏi: ' + item.prompt + '\\nĐáp án tham khảo: ' + item.answer + '\\nGiải thích: ' + item.explanation; try { await navigator.clipboard.writeText(text); copy.textContent = 'Đã sao chép'; } catch { copy.textContent = 'Không thể sao chép'; } }; card.insertBefore(copy, card.children[2] || null); });
     $('reviewItems').querySelectorAll('[data-reveal-review]').forEach((button) => {
       button.onclick = () => {
         revealedReviews.add(button.dataset.revealReview);
@@ -776,6 +777,7 @@
     $('saveProfile').onclick = () => { const name = $('profileName').value.trim(); if (!name) { $('profileName').focus(); $('profileIdentity').textContent = 'Vui lòng nhập tên muốn sử dụng.'; return; } learnerProfile.name = name.slice(0, 60); const existing = profiles.find((p) => p.id === learnerProfile.id); if (existing) existing.name = learnerProfile.name; else profiles.push(learnerProfile); persistProfiles(); closeProfileMenu(); renderHome(); };
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
     $('startDiag').onclick = () => startDiagnostic(false);
+    $('startA0').onclick = () => { state.placement = { score: 0, level: 'Nền tảng A0', recommendedLevel: 'A1', track: 'A0 → A1', weakest: 'vocab', weakestRate: 0, domains: {}, advice: 'Bắt đầu từ nền tảng A1. Bạn có thể học tuần tự và bỏ qua phần đã biết.', known: 0, unknown: diagnostic.length, confidence: 0, at: Date.now() }; state.diagnosticSession = null; saveState(); startLesson(0); };
     $('switchProfile').onclick = () => { const menu = $('profileMenu'); if (menu && !menu.classList.contains('hide')) closeProfileMenu(); else showProfileMenu(); };
     $('reviewDiagnostic').onclick = () => startDiagnostic(false);
     $('startNext').onclick = () => {
