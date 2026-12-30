@@ -12,7 +12,7 @@ const json = (relative) => JSON.parse(read(relative));
 const DAY = 86_400_000;
 
 function testSourceSyntax() {
-  for (const file of ['app.js', 'phase2.js', 'data-safety.js', 'study-engine.js', 'anki.js']) {
+  for (const file of ['app.js', 'phase2.js', 'data-safety.js', 'study-engine.js', 'vocabulary-engine.js', 'anki.js']) {
     assert.doesNotThrow(() => new Function(read(file)), `${file} phải có cú pháp JavaScript hợp lệ.`);
   }
 }
@@ -169,16 +169,76 @@ function testAnki() {
   assert.equal(pluralPool.length, 4, 'Chỉ bốn mục có dạng số nhiều đầy đủ được nguồn ghi rõ.');
   return { entries: entries.length, levels, englishMeanings: 5007, nouns: 2436, quality, sourceCards: 10018 };
 }
+
+function testVocabularyEngine() {
+  const context = { window: {} };
+  vm.runInNewContext(read('vocabulary-engine.js'), context);
+  const engine = context.window.DeutschCoachVocabEngine;
+  assert.ok(engine, 'Vocabulary engine phải khởi tạo được.');
+
+  const base64 = Array.from({ length: 6 }, (_, index) => read(`data/anki-full-${String(index).padStart(2, '0')}.txt`).trim()).join('');
+  const data = JSON.parse(zlib.gunzipSync(Buffer.from(base64, 'base64')).toString('utf8'));
+  const pool = data.entries;
+  const kommen = pool.find((entry) => entry.german?.display?.startsWith('kommen,'));
+  assert.ok(kommen, 'Nguồn Anki phải có mục kommen.');
+  assert.equal(engine.wordOf(kommen), 'kommen');
+  assert.equal(engine.explanationOf(kommen).primaryMeaning, 'to come');
+  assert.ok(engine.displayForms(kommen).some((form) => form.person === 'ich' && form.form === 'komme'),
+    'Mặt sau thẻ kommen phải giữ dạng ich komme.');
+  assert.ok(engine.examplesOf(kommen).some((example) => example.de === 'Wir kommen morgen Abend zu dir.'),
+    'Mặt sau phải có ví dụ tiếng Đức.');
+  assert.ok(engine.examplesOf(kommen).some((example) => example.en.includes('come to your place')),
+    'Mặt sau phải giữ nghĩa câu ví dụ tiếng Anh.');
+
+  const meaning = engine.makeQuestion(kommen, pool, 'meaning');
+  assert.ok(meaning);
+  assert.equal(meaning.answer, 'to come');
+  assert.equal(meaning.options[meaning.answerIndex], meaning.answer);
+  assert.equal(new Set(meaning.options).size, meaning.options.length, 'Không được có đáp án trùng nhau.');
+
+  const form = engine.makeQuestion(kommen, pool, 'form');
+  assert.ok(form, 'Động từ có bảng chia phải tạo được câu hỏi chia dạng.');
+  assert.ok(form.answer, 'Câu hỏi chia dạng phải có đáp án nguồn.');
+
+  const noun = pool.find((entry) => entry.partOfSpeech?.includes('noun') && entry.german?.articleStatus === 'source-agrees');
+  const article = engine.makeQuestion(noun, pool, 'article');
+  assert.ok(article);
+  assert.ok(['der', 'die', 'das'].includes(article.answer));
+  assert.deepEqual([...article.options].sort(), ['das', 'der', 'die']);
+
+  const now = 1_800_000_000_000;
+  const firstGood = engine.applyRating({}, 'good', now);
+  assert.equal(firstGood.dueAt, now + DAY, 'Lần đầu nhớ đúng phải được ôn lại sau một ngày.');
+  const secondGood = engine.applyRating(firstGood, 'good', now);
+  assert.equal(secondGood.dueAt, now + 3 * DAY, 'Lần nhớ đúng tiếp theo chuyển sang ba ngày.');
+  const again = engine.applyRating({}, 'again', now);
+  assert.equal(again.dueAt, now + 10 * 60 * 1000, 'Thẻ chưa nhớ phải được lặp lại sau vài phút.');
+  assert.equal(again.incorrect, 1);
+  assert.equal(again.status, 'learning');
+  return { headword: engine.wordOf(kommen), meaning: engine.explanationOf(kommen).primaryMeaning,
+    conjugation: 'ich komme', exampleCount: engine.examplesOf(kommen).length,
+    firstIntervals: [1, 3], againMinutes: 10 };
+}
+
 function testIntegrationFiles() {
   const html = read('index.html');
   const app = read('app.js');
   const phase2 = read('phase2.js');
   const sw = read('sw.js');
   const manifest = read('manifest.webmanifest');
-  for (const script of ['data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js']) {
+  for (const script of ['data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'vocabulary-engine.js', 'anki.js']) {
     assert.ok(html.includes(`src="${script}"`), `index.html thiếu ${script}.`);
   }
   assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
+  assert.ok(html.includes('data-vocab-mode="flashcards"') && html.includes('data-vocab-mode="learn"') && html.includes('data-vocab-mode="library"'), 'Phải có đủ chế độ thẻ, luyện nhớ và tra từ.');
+  assert.ok(html.includes('id="ankiStudyArea"'), 'Phải có vùng học flashcard chính.');
+  const styles = read('styles.css');
+  assert.ok(styles.includes('.vocab-answer-option.is-correct') && styles.includes('.vocab-answer-option.is-wrong'), 'Đáp án đúng/sai phải có màu xanh/đỏ.');
+  assert.ok(styles.includes('.vocab-feedback.is-correct') && styles.includes('.vocab-feedback.is-wrong'), 'Phản hồi đúng/sai phải có trạng thái màu riêng.');
+  const vocabApp = read('anki.js');
+  assert.ok(vocabApp.includes('renderCardExplanation') && vocabApp.includes('renderQuizFeedback'), 'Đúng và sai đều phải hiện giải thích đầy đủ.');
+  assert.ok(vocabApp.includes('api()?.addMistake') && vocabApp.includes('api()?.recordSkillResult'), 'Lỗi và kết quả phải cập nhật lịch ôn/kỹ năng.');
+  assert.ok(vocabApp.includes('vocabularyStudy'), 'Tiến độ học thẻ phải được lưu trong hồ sơ người dùng.');
   assert.ok(html.includes('ankiLevelFilter') && html.includes('A1–B2+'), 'Trang từ vựng phải có bộ lọc CEFR tới B2+.');
   assert.ok(html.includes('Tất cả cấp độ'), 'Mặc định phải mở toàn bộ vốn từ.');
   assert.ok(html.includes('rel="manifest"') && html.includes('assets/icon.svg'), 'index phải liên kết PWA manifest và icon.');
@@ -186,10 +246,10 @@ function testIntegrationFiles() {
   assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
   assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
   assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
-  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/anki-full-00.txt', 'data/anki-full-01.txt', 'data/anki-full-02.txt', 'data/anki-full-03.txt', 'data/anki-full-04.txt', 'data/anki-full-05.txt', 'data/lessons-expanded-batch2.json']) {
+  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'vocabulary-engine.js', 'anki.js', 'data/anki-full-00.txt', 'data/anki-full-01.txt', 'data/anki-full-02.txt', 'data/anki-full-03.txt', 'data/anki-full-04.txt', 'data/anki-full-05.txt', 'data/lessons-expanded-batch2.json']) {
     assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
   }
-  assert.ok(sw.includes('deutsch-coach-a1-v3-full-anki'), 'Service Worker phải đổi cache version.');
+  assert.ok(sw.includes('deutsch-coach-a1-v4-vocabulary-studio'), 'Service Worker phải đổi cache version.');
   assert.ok(!sw.includes(".catch(()=>caches.match('./index.html'))"), 'Không được trả HTML làm phản hồi thay cho JSON/JS khi asset không tồn tại.');
 }
 
@@ -197,7 +257,8 @@ const curriculum = testCurriculumAndContent();
 const engine = testStudyEngine();
 const safety = testDataSafety();
 const anki = testAnki();
+const vocabulary = testVocabularyEngine();
 testIntegrationFiles();
 testSourceSyntax();
 console.log('PASS Deutsch Coach quality suite');
-console.log(JSON.stringify({ curriculum, engine, safety, anki }, null, 2));
+console.log(JSON.stringify({ curriculum, engine, safety, anki, vocabulary }, null, 2));
