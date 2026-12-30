@@ -1858,5 +1858,1625 @@
     "example": "Ví dụ dùng trong ngữ cảnh: der Ertrag. Hãy thay chủ thể hoặc thông tin để tự tạo câu mới.",
     "vi": "So sánh tiếng Việt: tiếng Việt thường không biến đổi hình thức danh từ theo cách; tiếng Đức cần chú ý mạo từ, cách và vị trí động từ trong chủ điểm vocabulary.",
     "en": "English support: der Ertrag is the correct form here. Check the vocabulary pattern and the grammatical role of the word in this sentence."
+  },
+  "lesson31q0": {
+    "simple": "Đáp án: Liebe Frau Müller, ich schreibe Ihnen wegen des Termins..",
+    "example": "Ví dụ trong bài: Liebe Frau Müller, ich schreibe Ihnen wegen des Termins.",
+    "vi": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. là ví dụ trọng tâm cho Lời chào, lời kết; câu hỏi và thông tin cá nhân.",
+    "en": "Liebe Frau Müller, ich schreibe Ihnen wegen des Termins. is the key example for Lời chào, lời kết; câu hỏi và thông tin cá nhân."
+  },
+  "lesson31q1": {
+    "simple": "Đáp án: Mit freundlichen Grüßen, Minh Nguyen..",
+    "example": "Ví dụ trong bài: Mit freundlichen Grüßen, Minh Nguyen.",
+    "vi": "Mit freundlichen Grüßen, Minh Nguyen. thể hiện cách vận dụng Lời chào, lời kết; câu hỏi và thông tin cá nhân trong ngữ cảnh.",
+    "en": "Mit freundlichen Grüßen, Minh Nguyen. applies Lời chào, lời kết; câu hỏi và thông tin cá nhân in context."
+  },
+  "lesson31q2": {
+    "simple": "Đáp án: tin nhắn.",
+    "example": "Ví dụ trong bài: Từ „die Nachricht“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "die Nachricht = tin nhắn (message). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Nachricht means message (tin nhắn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q3": {
+    "simple": "Đáp án: biểu mẫu.",
+    "example": "Ví dụ trong bài: Từ „das Formular“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "das Formular = biểu mẫu (form). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "das Formular means form (biểu mẫu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q4": {
+    "simple": "Đáp án: địa chỉ.",
+    "example": "Ví dụ trong bài: Từ „die Adresse“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "die Adresse = địa chỉ (address). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Adresse means address (địa chỉ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q5": {
+    "simple": "Đáp án: mã bưu chính.",
+    "example": "Ví dụ trong bài: Từ „die Postleitzahl“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "die Postleitzahl = mã bưu chính (postal code). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Postleitzahl means postal code (mã bưu chính). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q6": {
+    "simple": "Đáp án: điền vào.",
+    "example": "Ví dụ trong bài: Từ „ausfüllen“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "ausfüllen = điền vào (to fill in). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "ausfüllen means to fill in (điền vào). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q7": {
+    "simple": "Đáp án: ký tên.",
+    "example": "Ví dụ trong bài: Từ „unterschreiben“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "unterschreiben = ký tên (to sign). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "unterschreiben means to sign (ký tên). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q8": {
+    "simple": "Đáp án: tiêu đề thư.",
+    "example": "Ví dụ trong bài: Từ „der Betreff“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "der Betreff = tiêu đề thư (subject line). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Betreff means subject line (tiêu đề thư). Learn it in context rather than as an isolated translation."
+  },
+  "lesson31q9": {
+    "simple": "Đáp án: tệp đính kèm.",
+    "example": "Ví dụ trong bài: Từ „die Anlage“ được dùng trong chủ đề Nachrichten und Formulare.",
+    "vi": "die Anlage = tệp đính kèm (attachment). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Anlage means attachment (tệp đính kèm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q0": {
+    "simple": "Đáp án: Ich bleibe zu Hause, weil ich krank bin..",
+    "example": "Ví dụ trong bài: Ich bleibe zu Hause, weil ich krank bin.",
+    "vi": "Ich bleibe zu Hause, weil ich krank bin. là ví dụ trọng tâm cho weil và dass; động từ về cuối mệnh đề phụ.",
+    "en": "Ich bleibe zu Hause, weil ich krank bin. is the key example for weil và dass; động từ về cuối mệnh đề phụ."
+  },
+  "lesson32q1": {
+    "simple": "Đáp án: Weil es regnet, nehmen wir ein Taxi..",
+    "example": "Ví dụ trong bài: Weil es regnet, nehmen wir ein Taxi.",
+    "vi": "Weil es regnet, nehmen wir ein Taxi. thể hiện cách vận dụng weil và dass; động từ về cuối mệnh đề phụ trong ngữ cảnh.",
+    "en": "Weil es regnet, nehmen wir ein Taxi. applies weil và dass; động từ về cuối mệnh đề phụ in context."
+  },
+  "lesson32q2": {
+    "simple": "Đáp án: lý do.",
+    "example": "Ví dụ trong bài: Từ „der Grund“ được dùng trong chủ đề Gründe.",
+    "vi": "der Grund = lý do (reason). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Grund means reason (lý do). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q3": {
+    "simple": "Đáp án: sự chậm trễ.",
+    "example": "Ví dụ trong bài: Từ „die Verspätung“ được dùng trong chủ đề Gründe.",
+    "vi": "die Verspätung = sự chậm trễ (delay). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Verspätung means delay (sự chậm trễ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q4": {
+    "simple": "Đáp án: quyết định.",
+    "example": "Ví dụ trong bài: Từ „die Entscheidung“ được dùng trong chủ đề Gründe.",
+    "vi": "die Entscheidung = quyết định (decision). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Entscheidung means decision (quyết định). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q5": {
+    "simple": "Đáp án: nguyên nhân.",
+    "example": "Ví dụ trong bài: Từ „die Ursache“ được dùng trong chủ đề Gründe.",
+    "vi": "die Ursache = nguyên nhân (cause). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Ursache means cause (nguyên nhân). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q6": {
+    "simple": "Đáp án: bởi vì.",
+    "example": "Ví dụ trong bài: Từ „weil“ được dùng trong chủ đề Gründe.",
+    "vi": "weil = bởi vì (because). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "weil means because (bởi vì). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q7": {
+    "simple": "Đáp án: rằng.",
+    "example": "Ví dụ trong bài: Từ „dass“ được dùng trong chủ đề Gründe.",
+    "vi": "dass = rằng (that). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "dass means that (rằng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q8": {
+    "simple": "Đáp án: hủy.",
+    "example": "Ví dụ trong bài: Từ „absagen“ được dùng trong chủ đề Gründe.",
+    "vi": "absagen = hủy (to cancel). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "absagen means to cancel (hủy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson32q9": {
+    "simple": "Đáp án: hoãn lại.",
+    "example": "Ví dụ trong bài: Từ „verschieben“ được dùng trong chủ đề Gründe.",
+    "vi": "verschieben = hoãn lại (to postpone). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "verschieben means to postpone (hoãn lại). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q0": {
+    "simple": "Đáp án: Der Zug ist schneller als der Bus..",
+    "example": "Ví dụ trong bài: Der Zug ist schneller als der Bus.",
+    "vi": "Der Zug ist schneller als der Bus. là ví dụ trọng tâm cho Komparativ, Superlativ và als/am.",
+    "en": "Der Zug ist schneller als der Bus. is the key example for Komparativ, Superlativ và als/am."
+  },
+  "lesson33q1": {
+    "simple": "Đáp án: Meine neue Wohnung ist größer als die alte..",
+    "example": "Ví dụ trong bài: Meine neue Wohnung ist größer als die alte.",
+    "vi": "Meine neue Wohnung ist größer als die alte. thể hiện cách vận dụng Komparativ, Superlativ và als/am trong ngữ cảnh.",
+    "en": "Meine neue Wohnung ist größer als die alte. applies Komparativ, Superlativ và als/am in context."
+  },
+  "lesson33q2": {
+    "simple": "Đáp án: sự so sánh.",
+    "example": "Ví dụ trong bài: Từ „der Vergleich“ được dùng trong chủ đề Vergleichen.",
+    "vi": "der Vergleich = sự so sánh (comparison). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Vergleich means comparison (sự so sánh). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q3": {
+    "simple": "Đáp án: nhanh.",
+    "example": "Ví dụ trong bài: Từ „schnell“ được dùng trong chủ đề Vergleichen.",
+    "vi": "schnell = nhanh (fast). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "schnell means fast (nhanh). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q4": {
+    "simple": "Đáp án: chậm.",
+    "example": "Ví dụ trong bài: Từ „langsam“ được dùng trong chủ đề Vergleichen.",
+    "vi": "langsam = chậm (slow). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "langsam means slow (chậm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q5": {
+    "simple": "Đáp án: thoải mái.",
+    "example": "Ví dụ trong bài: Từ „bequem“ được dùng trong chủ đề Vergleichen.",
+    "vi": "bequem = thoải mái (comfortable). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "bequem means comfortable (thoải mái). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q6": {
+    "simple": "Đáp án: hợp túi tiền.",
+    "example": "Ví dụ trong bài: Từ „günstig“ được dùng trong chủ đề Vergleichen.",
+    "vi": "günstig = hợp túi tiền (affordable). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "günstig means affordable (hợp túi tiền). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q7": {
+    "simple": "Đáp án: đắt.",
+    "example": "Ví dụ trong bài: Từ „teuer“ được dùng trong chủ đề Vergleichen.",
+    "vi": "teuer = đắt (expensive). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "teuer means expensive (đắt). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q8": {
+    "simple": "Đáp án: tốt nhất.",
+    "example": "Ví dụ trong bài: Từ „am besten“ được dùng trong chủ đề Vergleichen.",
+    "vi": "am besten = tốt nhất (best). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "am besten means best (tốt nhất). Learn it in context rather than as an isolated translation."
+  },
+  "lesson33q9": {
+    "simple": "Đáp án: lớn hơn.",
+    "example": "Ví dụ trong bài: Từ „größer“ được dùng trong chủ đề Vergleichen.",
+    "vi": "größer = lớn hơn (bigger). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "größer means bigger (lớn hơn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q0": {
+    "simple": "Đáp án: Ich freue mich auf den Urlaub..",
+    "example": "Ví dụ trong bài: Ich freue mich auf den Urlaub.",
+    "vi": "Ich freue mich auf den Urlaub. là ví dụ trọng tâm cho Động từ phản thân; sich freuen, sich ärgern, sich fühlen.",
+    "en": "Ich freue mich auf den Urlaub. is the key example for Động từ phản thân; sich freuen, sich ärgern, sich fühlen."
+  },
+  "lesson34q1": {
+    "simple": "Đáp án: Wie fühlst du dich heute?.",
+    "example": "Ví dụ trong bài: Wie fühlst du dich heute?",
+    "vi": "Wie fühlst du dich heute? thể hiện cách vận dụng Động từ phản thân; sich freuen, sich ärgern, sich fühlen trong ngữ cảnh.",
+    "en": "Wie fühlst du dich heute? applies Động từ phản thân; sich freuen, sich ärgern, sich fühlen in context."
+  },
+  "lesson34q2": {
+    "simple": "Đáp án: vui mừng.",
+    "example": "Ví dụ trong bài: Từ „sich freuen“ được dùng trong chủ đề Gefühle.",
+    "vi": "sich freuen = vui mừng (to be pleased). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich freuen means to be pleased (vui mừng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q3": {
+    "simple": "Đáp án: bực mình.",
+    "example": "Ví dụ trong bài: Từ „sich ärgern“ được dùng trong chủ đề Gefühle.",
+    "vi": "sich ärgern = bực mình (to get annoyed). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich ärgern means to get annoyed (bực mình). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q4": {
+    "simple": "Đáp án: cảm thấy.",
+    "example": "Ví dụ trong bài: Từ „sich fühlen“ được dùng trong chủ đề Gefühle.",
+    "vi": "sich fühlen = cảm thấy (to feel). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich fühlen means to feel (cảm thấy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q5": {
+    "simple": "Đáp án: quan tâm.",
+    "example": "Ví dụ trong bài: Từ „sich interessieren“ được dùng trong chủ đề Gefühle.",
+    "vi": "sich interessieren = quan tâm (to be interested). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich interessieren means to be interested (quan tâm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q6": {
+    "simple": "Đáp án: nỗi lo.",
+    "example": "Ví dụ trong bài: Từ „die Sorge“ được dùng trong chủ đề Gefühle.",
+    "vi": "die Sorge = nỗi lo (worry). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Sorge means worry (nỗi lo). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q7": {
+    "simple": "Đáp án: niềm vui.",
+    "example": "Ví dụ trong bài: Từ „die Freude“ được dùng trong chủ đề Gefühle.",
+    "vi": "die Freude = niềm vui (joy). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Freude means joy (niềm vui). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q8": {
+    "simple": "Đáp án: thất vọng.",
+    "example": "Ví dụ trong bài: Từ „enttäuscht“ được dùng trong chủ đề Gefühle.",
+    "vi": "enttäuscht = thất vọng (disappointed). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "enttäuscht means disappointed (thất vọng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson34q9": {
+    "simple": "Đáp án: hài lòng.",
+    "example": "Ví dụ trong bài: Từ „zufrieden“ được dùng trong chủ đề Gefühle.",
+    "vi": "zufrieden = hài lòng (satisfied). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zufrieden means satisfied (hài lòng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q0": {
+    "simple": "Đáp án: Ich suche eine helle Wohnung..",
+    "example": "Ví dụ trong bài: Ich suche eine helle Wohnung.",
+    "vi": "Ich suche eine helle Wohnung. là ví dụ trọng tâm cho Đuôi tính từ sau mạo từ xác định và không xác định.",
+    "en": "Ich suche eine helle Wohnung. is the key example for Đuôi tính từ sau mạo từ xác định và không xác định."
+  },
+  "lesson35q1": {
+    "simple": "Đáp án: Wir brauchen einen ruhigen Arbeitsplatz..",
+    "example": "Ví dụ trong bài: Wir brauchen einen ruhigen Arbeitsplatz.",
+    "vi": "Wir brauchen einen ruhigen Arbeitsplatz. thể hiện cách vận dụng Đuôi tính từ sau mạo từ xác định và không xác định trong ngữ cảnh.",
+    "en": "Wir brauchen einen ruhigen Arbeitsplatz. applies Đuôi tính từ sau mạo từ xác định và không xác định in context."
+  },
+  "lesson35q2": {
+    "simple": "Đáp án: tin đăng nhà.",
+    "example": "Ví dụ trong bài: Từ „die Wohnungsanzeige“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "die Wohnungsanzeige = tin đăng nhà (property listing). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Wohnungsanzeige means property listing (tin đăng nhà). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q3": {
+    "simple": "Đáp án: tiền đặt cọc.",
+    "example": "Ví dụ trong bài: Từ „die Kaution“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "die Kaution = tiền đặt cọc (deposit). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Kaution means deposit (tiền đặt cọc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q4": {
+    "simple": "Đáp án: tiền thuê.",
+    "example": "Ví dụ trong bài: Từ „die Miete“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "die Miete = tiền thuê (rent). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Miete means rent (tiền thuê). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q5": {
+    "simple": "Đáp án: chủ nhà.",
+    "example": "Ví dụ trong bài: Từ „der Vermieter“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "der Vermieter = chủ nhà (landlord). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Vermieter means landlord (chủ nhà). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q6": {
+    "simple": "Đáp án: buổi xem nhà.",
+    "example": "Ví dụ trong bài: Từ „die Besichtigung“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "die Besichtigung = buổi xem nhà (viewing). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Besichtigung means viewing (buổi xem nhà). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q7": {
+    "simple": "Đáp án: có nội thất.",
+    "example": "Ví dụ trong bài: Từ „möbliert“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "möbliert = có nội thất (furnished). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "möbliert means furnished (có nội thất). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q8": {
+    "simple": "Đáp án: sáng sủa.",
+    "example": "Ví dụ trong bài: Từ „hell“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "hell = sáng sủa (bright). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "hell means bright (sáng sủa). Learn it in context rather than as an isolated translation."
+  },
+  "lesson35q9": {
+    "simple": "Đáp án: yên tĩnh.",
+    "example": "Ví dụ trong bài: Từ „ruhig“ được dùng trong chủ đề Wohnungssuche.",
+    "vi": "ruhig = yên tĩnh (quiet). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "ruhig means quiet (yên tĩnh). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q0": {
+    "simple": "Đáp án: Wenn ich früh aufstehe, frühstücke ich zu Hause..",
+    "example": "Ví dụ trong bài: Wenn ich früh aufstehe, frühstücke ich zu Hause.",
+    "vi": "Wenn ich früh aufstehe, frühstücke ich zu Hause. là ví dụ trọng tâm cho wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ.",
+    "en": "Wenn ich früh aufstehe, frühstücke ich zu Hause. is the key example for wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ."
+  },
+  "lesson36q1": {
+    "simple": "Đáp án: Ich höre Musik, wenn ich arbeite..",
+    "example": "Ví dụ trong bài: Ich höre Musik, wenn ich arbeite.",
+    "vi": "Ich höre Musik, wenn ich arbeite. thể hiện cách vận dụng wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ trong ngữ cảnh.",
+    "en": "Ich höre Musik, wenn ich arbeite. applies wenn với nghĩa điều kiện hoặc thói quen; vị trí động từ in context."
+  },
+  "lesson36q2": {
+    "simple": "Đáp án: thói quen.",
+    "example": "Ví dụ trong bài: Từ „die Gewohnheit“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "die Gewohnheit = thói quen (habit). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Gewohnheit means habit (thói quen). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q3": {
+    "simple": "Đáp án: đều đặn.",
+    "example": "Ví dụ trong bài: Từ „regelmäßig“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "regelmäßig = đều đặn (regularly). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "regelmäßig means regularly (đều đặn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q4": {
+    "simple": "Đáp án: thông thường.",
+    "example": "Ví dụ trong bài: Từ „normalerweise“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "normalerweise = thông thường (normally). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "normalerweise means normally (thông thường). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q5": {
+    "simple": "Đáp án: hiếm khi.",
+    "example": "Ví dụ trong bài: Từ „selten“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "selten = hiếm khi (rarely). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "selten means rarely (hiếm khi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q6": {
+    "simple": "Đáp án: dù sao.",
+    "example": "Ví dụ trong bài: Từ „jedenfalls“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "jedenfalls = dù sao (anyway). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "jedenfalls means anyway (dù sao). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q7": {
+    "simple": "Đáp án: tránh.",
+    "example": "Ví dụ trong bài: Từ „vermeiden“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "vermeiden = tránh (to avoid). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "vermeiden means to avoid (tránh). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q8": {
+    "simple": "Đáp án: tập thành thói quen.",
+    "example": "Ví dụ trong bài: Từ „sich angewöhnen“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "sich angewöhnen = tập thành thói quen (to get into a habit). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich angewöhnen means to get into a habit (tập thành thói quen). Learn it in context rather than as an isolated translation."
+  },
+  "lesson36q9": {
+    "simple": "Đáp án: ngoại lệ.",
+    "example": "Ví dụ trong bài: Từ „die Ausnahme“ được dùng trong chủ đề Gewohnheiten.",
+    "vi": "die Ausnahme = ngoại lệ (exception). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Ausnahme means exception (ngoại lệ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q0": {
+    "simple": "Đáp án: Als Kind durfte ich lange draußen spielen..",
+    "example": "Ví dụ trong bài: Als Kind durfte ich lange draußen spielen.",
+    "vi": "Als Kind durfte ich lange draußen spielen. là ví dụ trọng tâm cho Präteritum của modal verbs: konnte, musste, durfte, wollte.",
+    "en": "Als Kind durfte ich lange draußen spielen. is the key example for Präteritum của modal verbs: konnte, musste, durfte, wollte."
+  },
+  "lesson37q1": {
+    "simple": "Đáp án: Wir wollten ans Meer fahren..",
+    "example": "Ví dụ trong bài: Wir wollten ans Meer fahren.",
+    "vi": "Wir wollten ans Meer fahren. thể hiện cách vận dụng Präteritum của modal verbs: konnte, musste, durfte, wollte trong ngữ cảnh.",
+    "en": "Wir wollten ans Meer fahren. applies Präteritum của modal verbs: konnte, musste, durfte, wollte in context."
+  },
+  "lesson37q2": {
+    "simple": "Đáp án: trước đây.",
+    "example": "Ví dụ trong bài: Từ „früher“ được dùng trong chủ đề Früher.",
+    "vi": "früher = trước đây (formerly). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "früher means formerly (trước đây). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q3": {
+    "simple": "Đáp án: tuổi thơ.",
+    "example": "Ví dụ trong bài: Từ „die Kindheit“ được dùng trong chủ đề Früher.",
+    "vi": "die Kindheit = tuổi thơ (childhood). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Kindheit means childhood (tuổi thơ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q4": {
+    "simple": "Đáp án: đã được phép.",
+    "example": "Ví dụ trong bài: Từ „durfte“ được dùng trong chủ đề Früher.",
+    "vi": "durfte = đã được phép (was allowed to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "durfte means was allowed to (đã được phép). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q5": {
+    "simple": "Đáp án: đã phải.",
+    "example": "Ví dụ trong bài: Từ „musste“ được dùng trong chủ đề Früher.",
+    "vi": "musste = đã phải (had to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "musste means had to (đã phải). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q6": {
+    "simple": "Đáp án: đã có thể.",
+    "example": "Ví dụ trong bài: Từ „konnte“ được dùng trong chủ đề Früher.",
+    "vi": "konnte = đã có thể (could). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "konnte means could (đã có thể). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q7": {
+    "simple": "Đáp án: đã muốn.",
+    "example": "Ví dụ trong bài: Từ „wollte“ được dùng trong chủ đề Früher.",
+    "vi": "wollte = đã muốn (wanted to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "wollte means wanted to (đã muốn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q8": {
+    "simple": "Đáp án: ký ức.",
+    "example": "Ví dụ trong bài: Từ „die Erinnerung“ được dùng trong chủ đề Früher.",
+    "vi": "die Erinnerung = ký ức (memory). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Erinnerung means memory (ký ức). Learn it in context rather than as an isolated translation."
+  },
+  "lesson37q9": {
+    "simple": "Đáp án: hồi đó.",
+    "example": "Ví dụ trong bài: Từ „damals“ được dùng trong chủ đề Früher.",
+    "vi": "damals = hồi đó (back then). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "damals means back then (hồi đó). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q0": {
+    "simple": "Đáp án: Könnten Sie mir bitte helfen?.",
+    "example": "Ví dụ trong bài: Könnten Sie mir bitte helfen?",
+    "vi": "Könnten Sie mir bitte helfen? là ví dụ trọng tâm cho Konjunktiv II: könnte, würde; lời đề nghị lịch sự.",
+    "en": "Könnten Sie mir bitte helfen? is the key example for Konjunktiv II: könnte, würde; lời đề nghị lịch sự."
+  },
+  "lesson38q1": {
+    "simple": "Đáp án: Ich hätte gern einen Termin am Montag..",
+    "example": "Ví dụ trong bài: Ich hätte gern einen Termin am Montag.",
+    "vi": "Ich hätte gern einen Termin am Montag. thể hiện cách vận dụng Konjunktiv II: könnte, würde; lời đề nghị lịch sự trong ngữ cảnh.",
+    "en": "Ich hätte gern einen Termin am Montag. applies Konjunktiv II: könnte, würde; lời đề nghị lịch sự in context."
+  },
+  "lesson38q2": {
+    "simple": "Đáp án: lời nhờ vả.",
+    "example": "Ví dụ trong bài: Từ „die Bitte“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "die Bitte = lời nhờ vả (request). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Bitte means request (lời nhờ vả). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q3": {
+    "simple": "Đáp án: việc giúp đỡ.",
+    "example": "Ví dụ trong bài: Từ „der Gefallen“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "der Gefallen = việc giúp đỡ (favour). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Gefallen means favour (việc giúp đỡ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q4": {
+    "simple": "Đáp án: lịch sự.",
+    "example": "Ví dụ trong bài: Từ „höflich“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "höflich = lịch sự (polite). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "höflich means polite (lịch sự). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q5": {
+    "simple": "Đáp án: Ông/bà có thể...?.",
+    "example": "Ví dụ trong bài: Từ „Könnten Sie...?“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "Könnten Sie...? = Ông/bà có thể...? (Could you...?). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "Könnten Sie...? means Could you...? (Ông/bà có thể...?). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q6": {
+    "simple": "Đáp án: sẽ (giả định).",
+    "example": "Ví dụ trong bài: Từ „würden“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "würden = sẽ (giả định) (would). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "würden means would (sẽ (giả định)). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q7": {
+    "simple": "Đáp án: cuộc hẹn.",
+    "example": "Ví dụ trong bài: Từ „der Termin“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "der Termin = cuộc hẹn (appointment). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Termin means appointment (cuộc hẹn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q8": {
+    "simple": "Đáp án: cho phép.",
+    "example": "Ví dụ trong bài: Từ „erlauben“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "erlauben = cho phép (to allow). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "erlauben means to allow (cho phép). Learn it in context rather than as an isolated translation."
+  },
+  "lesson38q9": {
+    "simple": "Đáp án: làm phiền.",
+    "example": "Ví dụ trong bài: Từ „stören“ được dùng trong chủ đề Höflich bitten.",
+    "vi": "stören = làm phiền (to disturb). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "stören means to disturb (làm phiền). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q0": {
+    "simple": "Đáp án: In der Innenstadt werden neue Wohnungen gebaut..",
+    "example": "Ví dụ trong bài: In der Innenstadt werden neue Wohnungen gebaut.",
+    "vi": "In der Innenstadt werden neue Wohnungen gebaut. là ví dụ trọng tâm cho Passiv Präsens và Präteritum; werden + Partizip II.",
+    "en": "In der Innenstadt werden neue Wohnungen gebaut. is the key example for Passiv Präsens và Präteritum; werden + Partizip II."
+  },
+  "lesson39q1": {
+    "simple": "Đáp án: Der Verkehr soll künftig reduziert werden..",
+    "example": "Ví dụ trong bài: Der Verkehr soll künftig reduziert werden.",
+    "vi": "Der Verkehr soll künftig reduziert werden. thể hiện cách vận dụng Passiv Präsens và Präteritum; werden + Partizip II trong ngữ cảnh.",
+    "en": "Der Verkehr soll künftig reduziert werden. applies Passiv Präsens và Präteritum; werden + Partizip II in context."
+  },
+  "lesson39q2": {
+    "simple": "Đáp án: sự thay đổi.",
+    "example": "Ví dụ trong bài: Từ „der Wandel“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "der Wandel = sự thay đổi (transformation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Wandel means transformation (sự thay đổi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q3": {
+    "simple": "Đáp án: công trường.",
+    "example": "Ví dụ trong bài: Từ „die Baustelle“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "die Baustelle = công trường (construction site). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Baustelle means construction site (công trường). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q4": {
+    "simple": "Đáp án: cơ sở hạ tầng.",
+    "example": "Ví dụ trong bài: Từ „die Infrastruktur“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "die Infrastruktur = cơ sở hạ tầng (infrastructure). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Infrastruktur means infrastructure (cơ sở hạ tầng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q5": {
+    "simple": "Đáp án: việc cải tạo.",
+    "example": "Ví dụ trong bài: Từ „die Sanierung“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "die Sanierung = việc cải tạo (renovation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Sanierung means renovation (việc cải tạo). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q6": {
+    "simple": "Đáp án: xây dựng.",
+    "example": "Ví dụ trong bài: Từ „errichten“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "errichten = xây dựng (to erect). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "errichten means to erect (xây dựng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q7": {
+    "simple": "Đáp án: thúc đẩy.",
+    "example": "Ví dụ trong bài: Từ „fördern“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "fördern = thúc đẩy (to promote). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "fördern means to promote (thúc đẩy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q8": {
+    "simple": "Đáp án: bị ảnh hưởng.",
+    "example": "Ví dụ trong bài: Từ „betroffen“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "betroffen = bị ảnh hưởng (affected). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "betroffen means affected (bị ảnh hưởng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson39q9": {
+    "simple": "Đáp án: công cộng.",
+    "example": "Ví dụ trong bài: Từ „öffentlich“ được dùng trong chủ đề Stadt im Wandel.",
+    "vi": "öffentlich = công cộng (public). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "öffentlich means public (công cộng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q0": {
+    "simple": "Đáp án: Das ist die Kollegin, die neben mir arbeitet..",
+    "example": "Ví dụ trong bài: Das ist die Kollegin, die neben mir arbeitet.",
+    "vi": "Das ist die Kollegin, die neben mir arbeitet. là ví dụ trọng tâm cho Relativsätze với der/die/das và giới từ + đại từ quan hệ.",
+    "en": "Das ist die Kollegin, die neben mir arbeitet. is the key example for Relativsätze với der/die/das và giới từ + đại từ quan hệ."
+  },
+  "lesson40q1": {
+    "simple": "Đáp án: Das Buch, das auf dem Tisch liegt, gehört mir..",
+    "example": "Ví dụ trong bài: Das Buch, das auf dem Tisch liegt, gehört mir.",
+    "vi": "Das Buch, das auf dem Tisch liegt, gehört mir. thể hiện cách vận dụng Relativsätze với der/die/das và giới từ + đại từ quan hệ trong ngữ cảnh.",
+    "en": "Das Buch, das auf dem Tisch liegt, gehört mir. applies Relativsätze với der/die/das và giới từ + đại từ quan hệ in context."
+  },
+  "lesson40q2": {
+    "simple": "Đáp án: đặc điểm.",
+    "example": "Ví dụ trong bài: Từ „die Eigenschaft“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "die Eigenschaft = đặc điểm (characteristic). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Eigenschaft means characteristic (đặc điểm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q3": {
+    "simple": "Đáp án: đáng tin cậy.",
+    "example": "Ví dụ trong bài: Từ „zuverlässig“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "zuverlässig = đáng tin cậy (reliable). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zuverlässig means reliable (đáng tin cậy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q4": {
+    "simple": "Đáp án: độc lập.",
+    "example": "Ví dụ trong bài: Từ „selbstständig“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "selbstständig = độc lập (independent). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "selbstständig means independent (độc lập). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q5": {
+    "simple": "Đáp án: kiên nhẫn.",
+    "example": "Ví dụ trong bài: Từ „geduldig“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "geduldig = kiên nhẫn (patient). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "geduldig means patient (kiên nhẫn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q6": {
+    "simple": "Đáp án: mối quan hệ.",
+    "example": "Ví dụ trong bài: Từ „die Beziehung“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "die Beziehung = mối quan hệ (relationship). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Beziehung means relationship (mối quan hệ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q7": {
+    "simple": "Đáp án: ấn tượng.",
+    "example": "Ví dụ trong bài: Từ „der Eindruck“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "der Eindruck = ấn tượng (impression). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Eindruck means impression (ấn tượng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q8": {
+    "simple": "Đáp án: sự hỗ trợ.",
+    "example": "Ví dụ trong bài: Từ „die Unterstützung“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "die Unterstützung = sự hỗ trợ (support). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Unterstützung means support (sự hỗ trợ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson40q9": {
+    "simple": "Đáp án: tính cách.",
+    "example": "Ví dụ trong bài: Từ „die Persönlichkeit“ được dùng trong chủ đề Menschen beschreiben.",
+    "vi": "die Persönlichkeit = tính cách (personality). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Persönlichkeit means personality (tính cách). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q0": {
+    "simple": "Đáp án: Ich lerne Deutsch, um in Deutschland zu arbeiten..",
+    "example": "Ví dụ trong bài: Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+    "vi": "Ich lerne Deutsch, um in Deutschland zu arbeiten. là ví dụ trọng tâm cho um ... zu và damit; chủ ngữ giống/khác nhau.",
+    "en": "Ich lerne Deutsch, um in Deutschland zu arbeiten. is the key example for um ... zu và damit; chủ ngữ giống/khác nhau."
+  },
+  "lesson41q1": {
+    "simple": "Đáp án: Sie spart Geld, um später ein Auto zu kaufen..",
+    "example": "Ví dụ trong bài: Sie spart Geld, um später ein Auto zu kaufen.",
+    "vi": "Sie spart Geld, um später ein Auto zu kaufen. thể hiện cách vận dụng um ... zu và damit; chủ ngữ giống/khác nhau trong ngữ cảnh.",
+    "en": "Sie spart Geld, um später ein Auto zu kaufen. applies um ... zu và damit; chủ ngữ giống/khác nhau in context."
+  },
+  "lesson41q2": {
+    "simple": "Đáp án: mục tiêu.",
+    "example": "Ví dụ trong bài: Từ „das Ziel“ được dùng trong chủ đề Ziele.",
+    "vi": "das Ziel = mục tiêu (goal). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "das Ziel means goal (mục tiêu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q3": {
+    "simple": "Đáp án: điều kiện tiên quyết.",
+    "example": "Ví dụ trong bài: Từ „die Voraussetzung“ được dùng trong chủ đề Ziele.",
+    "vi": "die Voraussetzung = điều kiện tiên quyết (requirement). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Voraussetzung means requirement (điều kiện tiên quyết). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q4": {
+    "simple": "Đáp án: năng lực.",
+    "example": "Ví dụ trong bài: Từ „die Fähigkeit“ được dùng trong chủ đề Ziele.",
+    "vi": "die Fähigkeit = năng lực (ability). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Fähigkeit means ability (năng lực). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q5": {
+    "simple": "Đáp án: đạt được.",
+    "example": "Ví dụ trong bài: Từ „erreichen“ được dùng trong chủ đề Ziele.",
+    "vi": "erreichen = đạt được (to achieve). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "erreichen means to achieve (đạt được). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q6": {
+    "simple": "Đáp án: chuẩn bị.",
+    "example": "Ví dụ trong bài: Từ „sich vorbereiten“ được dùng trong chủ đề Ziele.",
+    "vi": "sich vorbereiten = chuẩn bị (to prepare). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich vorbereiten means to prepare (chuẩn bị). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q7": {
+    "simple": "Đáp án: đào tạo nâng cao.",
+    "example": "Ví dụ trong bài: Từ „die Weiterbildung“ được dùng trong chủ đề Ziele.",
+    "vi": "die Weiterbildung = đào tạo nâng cao (further training). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Weiterbildung means further training (đào tạo nâng cao). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q8": {
+    "simple": "Đáp án: tiến bộ.",
+    "example": "Ví dụ trong bài: Từ „der Fortschritt“ được dùng trong chủ đề Ziele.",
+    "vi": "der Fortschritt = tiến bộ (progress). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Fortschritt means progress (tiến bộ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson41q9": {
+    "simple": "Đáp án: dài hạn.",
+    "example": "Ví dụ trong bài: Từ „langfristig“ được dùng trong chủ đề Ziele.",
+    "vi": "langfristig = dài hạn (long-term). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "langfristig means long-term (dài hạn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q0": {
+    "simple": "Đáp án: Wegen des starken Regens bleiben wir zu Hause..",
+    "example": "Ví dụ trong bài: Wegen des starken Regens bleiben wir zu Hause.",
+    "vi": "Wegen des starken Regens bleiben wir zu Hause. là ví dụ trọng tâm cho Genitiv; wegen và trotz; biến cách mạo từ.",
+    "en": "Wegen des starken Regens bleiben wir zu Hause. is the key example for Genitiv; wegen và trotz; biến cách mạo từ."
+  },
+  "lesson42q1": {
+    "simple": "Đáp án: Aufgrund eines technischen Problems fällt der Zug aus..",
+    "example": "Ví dụ trong bài: Aufgrund eines technischen Problems fällt der Zug aus.",
+    "vi": "Aufgrund eines technischen Problems fällt der Zug aus. thể hiện cách vận dụng Genitiv; wegen và trotz; biến cách mạo từ trong ngữ cảnh.",
+    "en": "Aufgrund eines technischen Problems fällt der Zug aus. applies Genitiv; wegen và trotz; biến cách mạo từ in context."
+  },
+  "lesson42q2": {
+    "simple": "Đáp án: cách sở hữu.",
+    "example": "Ví dụ trong bài: Từ „der Genitiv“ được dùng trong chủ đề Trotz allem.",
+    "vi": "der Genitiv = cách sở hữu (genitive case). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Genitiv means genitive case (cách sở hữu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q3": {
+    "simple": "Đáp án: công sức.",
+    "example": "Ví dụ trong bài: Từ „der Aufwand“ được dùng trong chủ đề Trotz allem.",
+    "vi": "der Aufwand = công sức (effort). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Aufwand means effort (công sức). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q4": {
+    "simple": "Đáp án: thách thức.",
+    "example": "Ví dụ trong bài: Từ „die Herausforderung“ được dùng trong chủ đề Trotz allem.",
+    "vi": "die Herausforderung = thách thức (challenge). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Herausforderung means challenge (thách thức). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q5": {
+    "simple": "Đáp án: mặc dù.",
+    "example": "Ví dụ trong bài: Từ „trotz“ được dùng trong chủ đề Trotz allem.",
+    "vi": "trotz = mặc dù (despite). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "trotz means despite (mặc dù). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q6": {
+    "simple": "Đáp án: bởi vì.",
+    "example": "Ví dụ trong bài: Từ „wegen“ được dùng trong chủ đề Trotz allem.",
+    "vi": "wegen = bởi vì (because of). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "wegen means because of (bởi vì). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q7": {
+    "simple": "Đáp án: do.",
+    "example": "Ví dụ trong bài: Từ „aufgrund“ được dùng trong chủ đề Trotz allem.",
+    "vi": "aufgrund = do (due to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "aufgrund means due to (do). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q8": {
+    "simple": "Đáp án: gánh nặng.",
+    "example": "Ví dụ trong bài: Từ „die Belastung“ được dùng trong chủ đề Trotz allem.",
+    "vi": "die Belastung = gánh nặng (burden). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Belastung means burden (gánh nặng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson42q9": {
+    "simple": "Đáp án: vượt qua, xử lý.",
+    "example": "Ví dụ trong bài: Từ „bewältigen“ được dùng trong chủ đề Trotz allem.",
+    "vi": "bewältigen = vượt qua, xử lý (to cope with). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "bewältigen means to cope with (vượt qua, xử lý). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q0": {
+    "simple": "Đáp án: Obwohl es regnet, gehen wir spazieren..",
+    "example": "Ví dụ trong bài: Obwohl es regnet, gehen wir spazieren.",
+    "vi": "Obwohl es regnet, gehen wir spazieren. là ví dụ trọng tâm cho obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết.",
+    "en": "Obwohl es regnet, gehen wir spazieren. is the key example for obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết."
+  },
+  "lesson43q1": {
+    "simple": "Đáp án: Der Zug fällt aus, deshalb nehmen wir den Bus..",
+    "example": "Ví dụ trong bài: Der Zug fällt aus, deshalb nehmen wir den Bus.",
+    "vi": "Der Zug fällt aus, deshalb nehmen wir den Bus. thể hiện cách vận dụng obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết trong ngữ cảnh.",
+    "en": "Der Zug fällt aus, deshalb nehmen wir den Bus. applies obwohl, trotzdem, deshalb; mệnh đề phụ và trạng từ liên kết in context."
+  },
+  "lesson43q2": {
+    "simple": "Đáp án: sự đối lập.",
+    "example": "Ví dụ trong bài: Từ „der Gegensatz“ được dùng trong chủ đề Gegensätze.",
+    "vi": "der Gegensatz = sự đối lập (contrast). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Gegensatz means contrast (sự đối lập). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q3": {
+    "simple": "Đáp án: mặc dù.",
+    "example": "Ví dụ trong bài: Từ „obwohl“ được dùng trong chủ đề Gegensätze.",
+    "vi": "obwohl = mặc dù (although). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "obwohl means although (mặc dù). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q4": {
+    "simple": "Đáp án: dù vậy.",
+    "example": "Ví dụ trong bài: Từ „trotzdem“ được dùng trong chủ đề Gegensätze.",
+    "vi": "trotzdem = dù vậy (nevertheless). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "trotzdem means nevertheless (dù vậy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q5": {
+    "simple": "Đáp án: vì vậy.",
+    "example": "Ví dụ trong bài: Từ „deshalb“ được dùng trong chủ đề Gegensätze.",
+    "vi": "deshalb = vì vậy (therefore). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "deshalb means therefore (vì vậy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q6": {
+    "simple": "Đáp án: trái lại.",
+    "example": "Ví dụ trong bài: Từ „hingegen“ được dùng trong chủ đề Gegensätze.",
+    "vi": "hingegen = trái lại (whereas). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "hingegen means whereas (trái lại). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q7": {
+    "simple": "Đáp án: trong khi.",
+    "example": "Ví dụ trong bài: Từ „während“ được dùng trong chủ đề Gegensätze.",
+    "vi": "während = trong khi (while). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "während means while (trong khi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q8": {
+    "simple": "Đáp án: hệ quả.",
+    "example": "Ví dụ trong bài: Từ „die Folge“ được dùng trong chủ đề Gegensätze.",
+    "vi": "die Folge = hệ quả (consequence). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Folge means consequence (hệ quả). Learn it in context rather than as an isolated translation."
+  },
+  "lesson43q9": {
+    "simple": "Đáp án: trái ngược với.",
+    "example": "Ví dụ trong bài: Từ „im Gegensatz zu“ được dùng trong chủ đề Gegensätze.",
+    "vi": "im Gegensatz zu = trái ngược với (in contrast to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "im Gegensatz zu means in contrast to (trái ngược với). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q0": {
+    "simple": "Đáp án: Ich interessiere mich für moderne Technik..",
+    "example": "Ví dụ trong bài: Ich interessiere mich für moderne Technik.",
+    "vi": "Ich interessiere mich für moderne Technik. là ví dụ trọng tâm cho Động từ + giới từ; worauf, wofür, daran, darüber.",
+    "en": "Ich interessiere mich für moderne Technik. is the key example for Động từ + giới từ; worauf, wofür, daran, darüber."
+  },
+  "lesson44q1": {
+    "simple": "Đáp án: Sie denkt oft an ihre Zukunft..",
+    "example": "Ví dụ trong bài: Sie denkt oft an ihre Zukunft.",
+    "vi": "Sie denkt oft an ihre Zukunft. thể hiện cách vận dụng Động từ + giới từ; worauf, wofür, daran, darüber trong ngữ cảnh.",
+    "en": "Sie denkt oft an ihre Zukunft. applies Động từ + giới từ; worauf, wofür, daran, darüber in context."
+  },
+  "lesson44q2": {
+    "simple": "Đáp án: quan tâm đến.",
+    "example": "Ví dụ trong bài: Từ „sich interessieren für“ được dùng trong chủ đề Interessen.",
+    "vi": "sich interessieren für = quan tâm đến (to be interested in). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich interessieren für means to be interested in (quan tâm đến). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q3": {
+    "simple": "Đáp án: chờ đợi.",
+    "example": "Ví dụ trong bài: Từ „warten auf“ được dùng trong chủ đề Interessen.",
+    "vi": "warten auf = chờ đợi (to wait for). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "warten auf means to wait for (chờ đợi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q4": {
+    "simple": "Đáp án: nhớ về.",
+    "example": "Ví dụ trong bài: Từ „sich erinnern an“ được dùng trong chủ đề Interessen.",
+    "vi": "sich erinnern an = nhớ về (to remember). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich erinnern an means to remember (nhớ về). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q5": {
+    "simple": "Đáp án: tham gia.",
+    "example": "Ví dụ trong bài: Từ „teilnehmen an“ được dùng trong chủ đề Interessen.",
+    "vi": "teilnehmen an = tham gia (to participate in). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "teilnehmen an means to participate in (tham gia). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q6": {
+    "simple": "Đáp án: vui vì.",
+    "example": "Ví dụ trong bài: Từ „sich freuen über“ được dùng trong chủ đề Interessen.",
+    "vi": "sich freuen über = vui vì (to be happy about). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich freuen über means to be happy about (vui vì). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q7": {
+    "simple": "Đáp án: phụ thuộc vào.",
+    "example": "Ví dụ trong bài: Từ „abhängen von“ được dùng trong chủ đề Interessen.",
+    "vi": "abhängen von = phụ thuộc vào (to depend on). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "abhängen von means to depend on (phụ thuộc vào). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q8": {
+    "simple": "Đáp án: chăm lo.",
+    "example": "Ví dụ trong bài: Từ „sich kümmern um“ được dùng trong chủ đề Interessen.",
+    "vi": "sich kümmern um = chăm lo (to take care of). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich kümmern um means to take care of (chăm lo). Learn it in context rather than as an isolated translation."
+  },
+  "lesson44q9": {
+    "simple": "Đáp án: nghiên cứu/quan tâm đến.",
+    "example": "Ví dụ trong bài: Từ „sich beschäftigen mit“ được dùng trong chủ đề Interessen.",
+    "vi": "sich beschäftigen mit = nghiên cứu/quan tâm đến (to deal with). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sich beschäftigen mit means to deal with (nghiên cứu/quan tâm đến). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q0": {
+    "simple": "Đáp án: Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein..",
+    "example": "Ví dụ trong bài: Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein.",
+    "vi": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. là ví dụ trọng tâm cho Nêu ý kiến, đồng tình/phản đối và lập luận.",
+    "en": "Meiner Meinung nach sollte der öffentliche Verkehr günstiger sein. is the key example for Nêu ý kiến, đồng tình/phản đối và lập luận."
+  },
+  "lesson45q1": {
+    "simple": "Đáp án: Ein wichtiges Argument dafür ist die bessere Erreichbarkeit..",
+    "example": "Ví dụ trong bài: Ein wichtiges Argument dafür ist die bessere Erreichbarkeit.",
+    "vi": "Ein wichtiges Argument dafür ist die bessere Erreichbarkeit. thể hiện cách vận dụng Nêu ý kiến, đồng tình/phản đối và lập luận trong ngữ cảnh.",
+    "en": "Ein wichtiges Argument dafür ist die bessere Erreichbarkeit. applies Nêu ý kiến, đồng tình/phản đối và lập luận in context."
+  },
+  "lesson45q2": {
+    "simple": "Đáp án: ý kiến.",
+    "example": "Ví dụ trong bài: Từ „die Meinung“ được dùng trong chủ đề Diskutieren.",
+    "vi": "die Meinung = ý kiến (opinion). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Meinung means opinion (ý kiến). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q3": {
+    "simple": "Đáp án: luận điểm.",
+    "example": "Ví dụ trong bài: Từ „das Argument“ được dùng trong chủ đề Diskutieren.",
+    "vi": "das Argument = luận điểm (argument). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "das Argument means argument (luận điểm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q4": {
+    "simple": "Đáp án: đồng ý.",
+    "example": "Ví dụ trong bài: Từ „zustimmen“ được dùng trong chủ đề Diskutieren.",
+    "vi": "zustimmen = đồng ý (to agree). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zustimmen means to agree (đồng ý). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q5": {
+    "simple": "Đáp án: phản đối.",
+    "example": "Ví dụ trong bài: Từ „widersprechen“ được dùng trong chủ đề Diskutieren.",
+    "vi": "widersprechen = phản đối (to disagree). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "widersprechen means to disagree (phản đối). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q6": {
+    "simple": "Đáp án: ưu điểm.",
+    "example": "Ví dụ trong bài: Từ „der Vorteil“ được dùng trong chủ đề Diskutieren.",
+    "vi": "der Vorteil = ưu điểm (advantage). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Vorteil means advantage (ưu điểm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q7": {
+    "simple": "Đáp án: nhược điểm.",
+    "example": "Ví dụ trong bài: Từ „der Nachteil“ được dùng trong chủ đề Diskutieren.",
+    "vi": "der Nachteil = nhược điểm (disadvantage). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Nachteil means disadvantage (nhược điểm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q8": {
+    "simple": "Đáp án: tuy nhiên.",
+    "example": "Ví dụ trong bài: Từ „allerdings“ được dùng trong chủ đề Diskutieren.",
+    "vi": "allerdings = tuy nhiên (however). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "allerdings means however (tuy nhiên). Learn it in context rather than as an isolated translation."
+  },
+  "lesson45q9": {
+    "simple": "Đáp án: kết luận.",
+    "example": "Ví dụ trong bài: Từ „die Schlussfolgerung“ được dùng trong chủ đề Diskutieren.",
+    "vi": "die Schlussfolgerung = kết luận (conclusion). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Schlussfolgerung means conclusion (kết luận). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q0": {
+    "simple": "Đáp án: Nach der Ankunft des Zuges begann das Einsteigen..",
+    "example": "Ví dụ trong bài: Nach der Ankunft des Zuges begann das Einsteigen.",
+    "vi": "Nach der Ankunft des Zuges begann das Einsteigen. là ví dụ trọng tâm cho Nominalisierung; cụm danh từ và giới từ.",
+    "en": "Nach der Ankunft des Zuges begann das Einsteigen. is the key example for Nominalisierung; cụm danh từ và giới từ."
+  },
+  "lesson46q1": {
+    "simple": "Đáp án: Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung..",
+    "example": "Ví dụ trong bài: Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung.",
+    "vi": "Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung. thể hiện cách vận dụng Nominalisierung; cụm danh từ và giới từ trong ngữ cảnh.",
+    "en": "Aufgrund der zunehmenden Nutzung öffentlicher Verkehrsmittel sinkt die Belastung. applies Nominalisierung; cụm danh từ và giới từ in context."
+  },
+  "lesson46q2": {
+    "simple": "Đáp án: sự đến nơi.",
+    "example": "Ví dụ trong bài: Từ „die Ankunft“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Ankunft = sự đến nơi (arrival). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Ankunft means arrival (sự đến nơi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q3": {
+    "simple": "Đáp án: sự khởi hành.",
+    "example": "Ví dụ trong bài: Từ „die Abfahrt“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Abfahrt = sự khởi hành (departure). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Abfahrt means departure (sự khởi hành). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q4": {
+    "simple": "Đáp án: việc sử dụng.",
+    "example": "Ví dụ trong bài: Từ „die Nutzung“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Nutzung = việc sử dụng (use). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Nutzung means use (việc sử dụng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q5": {
+    "simple": "Đáp án: sự giảm bớt.",
+    "example": "Ví dụ trong bài: Từ „die Verringerung“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Verringerung = sự giảm bớt (reduction). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Verringerung means reduction (sự giảm bớt). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q6": {
+    "simple": "Đáp án: việc đưa vào áp dụng.",
+    "example": "Ví dụ trong bài: Từ „die Einführung“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Einführung = việc đưa vào áp dụng (introduction). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Einführung means introduction (việc đưa vào áp dụng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q7": {
+    "simple": "Đáp án: tuyến kết nối.",
+    "example": "Ví dụ trong bài: Từ „die Verbindung“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Verbindung = tuyến kết nối (connection). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Verbindung means connection (tuyến kết nối). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q8": {
+    "simple": "Đáp án: mức độ sử dụng/công suất.",
+    "example": "Ví dụ trong bài: Từ „die Auslastung“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "die Auslastung = mức độ sử dụng/công suất (utilization). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Auslastung means utilization (mức độ sử dụng/công suất). Learn it in context rather than as an isolated translation."
+  },
+  "lesson46q9": {
+    "simple": "Đáp án: chuyển tuyến.",
+    "example": "Ví dụ trong bài: Từ „umsteigen“ được dùng trong chủ đề Reisen und Verkehr.",
+    "vi": "umsteigen = chuyển tuyến (to change trains). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "umsteigen means to change trains (chuyển tuyến). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q0": {
+    "simple": "Đáp án: Die ständig steigenden Mieten belasten viele Haushalte..",
+    "example": "Ví dụ trong bài: Die ständig steigenden Mieten belasten viele Haushalte.",
+    "vi": "Die ständig steigenden Mieten belasten viele Haushalte. là ví dụ trọng tâm cho Partizipialattribute; rút gọn mệnh đề quan hệ.",
+    "en": "Die ständig steigenden Mieten belasten viele Haushalte. is the key example for Partizipialattribute; rút gọn mệnh đề quan hệ."
+  },
+  "lesson47q1": {
+    "simple": "Đáp án: Die von der Stadt geförderten Projekte schaffen neuen Wohnraum..",
+    "example": "Ví dụ trong bài: Die von der Stadt geförderten Projekte schaffen neuen Wohnraum.",
+    "vi": "Die von der Stadt geförderten Projekte schaffen neuen Wohnraum. thể hiện cách vận dụng Partizipialattribute; rút gọn mệnh đề quan hệ trong ngữ cảnh.",
+    "en": "Die von der Stadt geförderten Projekte schaffen neuen Wohnraum. applies Partizipialattribute; rút gọn mệnh đề quan hệ in context."
+  },
+  "lesson47q2": {
+    "simple": "Đáp án: không gian nhà ở.",
+    "example": "Ví dụ trong bài: Từ „der Wohnraum“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "der Wohnraum = không gian nhà ở (living space). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Wohnraum means living space (không gian nhà ở). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q3": {
+    "simple": "Đáp án: sự tăng mật độ.",
+    "example": "Ví dụ trong bài: Từ „die Verdichtung“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "die Verdichtung = sự tăng mật độ (densification). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Verdichtung means densification (sự tăng mật độ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q4": {
+    "simple": "Đáp án: vị trí nhà ở.",
+    "example": "Ví dụ trong bài: Từ „die Wohnlage“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "die Wohnlage = vị trí nhà ở (residential location). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Wohnlage means residential location (vị trí nhà ở). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q5": {
+    "simple": "Đáp án: nhu cầu.",
+    "example": "Ví dụ trong bài: Từ „die Nachfrage“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "die Nachfrage = nhu cầu (demand). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Nachfrage means demand (nhu cầu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q6": {
+    "simple": "Đáp án: đang tăng.",
+    "example": "Ví dụ trong bài: Từ „steigend“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "steigend = đang tăng (rising). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "steigend means rising (đang tăng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q7": {
+    "simple": "Đáp án: tọa lạc.",
+    "example": "Ví dụ trong bài: Từ „gelegen“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "gelegen = tọa lạc (located). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "gelegen means located (tọa lạc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q8": {
+    "simple": "Đáp án: được hỗ trợ.",
+    "example": "Ví dụ trong bài: Từ „gefördert“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "gefördert = được hỗ trợ (funded). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "gefördert means funded (được hỗ trợ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson47q9": {
+    "simple": "Đáp án: có giá phải chăng.",
+    "example": "Ví dụ trong bài: Từ „bezahlbar“ được dùng trong chủ đề Wohnen in der Stadt.",
+    "vi": "bezahlbar = có giá phải chăng (affordable). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "bezahlbar means affordable (có giá phải chăng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q0": {
+    "simple": "Đáp án: Er wird wahrscheinlich schon zu Hause sein..",
+    "example": "Ví dụ trong bài: Er wird wahrscheinlich schon zu Hause sein.",
+    "vi": "Er wird wahrscheinlich schon zu Hause sein. là ví dụ trọng tâm cho Futur I và Futur II để dự đoán, suy đoán.",
+    "en": "Er wird wahrscheinlich schon zu Hause sein. is the key example for Futur I và Futur II để dự đoán, suy đoán."
+  },
+  "lesson48q1": {
+    "simple": "Đáp án: Das dürfte die Ursache des Problems sein..",
+    "example": "Ví dụ trong bài: Das dürfte die Ursache des Problems sein.",
+    "vi": "Das dürfte die Ursache des Problems sein. thể hiện cách vận dụng Futur I và Futur II để dự đoán, suy đoán trong ngữ cảnh.",
+    "en": "Das dürfte die Ursache des Problems sein. applies Futur I và Futur II để dự đoán, suy đoán in context."
+  },
+  "lesson48q2": {
+    "simple": "Đáp án: sự phỏng đoán.",
+    "example": "Ví dụ trong bài: Từ „die Vermutung“ được dùng trong chủ đề Vermutungen.",
+    "vi": "die Vermutung = sự phỏng đoán (assumption). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Vermutung means assumption (sự phỏng đoán). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q3": {
+    "simple": "Đáp án: có khả năng.",
+    "example": "Ví dụ trong bài: Từ „wahrscheinlich“ được dùng trong chủ đề Vermutungen.",
+    "vi": "wahrscheinlich = có khả năng (probably). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "wahrscheinlich means probably (có khả năng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q4": {
+    "simple": "Đáp án: có lẽ.",
+    "example": "Ví dụ trong bài: Từ „vermutlich“ được dùng trong chủ đề Vermutungen.",
+    "vi": "vermutlich = có lẽ (presumably). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "vermutlich means presumably (có lẽ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q5": {
+    "simple": "Đáp án: rõ ràng có vẻ.",
+    "example": "Ví dụ trong bài: Từ „offenbar“ được dùng trong chủ đề Vermutungen.",
+    "vi": "offenbar = rõ ràng có vẻ (apparently). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "offenbar means apparently (rõ ràng có vẻ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q6": {
+    "simple": "Đáp án: dấu hiệu.",
+    "example": "Ví dụ trong bài: Từ „der Hinweis“ được dùng trong chủ đề Vermutungen.",
+    "vi": "der Hinweis = dấu hiệu (indication). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Hinweis means indication (dấu hiệu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q7": {
+    "simple": "Đáp án: xác suất.",
+    "example": "Ví dụ trong bài: Từ „die Wahrscheinlichkeit“ được dùng trong chủ đề Vermutungen.",
+    "vi": "die Wahrscheinlichkeit = xác suất (probability). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Wahrscheinlichkeit means probability (xác suất). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q8": {
+    "simple": "Đáp án: trong lúc đó/đến nay.",
+    "example": "Ví dụ trong bài: Từ „inzwischen“ được dùng trong chủ đề Vermutungen.",
+    "vi": "inzwischen = trong lúc đó/đến nay (by now). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "inzwischen means by now (trong lúc đó/đến nay). Learn it in context rather than as an isolated translation."
+  },
+  "lesson48q9": {
+    "simple": "Đáp án: hoàn tất.",
+    "example": "Ví dụ trong bài: Từ „abschließen“ được dùng trong chủ đề Vermutungen.",
+    "vi": "abschließen = hoàn tất (to complete). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "abschließen means to complete (hoàn tất). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q0": {
+    "simple": "Đáp án: Die Sprecherin erklärte, die Lage sei unter Kontrolle..",
+    "example": "Ví dụ trong bài: Die Sprecherin erklärte, die Lage sei unter Kontrolle.",
+    "vi": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. là ví dụ trọng tâm cho Indirekte Rede và Konjunktiv I; tường thuật phát ngôn.",
+    "en": "Die Sprecherin erklärte, die Lage sei unter Kontrolle. is the key example for Indirekte Rede và Konjunktiv I; tường thuật phát ngôn."
+  },
+  "lesson49q1": {
+    "simple": "Đáp án: Die Zeitung berichtet, das Unternehmen werde investieren..",
+    "example": "Ví dụ trong bài: Die Zeitung berichtet, das Unternehmen werde investieren.",
+    "vi": "Die Zeitung berichtet, das Unternehmen werde investieren. thể hiện cách vận dụng Indirekte Rede và Konjunktiv I; tường thuật phát ngôn trong ngữ cảnh.",
+    "en": "Die Zeitung berichtet, das Unternehmen werde investieren. applies Indirekte Rede và Konjunktiv I; tường thuật phát ngôn in context."
+  },
+  "lesson49q2": {
+    "simple": "Đáp án: việc đưa tin.",
+    "example": "Ví dụ trong bài: Từ „die Berichterstattung“ được dùng trong chủ đề Medien.",
+    "vi": "die Berichterstattung = việc đưa tin (coverage). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Berichterstattung means coverage (việc đưa tin). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q3": {
+    "simple": "Đáp án: nguồn tin.",
+    "example": "Ví dụ trong bài: Từ „die Quelle“ được dùng trong chủ đề Medien.",
+    "vi": "die Quelle = nguồn tin (source). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Quelle means source (nguồn tin). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q4": {
+    "simple": "Đáp án: phát biểu.",
+    "example": "Ví dụ trong bài: Từ „die Aussage“ được dùng trong chủ đề Medien.",
+    "vi": "die Aussage = phát biểu (statement). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Aussage means statement (phát biểu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q5": {
+    "simple": "Đáp án: tuyên bố/khẳng định.",
+    "example": "Ví dụ trong bài: Từ „die Behauptung“ được dùng trong chủ đề Medien.",
+    "vi": "die Behauptung = tuyên bố/khẳng định (claim). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Behauptung means claim (tuyên bố/khẳng định). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q6": {
+    "simple": "Đáp án: xác nhận.",
+    "example": "Ví dụ trong bài: Từ „bestätigen“ được dùng trong chủ đề Medien.",
+    "vi": "bestätigen = xác nhận (to confirm). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "bestätigen means to confirm (xác nhận). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q7": {
+    "simple": "Đáp án: bác bỏ.",
+    "example": "Ví dụ trong bài: Từ „bestreiten“ được dùng trong chủ đề Medien.",
+    "vi": "bestreiten = bác bỏ (to deny). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "bestreiten means to deny (bác bỏ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q8": {
+    "simple": "Đáp án: thuật lại.",
+    "example": "Ví dụ trong bài: Từ „wiedergeben“ được dùng trong chủ đề Medien.",
+    "vi": "wiedergeben = thuật lại (to report). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "wiedergeben means to report (thuật lại). Learn it in context rather than as an isolated translation."
+  },
+  "lesson49q9": {
+    "simple": "Đáp án: tiêu đề báo.",
+    "example": "Ví dụ trong bài: Từ „die Schlagzeile“ được dùng trong chủ đề Medien.",
+    "vi": "die Schlagzeile = tiêu đề báo (headline). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Schlagzeile means headline (tiêu đề báo). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q0": {
+    "simple": "Đáp án: Wir müssen eine endgültige Entscheidung treffen..",
+    "example": "Ví dụ trong bài: Wir müssen eine endgültige Entscheidung treffen.",
+    "vi": "Wir müssen eine endgültige Entscheidung treffen. là ví dụ trọng tâm cho Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen.",
+    "en": "Wir müssen eine endgültige Entscheidung treffen. is the key example for Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen."
+  },
+  "lesson50q1": {
+    "simple": "Đáp án: Der Ausschuss nimmt Einfluss auf die weitere Planung..",
+    "example": "Ví dụ trong bài: Der Ausschuss nimmt Einfluss auf die weitere Planung.",
+    "vi": "Der Ausschuss nimmt Einfluss auf die weitere Planung. thể hiện cách vận dụng Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen trong ngữ cảnh.",
+    "en": "Der Ausschuss nimmt Einfluss auf die weitere Planung. applies Nomen-Verb-Verbindungen: eine Entscheidung treffen, Einfluss nehmen in context."
+  },
+  "lesson50q2": {
+    "simple": "Đáp án: đưa ra quyết định.",
+    "example": "Ví dụ trong bài: Từ „die Entscheidung treffen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "die Entscheidung treffen = đưa ra quyết định (to make a decision). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Entscheidung treffen means to make a decision (đưa ra quyết định). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q3": {
+    "simple": "Đáp án: tác động.",
+    "example": "Ví dụ trong bài: Từ „Einfluss nehmen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "Einfluss nehmen = tác động (to exert influence). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "Einfluss nehmen means to exert influence (tác động). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q4": {
+    "simple": "Đáp án: cân nhắc.",
+    "example": "Ví dụ trong bài: Từ „in Betracht ziehen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "in Betracht ziehen = cân nhắc (to consider). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "in Betracht ziehen means to consider (cân nhắc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q5": {
+    "simple": "Đáp án: thực hiện biện pháp.",
+    "example": "Ví dụ trong bài: Từ „Maßnahmen ergreifen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "Maßnahmen ergreifen = thực hiện biện pháp (to take measures). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "Maßnahmen ergreifen means to take measures (thực hiện biện pháp). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q6": {
+    "simple": "Đáp án: chịu trách nhiệm.",
+    "example": "Ví dụ trong bài: Từ „Verantwortung übernehmen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "Verantwortung übernehmen = chịu trách nhiệm (to take responsibility). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "Verantwortung übernehmen means to take responsibility (chịu trách nhiệm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q7": {
+    "simple": "Đáp án: có sẵn.",
+    "example": "Ví dụ trong bài: Từ „zur Verfügung stehen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "zur Verfügung stehen = có sẵn (to be available). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zur Verfügung stehen means to be available (có sẵn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q8": {
+    "simple": "Đáp án: được cân nhắc.",
+    "example": "Ví dụ trong bài: Từ „in Frage kommen“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "in Frage kommen = được cân nhắc (to be an option). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "in Frage kommen means to be an option (được cân nhắc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson50q9": {
+    "simple": "Đáp án: tác động.",
+    "example": "Ví dụ trong bài: Từ „die Auswirkung“ được dùng trong chủ đề Entscheidungen.",
+    "vi": "die Auswirkung = tác động (impact). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Auswirkung means impact (tác động). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q0": {
+    "simple": "Đáp án: Hiermit bewerbe ich mich um die ausgeschriebene Stelle..",
+    "example": "Ví dụ trong bài: Hiermit bewerbe ich mich um die ausgeschriebene Stelle.",
+    "vi": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. là ví dụ trọng tâm cho Thư trang trọng; Konjunktiv và cấu trúc lịch sự.",
+    "en": "Hiermit bewerbe ich mich um die ausgeschriebene Stelle. is the key example for Thư trang trọng; Konjunktiv và cấu trúc lịch sự."
+  },
+  "lesson51q1": {
+    "simple": "Đáp án: Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen..",
+    "example": "Ví dụ trong bài: Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen.",
+    "vi": "Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen. thể hiện cách vận dụng Thư trang trọng; Konjunktiv và cấu trúc lịch sự trong ngữ cảnh.",
+    "en": "Über eine Einladung zu einem persönlichen Gespräch würde ich mich freuen. applies Thư trang trọng; Konjunktiv và cấu trúc lịch sự in context."
+  },
+  "lesson51q2": {
+    "simple": "Đáp án: hồ sơ ứng tuyển.",
+    "example": "Ví dụ trong bài: Từ „die Bewerbung“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Bewerbung = hồ sơ ứng tuyển (application). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Bewerbung means application (hồ sơ ứng tuyển). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q3": {
+    "simple": "Đáp án: tin tuyển dụng.",
+    "example": "Ví dụ trong bài: Từ „die Ausschreibung“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Ausschreibung = tin tuyển dụng (job posting). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Ausschreibung means job posting (tin tuyển dụng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q4": {
+    "simple": "Đáp án: kinh nghiệm nghề nghiệp.",
+    "example": "Ví dụ trong bài: Từ „die Berufserfahrung“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Berufserfahrung = kinh nghiệm nghề nghiệp (work experience). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Berufserfahrung means work experience (kinh nghiệm nghề nghiệp). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q5": {
+    "simple": "Đáp án: trình độ chuyên môn.",
+    "example": "Ví dụ trong bài: Từ „die Qualifikation“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Qualifikation = trình độ chuyên môn (qualification). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Qualifikation means qualification (trình độ chuyên môn). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q6": {
+    "simple": "Đáp án: yêu cầu.",
+    "example": "Ví dụ trong bài: Từ „die Anforderung“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Anforderung = yêu cầu (requirement). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Anforderung means requirement (yêu cầu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q7": {
+    "simple": "Đáp án: thư xin việc.",
+    "example": "Ví dụ trong bài: Từ „das Anschreiben“ được dùng trong chủ đề Bewerbung.",
+    "vi": "das Anschreiben = thư xin việc (cover letter). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "das Anschreiben means cover letter (thư xin việc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q8": {
+    "simple": "Đáp án: đính kèm.",
+    "example": "Ví dụ trong bài: Từ „beifügen“ được dùng trong chủ đề Bewerbung.",
+    "vi": "beifügen = đính kèm (to enclose). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "beifügen means to enclose (đính kèm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson51q9": {
+    "simple": "Đáp án: phản hồi.",
+    "example": "Ví dụ trong bài: Từ „die Rückmeldung“ được dùng trong chủ đề Bewerbung.",
+    "vi": "die Rückmeldung = phản hồi (feedback). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Rückmeldung means feedback (phản hồi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q0": {
+    "simple": "Đáp án: Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024..",
+    "example": "Ví dụ trong bài: Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024.",
+    "vi": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. là ví dụ trọng tâm cho So sánh số liệu, xu hướng, tỷ lệ và lập luận.",
+    "en": "Die Grafik zeigt einen deutlichen Anstieg zwischen 2020 und 2024. is the key example for So sánh số liệu, xu hướng, tỷ lệ và lập luận."
+  },
+  "lesson52q1": {
+    "simple": "Đáp án: Auffällig ist, dass die Werte seit 2022 stabil bleiben..",
+    "example": "Ví dụ trong bài: Auffällig ist, dass die Werte seit 2022 stabil bleiben.",
+    "vi": "Auffällig ist, dass die Werte seit 2022 stabil bleiben. thể hiện cách vận dụng So sánh số liệu, xu hướng, tỷ lệ và lập luận trong ngữ cảnh.",
+    "en": "Auffällig ist, dass die Werte seit 2022 stabil bleiben. applies So sánh số liệu, xu hướng, tỷ lệ và lập luận in context."
+  },
+  "lesson52q2": {
+    "simple": "Đáp án: biểu đồ.",
+    "example": "Ví dụ trong bài: Từ „die Grafik“ được dùng trong chủ đề Grafiken.",
+    "vi": "die Grafik = biểu đồ (chart). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Grafik means chart (biểu đồ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q3": {
+    "simple": "Đáp án: tỷ trọng.",
+    "example": "Ví dụ trong bài: Từ „der Anteil“ được dùng trong chủ đề Grafiken.",
+    "vi": "der Anteil = tỷ trọng (share). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Anteil means share (tỷ trọng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q4": {
+    "simple": "Đáp án: sự gia tăng.",
+    "example": "Ví dụ trong bài: Từ „der Anstieg“ được dùng trong chủ đề Grafiken.",
+    "vi": "der Anstieg = sự gia tăng (increase). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Anstieg means increase (sự gia tăng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q5": {
+    "simple": "Đáp án: sự sụt giảm.",
+    "example": "Ví dụ trong bài: Từ „der Rückgang“ được dùng trong chủ đề Grafiken.",
+    "vi": "der Rückgang = sự sụt giảm (decline). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Rückgang means decline (sự sụt giảm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q6": {
+    "simple": "Đáp án: sự dao động.",
+    "example": "Ví dụ trong bài: Từ „die Schwankung“ được dùng trong chủ đề Grafiken.",
+    "vi": "die Schwankung = sự dao động (fluctuation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Schwankung means fluctuation (sự dao động). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q7": {
+    "simple": "Đáp án: so với.",
+    "example": "Ví dụ trong bài: Từ „gegenüber“ được dùng trong chủ đề Grafiken.",
+    "vi": "gegenüber = so với (compared with). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "gegenüber means compared with (so với). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q8": {
+    "simple": "Đáp án: có giá trị là.",
+    "example": "Ví dụ trong bài: Từ „betragen“ được dùng trong chủ đề Grafiken.",
+    "vi": "betragen = có giá trị là (to amount to). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "betragen means to amount to (có giá trị là). Learn it in context rather than as an isolated translation."
+  },
+  "lesson52q9": {
+    "simple": "Đáp án: trong khi đó.",
+    "example": "Ví dụ trong bài: Từ „hingegen“ được dùng trong chủ đề Grafiken.",
+    "vi": "hingegen = trong khi đó (by contrast). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "hingegen means by contrast (trong khi đó). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q0": {
+    "simple": "Đáp án: Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft..",
+    "example": "Ví dụ trong bài: Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft.",
+    "vi": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. là ví dụ trọng tâm cho sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ.",
+    "en": "Sofern keine Einwände erhoben werden, tritt die Regelung morgen in Kraft. is the key example for sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ."
+  },
+  "lesson53q1": {
+    "simple": "Đáp án: Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert..",
+    "example": "Ví dụ trong bài: Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert.",
+    "vi": "Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert. thể hiện cách vận dụng sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ trong ngữ cảnh.",
+    "en": "Die Maßnahme ist insofern sinnvoll, als sie langfristige Kosten reduziert. applies sofern, ungeachtet, insofern als; liên kết điều kiện và nhượng bộ in context."
+  },
+  "lesson53q2": {
+    "simple": "Đáp án: với điều kiện là.",
+    "example": "Ví dụ trong bài: Từ „sofern“ được dùng trong chủ đề Formelles.",
+    "vi": "sofern = với điều kiện là (provided that). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "sofern means provided that (với điều kiện là). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q3": {
+    "simple": "Đáp án: bất chấp.",
+    "example": "Ví dụ trong bài: Từ „ungeachtet“ được dùng trong chủ đề Formelles.",
+    "vi": "ungeachtet = bất chấp (regardless of). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "ungeachtet means regardless of (bất chấp). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q4": {
+    "simple": "Đáp án: ở chỗ là.",
+    "example": "Ví dụ trong bài: Từ „insofern als“ được dùng trong chủ đề Formelles.",
+    "vi": "insofern als = ở chỗ là (insofar as). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "insofern als means insofar as (ở chỗ là). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q5": {
+    "simple": "Đáp án: ý kiến phản đối.",
+    "example": "Ví dụ trong bài: Từ „der Einwand“ được dùng trong chủ đề Formelles.",
+    "vi": "der Einwand = ý kiến phản đối (objection). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Einwand means objection (ý kiến phản đối). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q6": {
+    "simple": "Đáp án: quy định.",
+    "example": "Ví dụ trong bài: Từ „die Regelung“ được dùng trong chủ đề Formelles.",
+    "vi": "die Regelung = quy định (regulation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Regelung means regulation (quy định). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q7": {
+    "simple": "Đáp án: có hiệu lực.",
+    "example": "Ví dụ trong bài: Từ „in Kraft treten“ được dùng trong chủ đề Formelles.",
+    "vi": "in Kraft treten = có hiệu lực (to enter into force). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "in Kraft treten means to enter into force (có hiệu lực). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q8": {
+    "simple": "Đáp án: điều kiện.",
+    "example": "Ví dụ trong bài: Từ „die Voraussetzung“ được dùng trong chủ đề Formelles.",
+    "vi": "die Voraussetzung = điều kiện (prerequisite). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Voraussetzung means prerequisite (điều kiện). Learn it in context rather than as an isolated translation."
+  },
+  "lesson53q9": {
+    "simple": "Đáp án: mang tính quyết định.",
+    "example": "Ví dụ trong bài: Từ „maßgeblich“ được dùng trong chủ đề Formelles.",
+    "vi": "maßgeblich = mang tính quyết định (decisive). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "maßgeblich means decisive (mang tính quyết định). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q0": {
+    "simple": "Đáp án: Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht..",
+    "example": "Ví dụ trong bài: Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht.",
+    "vi": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. là ví dụ trọng tâm cho Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng.",
+    "en": "Die vorliegende Studie legt nahe, dass ein Zusammenhang besteht. is the key example for Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng."
+  },
+  "lesson54q1": {
+    "simple": "Đáp án: Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden..",
+    "example": "Ví dụ trong bài: Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden.",
+    "vi": "Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden. thể hiện cách vận dụng Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng trong ngữ cảnh.",
+    "en": "Die Ergebnisse können aufgrund der begrenzten Stichprobe nicht verallgemeinert werden. applies Trích dẫn, tường thuật nghiên cứu và diễn đạt thận trọng in context."
+  },
+  "lesson54q2": {
+    "simple": "Đáp án: nghiên cứu.",
+    "example": "Ví dụ trong bài: Từ „die Studie“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "die Studie = nghiên cứu (study). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Studie means study (nghiên cứu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q3": {
+    "simple": "Đáp án: mẫu nghiên cứu.",
+    "example": "Ví dụ trong bài: Từ „die Stichprobe“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "die Stichprobe = mẫu nghiên cứu (sample). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Stichprobe means sample (mẫu nghiên cứu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q4": {
+    "simple": "Đáp án: mối liên hệ.",
+    "example": "Ví dụ trong bài: Từ „der Zusammenhang“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "der Zusammenhang = mối liên hệ (correlation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Zusammenhang means correlation (mối liên hệ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q5": {
+    "simple": "Đáp án: bằng chứng.",
+    "example": "Ví dụ trong bài: Từ „der Nachweis“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "der Nachweis = bằng chứng (evidence). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Nachweis means evidence (bằng chứng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q6": {
+    "simple": "Đáp án: cuộc khảo sát.",
+    "example": "Ví dụ trong bài: Từ „die Erhebung“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "die Erhebung = cuộc khảo sát (survey). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Erhebung means survey (cuộc khảo sát). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q7": {
+    "simple": "Đáp án: khái quát hóa.",
+    "example": "Ví dụ trong bài: Từ „verallgemeinern“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "verallgemeinern = khái quát hóa (to generalize). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "verallgemeinern means to generalize (khái quát hóa). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q8": {
+    "simple": "Đáp án: gợi ý/cho thấy.",
+    "example": "Ví dụ trong bài: Từ „nahelegen“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "nahelegen = gợi ý/cho thấy (to suggest). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "nahelegen means to suggest (gợi ý/cho thấy). Learn it in context rather than as an isolated translation."
+  },
+  "lesson54q9": {
+    "simple": "Đáp án: hạn chế.",
+    "example": "Ví dụ trong bài: Từ „die Einschränkung“ được dùng trong chủ đề Wissenschaft.",
+    "vi": "die Einschränkung = hạn chế (limitation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Einschränkung means limitation (hạn chế). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q0": {
+    "simple": "Đáp án: Das kommt überhaupt nicht infrage..",
+    "example": "Ví dụ trong bài: Das kommt überhaupt nicht infrage.",
+    "vi": "Das kommt überhaupt nicht infrage. là ví dụ trọng tâm cho Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh.",
+    "en": "Das kommt überhaupt nicht infrage. is the key example for Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh."
+  },
+  "lesson55q1": {
+    "simple": "Đáp án: Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen..",
+    "example": "Ví dụ trong bài: Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen.",
+    "vi": "Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen. thể hiện cách vận dụng Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh trong ngữ cảnh.",
+    "en": "Mit dieser Aussage hat sie den Nagel auf den Kopf getroffen. applies Thành ngữ, kết hợp từ và lựa chọn văn phong theo ngữ cảnh in context."
+  },
+  "lesson55q2": {
+    "simple": "Đáp án: được xem xét.",
+    "example": "Ví dụ trong bài: Từ „infrage kommen“ được dùng trong chủ đề Redewendungen.",
+    "vi": "infrage kommen = được xem xét (to be considered). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "infrage kommen means to be considered (được xem xét). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q3": {
+    "simple": "Đáp án: trì hoãn việc gì.",
+    "example": "Ví dụ trong bài: Từ „etwas auf die lange Bank schieben“ được dùng trong chủ đề Redewendungen.",
+    "vi": "etwas auf die lange Bank schieben = trì hoãn việc gì (to put something off). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "etwas auf die lange Bank schieben means to put something off (trì hoãn việc gì). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q4": {
+    "simple": "Đáp án: nói trúng vấn đề.",
+    "example": "Ví dụ trong bài: Từ „den Nagel auf den Kopf treffen“ được dùng trong chủ đề Redewendungen.",
+    "vi": "den Nagel auf den Kopf treffen = nói trúng vấn đề (to hit the nail on the head). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "den Nagel auf den Kopf treffen means to hit the nail on the head (nói trúng vấn đề). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q5": {
+    "simple": "Đáp án: chấp nhận điều bất lợi.",
+    "example": "Ví dụ trong bài: Từ „etwas in Kauf nehmen“ được dùng trong chủ đề Redewendungen.",
+    "vi": "etwas in Kauf nehmen = chấp nhận điều bất lợi (to put up with). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "etwas in Kauf nehmen means to put up with (chấp nhận điều bất lợi). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q6": {
+    "simple": "Đáp án: đề cập đến.",
+    "example": "Ví dụ trong bài: Từ „zur Sprache bringen“ được dùng trong chủ đề Redewendungen.",
+    "vi": "zur Sprache bringen = đề cập đến (to bring up). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zur Sprache bringen means to bring up (đề cập đến). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q7": {
+    "simple": "Đáp án: được cập nhật.",
+    "example": "Ví dụ trong bài: Từ „auf dem Laufenden sein“ được dùng trong chủ đề Redewendungen.",
+    "vi": "auf dem Laufenden sein = được cập nhật (to be up to date). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "auf dem Laufenden sein means to be up to date (được cập nhật). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q8": {
+    "simple": "Đáp án: sắc thái.",
+    "example": "Ví dụ trong bài: Từ „die Nuance“ được dùng trong chủ đề Redewendungen.",
+    "vi": "die Nuance = sắc thái (nuance). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Nuance means nuance (sắc thái). Learn it in context rather than as an isolated translation."
+  },
+  "lesson55q9": {
+    "simple": "Đáp án: thuộc khẩu ngữ.",
+    "example": "Ví dụ trong bài: Từ „umgangssprachlich“ được dùng trong chủ đề Redewendungen.",
+    "vi": "umgangssprachlich = thuộc khẩu ngữ (colloquial). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "umgangssprachlich means colloquial (thuộc khẩu ngữ). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q0": {
+    "simple": "Đáp án: Zunächst möchte ich den Hintergrund des Themas skizzieren..",
+    "example": "Ví dụ trong bài: Zunächst möchte ich den Hintergrund des Themas skizzieren.",
+    "vi": "Zunächst möchte ich den Hintergrund des Themas skizzieren. là ví dụ trọng tâm cho Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận.",
+    "en": "Zunächst möchte ich den Hintergrund des Themas skizzieren. is the key example for Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận."
+  },
+  "lesson56q1": {
+    "simple": "Đáp án: Abschließend lässt sich festhalten, dass ....",
+    "example": "Ví dụ trong bài: Abschließend lässt sich festhalten, dass ...",
+    "vi": "Abschließend lässt sich festhalten, dass ... thể hiện cách vận dụng Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận trong ngữ cảnh.",
+    "en": "Abschließend lässt sich festhalten, dass ... applies Cấu trúc bài nói; dẫn nhập, chuyển ý, nhấn mạnh và kết luận in context."
+  },
+  "lesson56q2": {
+    "simple": "Đáp án: bài thuyết trình.",
+    "example": "Ví dụ trong bài: Từ „der Vortrag“ được dùng trong chủ đề Vortrag.",
+    "vi": "der Vortrag = bài thuyết trình (presentation). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Vortrag means presentation (bài thuyết trình). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q3": {
+    "simple": "Đáp án: bố cục.",
+    "example": "Ví dụ trong bài: Từ „die Gliederung“ được dùng trong chủ đề Vortrag.",
+    "vi": "die Gliederung = bố cục (outline). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Gliederung means outline (bố cục). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q4": {
+    "simple": "Đáp án: trọng tâm.",
+    "example": "Ví dụ trong bài: Từ „der Schwerpunkt“ được dùng trong chủ đề Vortrag.",
+    "vi": "der Schwerpunkt = trọng tâm (focus). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Schwerpunkt means focus (trọng tâm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q5": {
+    "simple": "Đáp án: câu chuyển ý.",
+    "example": "Ví dụ trong bài: Từ „die Überleitung“ được dùng trong chủ đề Vortrag.",
+    "vi": "die Überleitung = câu chuyển ý (transition). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Überleitung means transition (câu chuyển ý). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q6": {
+    "simple": "Đáp án: minh họa.",
+    "example": "Ví dụ trong bài: Từ „veranschaulichen“ được dùng trong chủ đề Vortrag.",
+    "vi": "veranschaulichen = minh họa (to illustrate). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "veranschaulichen means to illustrate (minh họa). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q7": {
+    "simple": "Đáp án: nhấn mạnh.",
+    "example": "Ví dụ trong bài: Từ „hervorheben“ được dùng trong chủ đề Vortrag.",
+    "vi": "hervorheben = nhấn mạnh (to emphasize). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "hervorheben means to emphasize (nhấn mạnh). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q8": {
+    "simple": "Đáp án: tóm tắt.",
+    "example": "Ví dụ trong bài: Từ „zusammenfassen“ được dùng trong chủ đề Vortrag.",
+    "vi": "zusammenfassen = tóm tắt (to summarize). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zusammenfassen means to summarize (tóm tắt). Learn it in context rather than as an isolated translation."
+  },
+  "lesson56q9": {
+    "simple": "Đáp án: kết luận.",
+    "example": "Ví dụ trong bài: Từ „die Schlussfolgerung“ được dùng trong chủ đề Vortrag.",
+    "vi": "die Schlussfolgerung = kết luận (conclusion). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Schlussfolgerung means conclusion (kết luận). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q0": {
+    "simple": "Đáp án: Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz..",
+    "example": "Ví dụ trong bài: Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz.",
+    "vi": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. là ví dụ trọng tâm cho Liên kết lập luận, phản biện và kết luận có điều kiện.",
+    "en": "Zwar ist das Argument nachvollziehbar, dennoch greift es zu kurz. is the key example for Liên kết lập luận, phản biện và kết luận có điều kiện."
+  },
+  "lesson57q1": {
+    "simple": "Đáp án: Unter Abwägung aller Aspekte erscheint die Lösung vertretbar..",
+    "example": "Ví dụ trong bài: Unter Abwägung aller Aspekte erscheint die Lösung vertretbar.",
+    "vi": "Unter Abwägung aller Aspekte erscheint die Lösung vertretbar. thể hiện cách vận dụng Liên kết lập luận, phản biện và kết luận có điều kiện trong ngữ cảnh.",
+    "en": "Unter Abwägung aller Aspekte erscheint die Lösung vertretbar. applies Liên kết lập luận, phản biện và kết luận có điều kiện in context."
+  },
+  "lesson57q2": {
+    "simple": "Đáp án: bài nêu quan điểm.",
+    "example": "Ví dụ trong bài: Từ „die Stellungnahme“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "die Stellungnahme = bài nêu quan điểm (statement of position). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Stellungnahme means statement of position (bài nêu quan điểm). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q3": {
+    "simple": "Đáp án: sự cân nhắc.",
+    "example": "Ví dụ trong bài: Từ „die Abwägung“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "die Abwägung = sự cân nhắc (weighing). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Abwägung means weighing (sự cân nhắc). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q4": {
+    "simple": "Đáp án: có thể hiểu/đồng tình.",
+    "example": "Ví dụ trong bài: Từ „nachvollziehbar“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "nachvollziehbar = có thể hiểu/đồng tình (comprehensible). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "nachvollziehbar means comprehensible (có thể hiểu/đồng tình). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q5": {
+    "simple": "Đáp án: tất yếu.",
+    "example": "Ví dụ trong bài: Từ „zwangsläufig“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "zwangsläufig = tất yếu (inevitably). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "zwangsläufig means inevitably (tất yếu). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q6": {
+    "simple": "Đáp án: có thể chấp nhận.",
+    "example": "Ví dụ trong bài: Từ „vertretbar“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "vertretbar = có thể chấp nhận (defensible). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "vertretbar means defensible (có thể chấp nhận). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q7": {
+    "simple": "Đáp án: ý kiến phản biện.",
+    "example": "Ví dụ trong bài: Từ „der Einwand“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "der Einwand = ý kiến phản biện (objection). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "der Einwand means objection (ý kiến phản biện). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q8": {
+    "simple": "Đáp án: tầm ảnh hưởng.",
+    "example": "Ví dụ trong bài: Từ „die Tragweite“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "die Tragweite = tầm ảnh hưởng (scope/implications). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "die Tragweite means scope/implications (tầm ảnh hưởng). Learn it in context rather than as an isolated translation."
+  },
+  "lesson57q9": {
+    "simple": "Đáp án: hạn chế.",
+    "example": "Ví dụ trong bài: Từ „einschränken“ được dùng trong chủ đề Stellungnahme.",
+    "vi": "einschränken = hạn chế (to restrict). Hãy học từ trong ngữ cảnh, không chỉ học nghĩa rời.",
+    "en": "einschränken means to restrict (hạn chế). Learn it in context rather than as an isolated translation."
   }
 }
