@@ -255,18 +255,18 @@
     ],
     "reading": {
       "title": "Đọc nhanh theo chủ điểm",
-      "text": "Hallo! / Guten Tag! Wie geht es dir?",
-      "translation": "Xin chào! / Chào ban ngày! Bạn khỏe không?",
+      "text": "Guten Morgen, Anna! Wie geht es dir? – Danke, gut. Und dir?",
+      "translation": "Chào buổi sáng, Anna! Bạn khỏe không? – Cảm ơn, mình khỏe. Còn bạn?",
       "questions": [
         [
-          "Đoạn đọc luyện chủ điểm nào?",
+          "Bạn An đang hỏi điều gì?",
           [
-            "Begrüßung",
-            "Thời tiết",
-            "Mua nhà"
+            "Hỏi thăm sức khỏe",
+            "Hỏi giá tiền",
+            "Hỏi đường"
           ],
           0,
-          "Từ khóa và mẫu câu đều thuộc Begrüßung."
+          "Cụm “Wie geht es dir?” là cách hỏi thăm sức khỏe hoặc tình hình của người đối thoại."
         ]
       ]
     },
