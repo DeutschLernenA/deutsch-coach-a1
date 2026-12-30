@@ -313,8 +313,15 @@
 
   function nextLesson() {
     if (!lessons.length) return null;
-    const incomplete = lessons.find((lesson, index) => !state.completed.includes(index));
-    return incomplete || null;
+    const incomplete = lessons.map((lesson, index) => ({ lesson, index })).filter(({ index }) => !state.completed.includes(index));
+    if (!incomplete.length) return null;
+    const skillByDomain = { vocab: 'vocabulary', verb: 'grammar', article: 'grammar', plural: 'grammar', question: 'grammar', case: 'grammar', preposition: 'grammar', time: 'grammar', past: 'grammar', modal: 'grammar', syntax: 'grammar', reading: 'reading', listening: 'listening' };
+    const prioritySkill = skillByDomain[state.placement?.weakest];
+    if (prioritySkill) {
+      const targeted = incomplete.find(({ lesson }) => (lesson.skills || []).includes(prioritySkill));
+      if (targeted) return targeted.lesson;
+    }
+    return incomplete[0].lesson;
   }
 
   function startDiagnostic(resume = false) {
