@@ -47,11 +47,18 @@
   <div id="ankiStudyArea" class="vocab-study-area" role="tabpanel" aria-live="polite"><div class="vocab-loading"><span class="vocab-spinner"></span><b>Đang mở bộ thẻ A1–B2+…</b></div></div>
   <div id="ankiList" class="vocab-library hide"></div>
   <div class="vocab-method-note"><b>Cách học:</b> Đừng lật thẻ ngay. Hãy cố nhớ nghĩa trước; sau khi lật, tự đánh giá mức độ ghi nhớ. Ở chế độ Luyện nhớ, hệ thống sẽ đánh dấu đáp án đúng/sai và giải thích ngay.</div>
+  <div class="card vocab-ai-panel" id="vocabularyAssistant">
+   <div class="row"><b>💬 Hỏi gia sư khi cần</b><span class="pill">Ở cuối phần học</span></div>
+   <p class="small muted">Dùng phần này sau khi học thẻ nếu bạn cần giải thích thêm. Bản độc lập hiện giải thích một số câu hỏi ngay trong trình duyệt hoặc sao chép nội dung để gửi chatbot AI bên ngoài.</p>
+   <textarea id="askInput" class="input" rows="2" placeholder="Ví dụ: Vì sao nói Ich komme aus Vietnam?" aria-label="Câu hỏi cần giải thích"></textarea>
+   <div class="actions mt-8"><button class="btn" id="askExplain">Giải thích ngoại tuyến</button><button class="btn" id="copyQuestion">Sao chép để hỏi AI</button></div>
+   <div id="askOutput" class="small" aria-live="polite"></div>
+  </div>
  </div>
 </section>
 <section id="practicePage" class="hide"><div class="card"><h2>Đọc hiểu có thời gian</h2><p class="muted">Đồng hồ chỉ hỗ trợ quản lý thời gian; hết giờ không khóa bài.</p><div id="p2Reading"></div></div><div class="card"><h2>Viết ngắn · khoảng 30 từ</h2><p class="muted">Tự chấm theo rubric, không giả lập AI chấm ngữ pháp.</p><div id="p2Writing"></div></div><div class="card"><h2>Chẩn đoán 3 điểm yếu</h2><p class="muted">Chỉ kết luận khi lịch sử đủ dữ liệu.</p><div id="p2Diagnosis"></div></div></section>
 <section id="dataPage" class="hide"><div class="card"><h2 class="mt-0">Dữ liệu & cài đặt</h2><p>Dữ liệu lưu cục bộ trên trình duyệt bằng localStorage. Không cần tài khoản, máy chủ hay kết nối mạng để học.</p><div class="actions"><button class="btn primary" id="exportBtn2">Xuất JSON</button><button class="btn" id="importBtn">Nhập JSON</button><input type="file" id="importFile" accept=".json,application/json" class="hide"></div><hr class="rule-separator"><div class="notice small">Lưu ý: xóa dữ liệu trình duyệt hoặc dùng thiết bị khác có thể làm mất tiến độ nếu bạn chưa xuất bản sao lưu.</div><button class="btn danger mt-13" id="resetBtn">Xóa toàn bộ tiến độ</button></div></section>
-<div class="card"><b>💬 Hỏi gia sư / Sao chép câu hỏi</b><p class="small muted">Bản độc lập này không gọi AI bên ngoài. Bộ giải thích, chấm bài và nội dung học chạy trực tiếp trong trình duyệt. Bạn có thể sao chép câu hỏi để gửi chatbot khi cần câu trả lời mở rộng.</p><textarea id="askInput" class="input" rows="2" placeholder="Ví dụ: Vì sao nói Ich komme aus Vietnam?"></textarea><div class="actions mt-8"><button class="btn" id="askExplain">Giải thích ngoại tuyến</button><button class="btn" id="copyQuestion">Sao chép câu hỏi</button></div><div id="askOutput" class="small"></div></div>
+
 <div class="footer">Deutsch Coach · Offline-first · Không tim, không giới hạn lượt · Lưu trên thiết bị</div>
 </main>
 <script src="data-safety.js" defer></script><script src="study-engine.js" defer></script><script src="app.js" defer></script><script src="phase2.js" defer></script><script src="vocabulary-engine.js" defer></script><script src="anki.js" defer></script></body></html>
