@@ -159,3 +159,25 @@ assert.match(app, /function readingOptionVi/);
 assert.match(app, /function uniqueReadingText/);
 assert.match(app, /chuyển thẳng sang câu hỏi vận dụng để tránh lặp nội dung/);
 assert.match(app, /Thông tin này không được nêu trong bài đọc/);
+
+const allLessons = [...legacy, ...expanded, ...batch2];
+assert.equal(allLessons.length, 58);
+assert.equal(allLessons.reduce((sum, lesson) => sum + lesson.quiz.length, 0), 580);
+for (const lesson of allLessons) {
+  for (const [index, question] of lesson.quiz.entries()) {
+    const options = Array.isArray(question) ? question[1] : question.options;
+    const answerIndex = Array.isArray(question) ? question[2] : question.answerIndex;
+    assert.ok(Array.isArray(options) && options.length >= 2, `${lesson.id} q${index}: options missing`);
+    assert.ok(Number.isInteger(answerIndex) && answerIndex >= 0 && answerIndex < options.length, `${lesson.id} q${index}: answer index out of range`);
+    assert.equal(new Set(options.map((option) => String(option).trim().toLocaleLowerCase())).size, options.length, `${lesson.id} q${index}: duplicate answer options`);
+  }
+  const dialogueLines = (lesson.dialogue || []).map((line) => String(line.de || '').trim().toLocaleLowerCase());
+  assert.equal(new Set(dialogueLines).size, dialogueLines.length, `${lesson.id}: repeated dialogue lines`);
+  for (const [index, question] of (lesson.reading?.questions || []).entries()) {
+    const options = Array.isArray(question) ? question[1] : question.options;
+    const answerIndex = Array.isArray(question) ? question[2] : question.answerIndex;
+    assert.ok(Array.isArray(options) && Number.isInteger(answerIndex) && answerIndex >= 0 && answerIndex < options.length, `${lesson.id} reading q${index}: invalid answer mapping`);
+  }
+}
+assert.equal(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0][2], 0);
+assert.match(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0][0], /Wie geht es dir/);
