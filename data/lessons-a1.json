@@ -1,0 +1,1000 @@
+[
+  {
+    "title": "Chào hỏi và tạm biệt",
+    "topic": "Begrüßung",
+    "level": "A1",
+    "goal": "Chào hỏi theo thời điểm và lựa chọn cách nói thân mật hoặc lịch sự.",
+    "patterns": [
+      [
+        "Hallo! / Guten Tag!",
+        "Xin chào! / Chào ban ngày!",
+        "Hallo là thân mật; Guten Tag phù hợp giao tiếp lịch sự hơn.",
+        "Use this pattern in a short everyday exchange: Hallo! / Guten Tag!"
+      ],
+      [
+        "Wie geht es dir?",
+        "Bạn khỏe không?",
+        "dir là Dativ của du; dùng Ihnen khi nói lịch sự.",
+        "Use this pattern in a short everyday exchange: Wie geht es dir?"
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Name",
+        "die Namen",
+        "tên",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Tag",
+        "die Tage",
+        "ngày",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Morgen",
+        "die Morgen",
+        "buổi sáng",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Abend",
+        "die Abende",
+        "buổi tối",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Nacht",
+        "die Nächte",
+        "đêm",
+        "",
+        ""
+      ],
+      [
+        "Auf Wiedersehen",
+        "",
+        "",
+        "tạm biệt lịch sự",
+        "",
+        ""
+      ],
+      [
+        "Tschüss",
+        "",
+        "",
+        "tạm biệt thân mật",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Begrüßung",
+        "die Begrüßungen",
+        "lời chào",
+        "greeting",
+        "👋"
+      ],
+      [
+        "der",
+        "Gruß",
+        "die Grüße",
+        "lời chào",
+        "greeting",
+        "💬"
+      ],
+      [
+        "danke",
+        "",
+        "",
+        "cảm ơn",
+        "thank you",
+        "🙏"
+      ]
+    ],
+    "quiz": [
+      [
+        "Guten Abend!",
+        [
+          "Chào buổi sáng",
+          "Chào buổi tối",
+          "Chúc ngủ ngon"
+        ],
+        1,
+        "Abend là buổi tối."
+      ],
+      [
+        "Wie geht es ___? (nói với bạn thân)",
+        [
+          "dir",
+          "dich",
+          "du"
+        ],
+        0,
+        "Cụm cố định: Wie geht es dir?"
+      ],
+      [
+        "Cách tạm biệt lịch sự?",
+        [
+          "Tschüss",
+          "Auf Wiedersehen",
+          "Hallo"
+        ],
+        1,
+        "Auf Wiedersehen lịch sự hơn Tschüss."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tên’?",
+        [
+          "der Name",
+          "der Tag",
+          "der Morgen",
+          "der Abend"
+        ],
+        0,
+        "‘tên’ tương ứng với der Name. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘ngày’?",
+        [
+          "der Tag",
+          "der Morgen",
+          "der Abend",
+          "die Nacht"
+        ],
+        0,
+        "‘ngày’ tương ứng với der Tag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘buổi sáng’?",
+        [
+          "der Morgen",
+          "der Abend",
+          "die Nacht",
+          "Auf Wiedersehen"
+        ],
+        0,
+        "‘buổi sáng’ tương ứng với der Morgen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘buổi tối’?",
+        [
+          "der Abend",
+          "die Nacht",
+          "Auf Wiedersehen",
+          "Tschüss"
+        ],
+        0,
+        "‘buổi tối’ tương ứng với der Abend. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đêm’?",
+        [
+          "die Nacht",
+          "Auf Wiedersehen",
+          "Tschüss",
+          "der Name"
+        ],
+        0,
+        "‘đêm’ tương ứng với die Nacht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tạm biệt lịch sự’?",
+        [
+          "Auf Wiedersehen",
+          "Tschüss",
+          "der Name",
+          "der Tag"
+        ],
+        0,
+        "‘tạm biệt lịch sự’ tương ứng với Auf Wiedersehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tạm biệt thân mật’?",
+        [
+          "Tschüss",
+          "der Name",
+          "der Tag",
+          "der Morgen"
+        ],
+        0,
+        "‘tạm biệt thân mật’ tương ứng với Tschüss. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Chào buổi sáng!",
+      "Guten Morgen!",
+      [
+        "Guten Morgen!",
+        "Guten Morgen"
+      ]
+    ],
+    "id": "A1-01",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Begrüßung: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Hallo! / Guten Tag!",
+        "vi": "Xin chào! / Chào ban ngày!"
+      },
+      {
+        "speaker": "B",
+        "de": "Wie geht es dir?",
+        "vi": "Bạn khỏe không?"
+      },
+      {
+        "speaker": "A",
+        "de": "Hallo! / Guten Tag!",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Wie geht es dir?",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Hallo! / Guten Tag! Wie geht es dir?",
+      "translation": "Xin chào! / Chào ban ngày! Bạn khỏe không?",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Begrüßung",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Begrüßung."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Tag",
+          "Guten",
+          "/",
+          "Hallo"
+        ],
+        "answer": "Hallo / Guten Tag",
+        "vi": "Xin chào! / Chào ban ngày!"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "dir",
+          "es",
+          "geht",
+          "Wie"
+        ],
+        "answer": "Wie geht es dir",
+        "vi": "Bạn khỏe không?"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Tag",
+          "Guten",
+          "/",
+          "Hallo"
+        ],
+        "answer": "Hallo / Guten Tag",
+        "vi": "Xin chào! / Chào ban ngày!"
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Chào buổi sáng!",
+        "model": "Guten Morgen!",
+        "accepted": [
+          "Guten Morgen!",
+          "Guten Morgen"
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Guten Morgen!",
+        "accepted": [
+          "Guten Morgen!",
+          "Guten Morgen"
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Wie geht es dir?",
+        "accepted": [
+          "Wie geht es dir?"
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Giới thiệu bản thân",
+    "topic": "Sich vorstellen",
+    "level": "A1",
+    "goal": "Nói tên, tuổi, nơi đến và nơi sinh sống.",
+    "patterns": [
+      [
+        "Ich heiße ...",
+        "Tôi tên là ...",
+        "heiße là động từ heißen chia với ich.",
+        "Use this pattern in a short everyday exchange: Ich heiße ..."
+      ],
+      [
+        "Ich bin ... Jahre alt.",
+        "Tôi ... tuổi.",
+        "sein chia với ich thành bin.",
+        "Use this pattern in a short everyday exchange: Ich bin ... Jahre alt."
+      ],
+      [
+        "Ich komme aus Vietnam.",
+        "Tôi đến từ Việt Nam.",
+        "aus chỉ xuất xứ và đi với Dativ.",
+        "Use this pattern in a short everyday exchange: Ich komme aus Vietnam."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Vorname",
+        "die Vornamen",
+        "tên",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Nachname",
+        "die Nachnamen",
+        "họ",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Alter",
+        "",
+        "tuổi",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Jahr",
+        "die Jahre",
+        "năm",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Land",
+        "die Länder",
+        "đất nước",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Stadt",
+        "die Städte",
+        "thành phố",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Sprache",
+        "die Sprachen",
+        "ngôn ngữ",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Beruf",
+        "die Berufe",
+        "nghề nghiệp",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Wohnort",
+        "die Wohnorte",
+        "nơi ở",
+        "place of residence",
+        "🏠"
+      ],
+      [
+        "die",
+        "Sprache",
+        "die Sprachen",
+        "ngôn ngữ",
+        "language",
+        "🗣️"
+      ]
+    ],
+    "quiz": [
+      [
+        "Ich ___ Minh.",
+        [
+          "heiße",
+          "heißt",
+          "heißen"
+        ],
+        0,
+        "Ich heiße: động từ chia ngôi ich."
+      ],
+      [
+        "Ich bin 24 Jahre ___.",
+        [
+          "alt",
+          "alte",
+          "alter"
+        ],
+        0,
+        "Cụm cố định: Jahre alt."
+      ],
+      [
+        "Ich komme ___ Vietnam.",
+        [
+          "von",
+          "aus",
+          "nach"
+        ],
+        1,
+        "aus diễn đạt nguồn gốc."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tên’?",
+        [
+          "der Vorname",
+          "der Nachname",
+          "das Alter",
+          "das Jahr"
+        ],
+        0,
+        "‘tên’ tương ứng với der Vorname. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘họ’?",
+        [
+          "der Nachname",
+          "das Alter",
+          "das Jahr",
+          "das Land"
+        ],
+        0,
+        "‘họ’ tương ứng với der Nachname. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tuổi’?",
+        [
+          "das Alter",
+          "das Jahr",
+          "das Land",
+          "die Stadt"
+        ],
+        0,
+        "‘tuổi’ tương ứng với das Alter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘năm’?",
+        [
+          "das Jahr",
+          "das Land",
+          "die Stadt",
+          "die Sprache"
+        ],
+        0,
+        "‘năm’ tương ứng với das Jahr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đất nước’?",
+        [
+          "das Land",
+          "die Stadt",
+          "die Sprache",
+          "der Beruf"
+        ],
+        0,
+        "‘đất nước’ tương ứng với das Land. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘thành phố’?",
+        [
+          "die Stadt",
+          "die Sprache",
+          "der Beruf",
+          "der Vorname"
+        ],
+        0,
+        "‘thành phố’ tương ứng với die Stadt. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘ngôn ngữ’?",
+        [
+          "die Sprache",
+          "der Beruf",
+          "der Vorname",
+          "der Nachname"
+        ],
+        0,
+        "‘ngôn ngữ’ tương ứng với die Sprache. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi đến từ Việt Nam.",
+      "Ich komme aus Vietnam.",
+      [
+        "Ich komme aus Vietnam."
+      ]
+    ],
+    "id": "A1-02",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Sich vorstellen: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich heiße ...",
+        "vi": "Tôi tên là ..."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich komme aus Vietnam.",
+        "vi": "Tôi đến từ Việt Nam."
+      },
+      {
+        "speaker": "A",
+        "de": "Ich heiße ...",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich komme aus Vietnam.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich heiße ... Ich komme aus Vietnam.",
+      "translation": "Tôi tên là ... Tôi đến từ Việt Nam.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Sich vorstellen",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Sich vorstellen."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "...",
+          "heiße",
+          "Ich"
+        ],
+        "answer": "Ich heiße ...",
+        "vi": "Tôi tên là ..."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "alt.",
+          "Jahre",
+          "...",
+          "bin",
+          "Ich"
+        ],
+        "answer": "Ich bin ... Jahre alt.",
+        "vi": "Tôi ... tuổi."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Vietnam.",
+          "aus",
+          "komme",
+          "Ich"
+        ],
+        "answer": "Ich komme aus Vietnam.",
+        "vi": "Tôi đến từ Việt Nam."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi đến từ Việt Nam.",
+        "model": "Ich komme aus Vietnam.",
+        "accepted": [
+          "Ich komme aus Vietnam."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich komme aus Vietnam.",
+        "accepted": [
+          "Ich komme aus Vietnam."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Ich komme aus Vietnam.",
+        "accepted": [
+          "Ich komme aus Vietnam."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Số đếm, tuổi và số điện thoại",
+    "topic": "Zahlen",
+    "level": "A1",
+    "goal": "Đọc số 0–100, hỏi tuổi và đánh vần thông tin cơ bản.",
+    "patterns": [
+      [
+        "Wie alt bist du?",
+        "Bạn bao nhiêu tuổi?",
+        "Wie alt hỏi tuổi; bist là sein chia với du.",
+        "Use this pattern in a short everyday exchange: Wie alt bist du?"
+      ],
+      [
+        "Meine Telefonnummer ist ...",
+        "Số điện thoại của tôi là ...",
+        "meine mạo từ sở hữu giống cái vì Telefonnummer là giống cái.",
+        "Use this pattern in a short everyday exchange: Meine Telefonnummer ist ..."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Zahl",
+        "die Zahlen",
+        "con số",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Alter",
+        "",
+        "tuổi",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Nummer",
+        "die Nummern",
+        "số",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Telefonnummer",
+        "die Telefonnummern",
+        "số điện thoại",
+        "",
+        ""
+      ],
+      [
+        "null",
+        "",
+        "",
+        "không",
+        "",
+        ""
+      ],
+      [
+        "zehn",
+        "",
+        "",
+        "mười",
+        "",
+        ""
+      ],
+      [
+        "zwanzig",
+        "",
+        "",
+        "hai mươi",
+        "",
+        ""
+      ],
+      [
+        "hundert",
+        "",
+        "",
+        "một trăm",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Telefonnummer",
+        "die Telefonnummern",
+        "số điện thoại",
+        "telephone number",
+        "📱"
+      ],
+      [
+        "der",
+        "Geburtstag",
+        "die Geburtstage",
+        "sinh nhật",
+        "birthday",
+        "🎂"
+      ]
+    ],
+    "quiz": [
+      [
+        "17 trong tiếng Đức?",
+        [
+          "siebzehn",
+          "siebzig",
+          "sechzehn"
+        ],
+        0,
+        "17 là siebzehn; 70 là siebzig."
+      ],
+      [
+        "Wie alt bist du? hỏi gì?",
+        [
+          "Tuổi",
+          "Địa chỉ",
+          "Nghề nghiệp"
+        ],
+        0,
+        "Wie alt = bao nhiêu tuổi."
+      ],
+      [
+        "Ich bin 30 Jahre ___.",
+        [
+          "alt",
+          "alte",
+          "alten"
+        ],
+        0,
+        "Jahre alt là cụm diễn đạt tuổi."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘con số’?",
+        [
+          "die Zahl",
+          "das Alter",
+          "die Nummer",
+          "die Telefonnummer"
+        ],
+        0,
+        "‘con số’ tương ứng với die Zahl. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tuổi’?",
+        [
+          "das Alter",
+          "die Nummer",
+          "die Telefonnummer",
+          "null"
+        ],
+        0,
+        "‘tuổi’ tương ứng với das Alter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘số’?",
+        [
+          "die Nummer",
+          "die Telefonnummer",
+          "null",
+          "zehn"
+        ],
+        0,
+        "‘số’ tương ứng với die Nummer. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘số điện thoại’?",
+        [
+          "die Telefonnummer",
+          "null",
+          "zehn",
+          "zwanzig"
+        ],
+        0,
+        "‘số điện thoại’ tương ứng với die Telefonnummer. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘không’?",
+        [
+          "null",
+          "zehn",
+          "zwanzig",
+          "hundert"
+        ],
+        0,
+        "‘không’ tương ứng với null. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘mười’?",
+        [
+          "zehn",
+          "zwanzig",
+          "hundert",
+          "die Zahl"
+        ],
+        0,
+        "‘mười’ tương ứng với zehn. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘hai mươi’?",
+        [
+          "zwanzig",
+          "hundert",
+          "die Zahl",
+          "das Alter"
+        ],
+        0,
+        "‘hai mươi’ tương ứng với zwanzig. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi 20 tuổi.",
+      "Ich bin 20 Jahre alt.",
+      [
+        "Ich bin 20 Jahre alt."
+      ]
+    ],
+    "id": "A1-03",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Zahlen: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie alt bist du?",
+        "vi": "Bạn bao nhiêu tuổi?"
+      },
+      {
+        "speaker": "B",
+        "de": "Meine Telefonnummer ist ...",
+        "vi": "Số điện thoại của tôi là ..."
+      },
+      {
+        "speaker": "A",
+        "de": "Wie alt bist du?",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Meine Telefonnummer ist ...",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Wie alt bist du? Meine Telefonnummer ist ...",
+      "translation": "Bạn bao nhiêu tuổi? Số điện thoại của tôi là ...",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Zahlen",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Zahlen."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "du",
+          "bist",
+          "alt",
+          "Wie"
+        ],
+        "answer": "Wie alt bist du",
+        "vi": "Bạn bao nhiêu tuổi?"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "...",
+          "ist",
+          "Telefonnummer",
+          "Meine"
+        ],
+        "answer": "Meine Telefonnummer ist ...",
+        "vi": "Số điện thoại của tôi là ..."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "du",
+          "bist",
+          "alt",
+          "Wie"
+        ],
+        "answer": "Wie alt bist du",
+        "vi": "Bạn bao nhiêu tuổi?"
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi 20 tuổi.",
+        "model": "Ich bin 20 Jahre alt.",
+        "accepted": [
+          "Ich bin 20 Jahre alt."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich bin 20 Jahre alt.",
+        "accepted": [
+          "Ich bin 20 Jahre alt."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Meine Telefonnummer ist ...",
+        "accepted": [
