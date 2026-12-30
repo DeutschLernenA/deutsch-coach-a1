@@ -1,0 +1,188 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const root = process.cwd();
+const read = (relative) => fs.readFileSync(path.join(root, relative), 'utf8');
+const json = (relative) => JSON.parse(read(relative));
+const DAY = 86_400_000;
+
+function testSourceSyntax() {
+  for (const file of ['app.js', 'phase2.js', 'data-safety.js', 'study-engine.js', 'anki.js']) {
+    assert.doesNotThrow(() => new Function(read(file)), `${file} phải có cú pháp JavaScript hợp lệ.`);
+  }
+}
+
+function testCurriculumAndContent() {
+  const diagnostic = json('data/diagnostic.json');
+  const legacy = json('data/lessons-a1.json');
+  const batch1 = json('data/lessons-expanded-batch1.json');
+  const batch2 = json('data/lessons-expanded-batch2.json');
+  const curriculum = json('data/curriculum-a1-c1.json');
+  const manifest = json('data/content-manifest.json');
+  const explanations = json('data/explanations.json');
+  const lessons = [...legacy, ...batch1, ...batch2];
+  const ids = lessons.map((lesson) => lesson.id);
+  const quizCount = lessons.reduce((sum, lesson) => sum + (lesson.quiz || []).length, 0);
+  const topicCount = Object.values(curriculum.levels).reduce((sum, level) => sum + (level.bai || []).length, 0);
+
+  assert.equal(diagnostic.length, 36, 'Bài kiểm tra đầu vào phải có 36 câu.');
+  assert.equal(legacy.length, 13, '13 bài A1 nền phải được giữ nguyên.');
+  assert.equal(batch1.length, 18, 'Batch 1 phải có 18 mô-đun.');
+  assert.equal(batch2.length, 27, 'Batch 2 phải có 27 mô-đun.');
+  assert.equal(lessons.length, 58, 'Tổng số mô-đun phải là 58.');
+  assert.equal(new Set(ids).size, ids.length, 'Không được trùng ID bài học.');
+  assert.equal(topicCount, 56, 'Khung CEFR phải có 56 chủ đề.');
+  assert.equal(quizCount, 580, 'Tổng số câu quiz phải bằng 580.');
+  assert.ok(Object.keys(explanations).length >= quizCount, 'Mỗi câu quiz phải có giải thích tương ứng.');
+  assert.equal(manifest.storageSchemaVersion, 8, 'Manifest phải khớp schemaVersion 8 của ứng dụng.');
+  assert.equal(manifest.lessonBatches.length, 2, 'Manifest phải khai báo đủ hai batch bài học.');
+  assert.ok(lessons.every((lesson) => lesson.quiz && lesson.quiz.length >= 8), 'Mỗi mô-đun phải có đủ câu hỏi luyện tập.');
+
+  for (const [level, data] of Object.entries(curriculum.levels)) {
+    const full = (data.bai || []).filter((topic) => lessons.some((lesson) => lesson.id === topic[0]));
+    assert.equal(full.length, data.bai.length, `${level} phải có bài đầy đủ cho mọi chủ đề trong khung hiện tại.`);
+  }
+  return { lessons: lessons.length, topics: topicCount, quizzes: quizCount, explanations: Object.keys(explanations).length };
+}
+
+function loadBrowserModule(relative, name) {
+  const window = {};
+  vm.runInNewContext(read(relative), { window, console, Date, Math, Object, Array, Number, String, Map, Set });
+  assert.ok(window[name], `${relative} phải khởi tạo ${name}.`);
+  return window[name];
+}
+
+function testStudyEngine() {
+  const engine = loadBrowserModule('study-engine.js', 'DeutschCoachEngine');
+  const expected = {
+    article: 'artikel', Artikel: 'artikel', plural: 'plural', Akkusativ: 'kasus',
+    case: 'kasus', Negation: 'negation', Verbposition: 'verbposition',
+    vocabulary: 'wortschatz', reading: 'lesen', listening: 'hoeren',
+    writing: 'schreiben', verb: 'verben'
+  };
+  for (const [input, output] of Object.entries(expected)) {
+    assert.equal(engine.normalizeSkillTag(input), output, `Kỹ năng ${input} phải được chuẩn hóa thành ${output}.`);
+  }
+
+  const stats = {};
+  for (let i = 0; i < 4; i += 1) engine.recordSkillResult(stats, 'artikel', false, 100 + i);
+  engine.recordSkillResult(stats, 'artikel', true, 105);
+  engine.recordSkillResult(stats, 'lesen', false, 106);
+  assert.equal(engine.diagnoseWeaknesses({ lesen: { attempts: 2, correct: 0, incorrect: 2 } }).length, 0,
+    'Không kết luận điểm yếu khi dữ liệu dưới ngưỡng 5 lượt.');
+  const weak = engine.diagnoseWeaknesses(stats);
+  assert.equal(weak.length, 1, 'Phải xác định được nhóm đủ dữ liệu.');
+  assert.equal(weak[0].tag, 'artikel');
+  assert.equal(weak[0].attempts, 5);
+  assert.equal(weak[0].incorrect, 4);
+
+  const now = 1_800_000_000_000;
+  let item = { id: 'x', step: 0, due: now + DAY };
+  assert.equal(engine.REVIEW_INTERVALS.join(','), '1,3,7,14', 'Không được thay đổi lịch SRS.');
+  item = engine.advanceReview(item, true, now);
+  assert.equal(item.step, 1);
+  assert.equal(item.due, now + 3 * DAY);
+  item = engine.advanceReview(item, true, now);
+  assert.equal(item.step, 2);
+  assert.equal(item.due, now + 7 * DAY);
+  item = engine.advanceReview(item, true, now);
+  assert.equal(item.step, 3);
+  assert.equal(item.due, now + 14 * DAY);
+  item = engine.advanceReview(item, false, now);
+  assert.equal(item.step, 0);
+  assert.equal(item.due, now + DAY);
+  assert.equal(item.lapses, 1);
+
+  const due = [];
+  for (let i = 0; i < 8; i += 1) due.push({ id: `a${i}`, skillTag: 'artikel', due: now - DAY, wrongCount: i % 3 });
+  for (let i = 0; i < 8; i += 1) due.push({ id: `l${i}`, skillTag: 'lesen', due: now - DAY, wrongCount: i % 3 });
+  due.push({ id: 'future', skillTag: 'artikel', due: now + DAY });
+  due.push({ id: 'a0', skillTag: 'artikel', due: now - DAY });
+  const session = engine.selectDueReviews(due, now, 4);
+  assert.equal(session.length, 4, 'Phiên ôn phải tuân thủ giới hạn 20 (ở đây test 4).');
+  assert.equal(new Set(session.map((x) => x.id)).size, 4, 'Không lặp bản ghi trong một phiên.');
+  assert.equal(session.filter((x) => x.skillTag === 'artikel').length, 2, 'Hàng đợi phải phân bổ đều giữa các nhóm.');
+  assert.equal(session.filter((x) => x.skillTag === 'lesen').length, 2, 'Hàng đợi phải phân bổ đều giữa các nhóm.');
+  assert.ok(!session.some((x) => x.id === 'future'), 'Không đưa mục chưa đến hạn vào phiên.');
+  assert.equal(engine.selectDueReviews(due, now, 10, 'lesen').every((x) => x.skillTag === 'lesen'), true,
+    'Lọc kỹ năng phải thực sự lọc hàng đợi.');
+  return { skills: Object.keys(engine.SKILLS).length, weakness: weak[0].tag, schedule: engine.REVIEW_INTERVALS };
+}
+
+function testDataSafety() {
+  const safety = loadBrowserModule('data-safety.js', 'DeutschCoachDataSafety');
+  const storageMap = new Map();
+  const storage = {
+    getItem: (key) => storageMap.has(key) ? storageMap.get(key) : null,
+    setItem: (key, value) => storageMap.set(key, String(value)),
+    removeItem: (key) => storageMap.delete(key)
+  };
+  storage.setItem('bad', '{');
+  assert.equal(safety.readJSON(storage, 'bad').status, 'invalid');
+  assert.equal(safety.readJSON(storage, 'missing').status, 'missing');
+  const unavailable = { getItem() { throw new Error('blocked'); } };
+  assert.equal(safety.readJSON(unavailable, 'x').status, 'unavailable');
+  assert.equal(safety.validateBackup({ completed: [], reviews: [] }).ok, false,
+    'JSON chỉ có hai mảng rỗng không được xem là bản sao lưu hợp lệ.');
+  assert.equal(safety.validateBackup({ schemaVersion: 8, completed: [], reviews: [], studyDays: [] }).ok, true,
+    'Bản xuất hợp lệ với schemaVersion vẫn có thể rỗng nếu người học chưa bắt đầu.');
+  assert.equal(safety.validateBackup({ schemaVersion: 999, completed: [], reviews: [] }).ok, false);
+  assert.equal(safety.validateBackup({ schemaVersion: 8, completed: [1.5], reviews: [] }).ok, false);
+  const before = storage.getItem('bad');
+  const write = safety.writeJSON({ setItem() { throw new Error('quota'); } }, 'bad', { completed: [], reviews: [] });
+  assert.equal(write.ok, false);
+  assert.equal(storage.getItem('bad'), before, 'Thao tác ghi thất bại không làm thay đổi dữ liệu cũ.');
+  return { corruptRead: 'preserved', emptyImport: 'rejected', schemaVersion: 8 };
+}
+
+function testAnki() {
+  const data = json('data/data-anki-a1.json');
+  assert.equal(data.schemaVersion, 1);
+  assert.equal(data.entries.length, 655);
+  assert.equal(data.auditSummary.candidateNoAutomaticReviewFlag, 605);
+  assert.equal(data.auditSummary.manualReviewRequired, 50);
+  const eligible = data.entries.filter((entry) => entry.quality?.status === 'candidate-no-automatic-review-flag');
+  const draft = data.entries.filter((entry) => entry.quality?.status === 'review-required');
+  assert.equal(eligible.length, 605);
+  assert.equal(draft.length, 50);
+  assert.ok(data.entries.every((entry) => entry.level === 'A1-candidate-review'));
+  assert.ok(data.entries.every((entry) => entry.topic === null), 'Không tự gán chủ đề khi nguồn không cung cấp.');
+  assert.ok(eligible.every((entry) => entry.meanings?.some((meaning) => meaning.definitionEN)), 'Mục đủ điều kiện phải có nghĩa tiếng Anh.');
+  assert.ok(eligible.every((entry) => entry.german?.articleStatus !== 'source-agrees' || ['der', 'die', 'das'].includes(entry.german.article || entry.german.articleInDisplay)),
+    'Chỉ chấp nhận mạo từ có provenance từ nguồn.');
+  assert.ok(eligible.every((entry) => entry.plural?.status !== 'explicit-form-present' || Boolean(entry.plural.fullForm || entry.plural.explicitForm)),
+    'Chỉ dùng dạng số nhiều khi nguồn ghi rõ dạng đầy đủ.');
+  return { entries: data.entries.length, eligible: eligible.length, manualReview: draft.length };
+}
+
+function testIntegrationFiles() {
+  const html = read('index.html');
+  const app = read('app.js');
+  const phase2 = read('phase2.js');
+  const sw = read('sw.js');
+  for (const script of ['data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js']) {
+    assert.ok(html.includes(`src="${script}"`), `index.html thiếu ${script}.`);
+  }
+  assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
+  assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
+  assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
+  assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
+  for (const asset of ['data-safety.js', 'study-engine.js', 'anki.js', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
+    assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
+  }
+  assert.ok(sw.includes('deutsch-coach-a1-v2-anki'), 'Service Worker phải đổi cache version.');
+  assert.ok(!sw.includes(".catch(()=>caches.match('./index.html'))"), 'Không được trả HTML làm phản hồi thay cho JSON/JS khi asset không tồn tại.');
+}
+
+const curriculum = testCurriculumAndContent();
+const engine = testStudyEngine();
+const safety = testDataSafety();
+const anki = testAnki();
+testIntegrationFiles();
+testSourceSyntax();
+console.log('PASS Deutsch Coach quality suite');
+console.log(JSON.stringify({ curriculum, engine, safety, anki }, null, 2));
