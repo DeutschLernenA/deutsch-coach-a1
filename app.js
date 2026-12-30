@@ -502,6 +502,30 @@
     return state.lessonSession ? lessons[state.lessonSession.lessonIndex] : null;
   }
 
+  function readingOptionVi(option, lesson, questionIndex) {
+    const reading = lesson.reading || {};
+    const optionText = String(option || '').trim();
+    if (!optionText) return optionText;
+    if (/^\\d+(?::\\d+)?$/.test(optionText) || /^[A-Z]$/.test(optionText)) return optionText;
+    if (String(lesson.reading?.questions?.[questionIndex]?.[0] || '').includes('chủ điểm nào')) return questionIndex === 0 && optionText === (lesson.topic || '') ? lesson.title : optionText;
+    const source = String(reading.text || '');
+    const translation = typeof reading.translation === 'string' ? reading.translation : (reading.translation?.vi || '');
+    const sourceSentences = source.match(/[^.!?]+[.!?]?/g) || [];
+    const translatedSentences = translation.match(/[^.!?]+[.!?]?/g) || [];
+    const index = sourceSentences.findIndex((sentence) => sentence.trim().toLocaleLowerCase() === optionText.toLocaleLowerCase() || sentence.toLocaleLowerCase().includes(optionText.toLocaleLowerCase()));
+    if (index >= 0 && translatedSentences[index]) return translatedSentences[index].trim();
+    if (/[äöüß]/i.test(optionText) || /\\b(der|die|das|ich|du|wir|sie|und|ist|sind|wird|wurde|haben|hat|kann|muss|eine|einen|einem)\\b/i.test(optionText)) return 'Thông tin này không được nêu trong bài đọc.';
+    return optionText;
+  }
+
+  function uniqueReadingText(lesson) {
+    const reading = lesson.reading;
+    if (!reading?.text) return '';
+    const patterns = (lesson.patterns || []).map((pattern) => String(Array.isArray(pattern) ? pattern[0] : pattern.de || '').trim()).filter(Boolean);
+    const sentences = String(reading.text).match(/[^.!?]+[.!?]?/g) || [];
+    return sentences.filter((sentence) => !patterns.some((pattern) => pattern.toLocaleLowerCase() === sentence.trim().toLocaleLowerCase())).join(' ').trim();
+  }
+
   function renderLesson() {
     const session = state.lessonSession;
     const lesson = currentLesson();
@@ -520,10 +544,19 @@
       content.innerHTML = '<h3>1. Hiểu nhanh mẫu câu</h3><p class="muted small">Mỗi mẫu có nghĩa tiếng Việt, giải thích cấu trúc và English support để nhìn rõ cách dùng.</p>' + lesson.patterns.map((pattern) => `<div class="wordcard"><h3>${esc(pattern[0])}</h3><b>${esc(pattern[1])}</b><p>${esc(pattern[2])}</p>${pattern[3] ? `<details class="small"><summary>English explanation</summary><p>${esc(pattern[3])}</p></details>` : ''}<button class="btn small" data-say="${esc(pattern[0])}">🔊 Nghe de-DE</button></div>`).join('');
     } else if (step === 1) {
       const dialogue = (lesson.dialogue || []).map((line) => `<div class="dialogue-line"><div class="small muted">${esc(line.speaker || 'Sprecher')}</div><b>${esc(line.de)}</b><p class="small muted">${esc(line.vi || '')}</p><button class="btn small" data-say="${esc(line.de)}">🔊 Nghe câu này</button></div>`).join('');
-      const reading = lesson.reading ? `<div class="wordcard"><div class="row"><h3>${esc(lesson.reading.title || 'Lesetext')}</h3><button class="btn small" data-say="${esc(lesson.reading.text)}">🔊 Nghe bài đọc</button></div><p class="reading-text">${esc(lesson.reading.text)}</p><details><summary>Xem bản dịch tiếng Việt</summary><p>${esc(lesson.reading.translation || '')}</p></details><h4>Câu hỏi đọc hiểu</h4>${(lesson.reading.questions || []).map((q, i) => {
-        const chosen = session.readingAnswers?.[i]; const answered = chosen !== undefined; const ok = answered && chosen === q[2];
-        return `<div class="wordcard"><b>${esc(q[0])}</b><div class="options mt-8">${q[1].map((opt, oi) => `<button class="option ${answered && oi === q[2] ? 'correct' : ''} ${answered && chosen === oi && !ok ? 'wrong' : ''}" data-read-q="${i}" data-read-a="${oi}" ${answered ? 'disabled' : ''}>${oi+1}. ${esc(opt)}</button>`).join('')}</div>${answered ? `<div class="feedback ${ok?'good':'bad'} small">${esc(q[3])}</div>` : ''}</div>`;
-      }).join('')}</div>` : '';
+      const reading = lesson.reading ? (() => {
+        const uniqueText = uniqueReadingText(lesson);
+        const translationText = typeof lesson.reading.translation === 'string' ? lesson.reading.translation : (lesson.reading.translation?.vi || '');
+        return `<div class="wordcard"><div class="row"><h3>${esc(lesson.reading.title || 'Lesetext')}</h3>${uniqueText ? `<button class="btn small" data-say="${esc(uniqueText)}">🔊 Nghe phần đọc mới</button>` : ''}</div>${uniqueText ? `<p class="reading-text">${esc(uniqueText)}</p>` : '<p class="small muted">Các mẫu câu của đoạn này đã được giới thiệu ở phần trên; chuyển thẳng sang câu hỏi vận dụng để tránh lặp nội dung.</p>'}<details><summary>Xem bản dịch tiếng Việt</summary><p>${esc(translationText)}</p></details><h4>Câu hỏi đọc hiểu</h4>${(lesson.reading.questions || []).map((q, i) => {
+          const prompt = Array.isArray(q) ? q[0] : q.prompt;
+          const options = Array.isArray(q) ? q[1] : q.options;
+          const answerIndex = Array.isArray(q) ? q[2] : q.answerIndex;
+          const explanation = Array.isArray(q) ? q[3] : q.explanation?.vi || '';
+          const chosen = session.readingAnswers?.[i]; const answered = chosen !== undefined; const ok = answered && chosen === answerIndex;
+          const displayOptions = prompt.includes('chủ điểm nào') ? [lesson.title, 'Thời tiết', 'Mua nhà'] : options.map((option) => readingOptionVi(option, lesson, i));
+          return `<div class="wordcard"><b>${esc(prompt)}</b><div class="options mt-8">${displayOptions.map((opt, oi) => `<button class="option ${answered && oi === answerIndex ? 'correct' : ''} ${answered && chosen === oi && !ok ? 'wrong' : ''}" data-read-q="${i}" data-read-a="${oi}" ${answered ? 'disabled' : ''}>${oi+1}. ${esc(opt)}</button>`).join('')}</div>${answered ? `<div class="feedback ${ok?'good':'bad'} small">${esc(explanation)}</div>` : ''}</div>`;
+        }).join('')}</div>`;
+      })() : '';
       content.innerHTML = `<h3>2. Hội thoại và đọc hiểu</h3><p class="muted small">Dùng nút nghe để luyện nghe câu ngắn. Âm thanh được đọc bằng giọng Đức sẵn có của trình duyệt; chất lượng phụ thuộc thiết bị.</p><div class="wordcard"><h3>Dialog</h3>${dialogue || '<p class="muted">Bài này chưa có hội thoại riêng.</p>'}</div>${reading}`;
       content.querySelectorAll('[data-read-q][data-read-a]').forEach((button) => button.onclick = () => {
         const qi = Number(button.dataset.readQ); if (session.readingAnswers?.[qi] !== undefined) return;
