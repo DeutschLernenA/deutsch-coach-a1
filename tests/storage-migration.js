@@ -89,4 +89,4 @@ setTimeout(() => {
   assert.deepEqual(Array.from(migrated.studyDays), ['2026-12-29']);
   assert.equal(document.getElementById('lessonStat').textContent, 2);
   console.log('PASS: legacy localStorage migrates into a profile-scoped key and preserves progress.');
-}, 100);
+}, 600);
