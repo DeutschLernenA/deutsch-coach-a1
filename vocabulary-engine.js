@@ -195,9 +195,10 @@
     } else {
       next.correct += 1; next.streak += 1;
       const advance = rating === 'easy' ? 2 : 1;
-      next.step = Math.min(REVIEW_DAYS.length - 1, next.step + advance);
+      const intervalIndex = Math.min(REVIEW_DAYS.length - 1, next.step + (rating === 'easy' ? 1 : 0));
       const multiplier = rating === 'easy' ? 1.5 : 1;
-      next.dueAt = now + Math.round(REVIEW_DAYS[next.step] * multiplier * DAY);
+      next.dueAt = now + Math.round(REVIEW_DAYS[intervalIndex] * multiplier * DAY);
+      next.step = Math.min(REVIEW_DAYS.length - 1, next.step + advance);
       next.status = next.streak >= 2 ? 'known' : 'learning';
     }
     return next;
