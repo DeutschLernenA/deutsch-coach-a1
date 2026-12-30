@@ -1,0 +1,424 @@
+[
+  [
+    "Hallo! nghĩa là gì?",
+    [
+      "Tạm biệt",
+      "Xin chào",
+      "Cảm ơn",
+      "Làm ơn"
+    ],
+    1,
+    "Hallo là lời chào thân thiện.",
+    "vocab"
+  ],
+  [
+    "Guten Morgen! dùng khi nào?",
+    [
+      "Buổi sáng",
+      "Buổi tối",
+      "Ban đêm",
+      "Buổi chiều muộn"
+    ],
+    0,
+    "Morgen là buổi sáng.",
+    "vocab"
+  ],
+  [
+    "Chọn cách nói “Tôi tên là Linh”.",
+    [
+      "Ich bin Linh.",
+      "Ich heiße Linh.",
+      "Ich heißen Linh.",
+      "Ich heißt Linh."
+    ],
+    1,
+    "Với ich, heißen chia thành heiße.",
+    "verb"
+  ],
+  [
+    "Ich ___ aus Vietnam.",
+    [
+      "komme",
+      "kommt",
+      "kommst",
+      "kommen"
+    ],
+    0,
+    "Động từ kommen chia với ich thành komme.",
+    "verb"
+  ],
+  [
+    "Chọn mạo từ đúng: ___ Buch",
+    [
+      "der",
+      "die",
+      "das",
+      "den"
+    ],
+    2,
+    "Buch là danh từ giống trung: das Buch.",
+    "article"
+  ],
+  [
+    "Chọn số nhiều đúng của das Kind.",
+    [
+      "die Kinds",
+      "die Kinder",
+      "die Kindern",
+      "der Kinder"
+    ],
+    1,
+    "Số nhiều của das Kind là die Kinder.",
+    "plural"
+  ],
+  [
+    "Du ___ sehr nett.",
+    [
+      "bin",
+      "bist",
+      "ist",
+      "seid"
+    ],
+    1,
+    "sein chia với du thành bist.",
+    "verb"
+  ],
+  [
+    "Chọn câu đúng.",
+    [
+      "Ich wohne in Hanoi.",
+      "Ich wohnen in Hanoi.",
+      "Ich wohnt in Hanoi.",
+      "Ich wohnst in Hanoi."
+    ],
+    0,
+    "Với ich, wohnen chia thành wohne.",
+    "verb"
+  ],
+  [
+    "Wie alt bist du? nghĩa là gì?",
+    [
+      "Bạn tên gì?",
+      "Bạn sống ở đâu?",
+      "Bạn bao nhiêu tuổi?",
+      "Bạn làm nghề gì?"
+    ],
+    2,
+    "Wie alt bist du? hỏi tuổi.",
+    "question"
+  ],
+  [
+    "Chọn từ hỏi địa điểm.",
+    [
+      "Wer",
+      "Wo",
+      "Was",
+      "Wie"
+    ],
+    1,
+    "Wo hỏi địa điểm: ở đâu.",
+    "question"
+  ],
+  [
+    "Ich habe ___ Bruder.",
+    [
+      "ein",
+      "eine",
+      "einen",
+      "einem"
+    ],
+    2,
+    "Bruder giống đực, làm tân ngữ trực tiếp Akkusativ: einen Bruder.",
+    "case"
+  ],
+  [
+    "Ich fahre ___ Berlin.",
+    [
+      "nach",
+      "aus",
+      "mit",
+      "bei"
+    ],
+    0,
+    "nach dùng với tên thành phố không có mạo từ để chỉ hướng đến.",
+    "preposition"
+  ],
+  [
+    "Chọn nghĩa của am Montag.",
+    [
+      "Vào thứ Hai",
+      "Từ thứ Hai",
+      "Thứ Hai này ở đó",
+      "Đến thứ Hai"
+    ],
+    0,
+    "am + ngày trong tuần diễn đạt vào ngày đó.",
+    "time"
+  ],
+  [
+    "Gestern ___ ich zu Hause.",
+    [
+      "bin",
+      "war",
+      "bist",
+      "ist"
+    ],
+    1,
+    "war là Präteritum của sein với ich.",
+    "past"
+  ],
+  [
+    "Ich möchte ___ Kaffee.",
+    [
+      "ein",
+      "einen",
+      "eine",
+      "einem"
+    ],
+    1,
+    "Kaffee giống đực, Akkusativ: einen Kaffee.",
+    "case"
+  ],
+  [
+    "Chọn câu hỏi lịch sự phù hợp khi gọi món.",
+    [
+      "Gib mir Kaffee!",
+      "Ich möchte einen Kaffee, bitte.",
+      "Ich bin Kaffee.",
+      "Du hast Kaffee."
+    ],
+    1,
+    "möchte là cách yêu cầu lịch sự.",
+    "modal"
+  ],
+  [
+    "Wir ___ heute Deutsch.",
+    [
+      "lerne",
+      "lernt",
+      "lernen",
+      "lernst"
+    ],
+    2,
+    "Động từ với wir có dạng nguyên mẫu: lernen.",
+    "verb"
+  ],
+  [
+    "Chọn câu đúng về trật tự từ.",
+    [
+      "Heute ich lerne Deutsch.",
+      "Heute lerne ich Deutsch.",
+      "Heute Deutsch lerne ich.",
+      "Lerne heute ich Deutsch."
+    ],
+    1,
+    "Khi heute đứng đầu, động từ chia đứng vị trí thứ hai, chủ ngữ theo sau.",
+    "syntax"
+  ],
+  [
+    "Ich gehe ___ Arzt.",
+    [
+      "zum",
+      "in",
+      "aus",
+      "nach"
+    ],
+    0,
+    "zum = zu dem, thường dùng với Arzt: đi đến bác sĩ.",
+    "preposition"
+  ],
+  [
+    "Chọn dạng Perfekt đúng: Ich ___ gelernt.",
+    [
+      "habe",
+      "bin",
+      "hat",
+      "ist"
+    ],
+    0,
+    "lernen dùng haben: ich habe gelernt.",
+    "past"
+  ],
+  [
+    "Ich interessiere mich ___ Musik.",
+    [
+      "an",
+      "für",
+      "mit",
+      "über"
+    ],
+    1,
+    "Cấu trúc là sich interessieren für + Akkusativ.",
+    "case"
+  ],
+  [
+    "Wenn ich Zeit habe, ___ ich dich an.",
+    [
+      "rufe",
+      "anrufe",
+      "gerufen",
+      "rief"
+    ],
+    0,
+    "Trong mệnh đề chính, động từ tách anrufen: rufe ... an.",
+    "syntax"
+  ],
+  [
+    "Chọn câu diễn đạt “Tôi muốn có thể nói tiếng Đức”.",
+    [
+      "Ich möchte Deutsch sprechen können.",
+      "Ich kann möchte Deutsch sprechen.",
+      "Ich möchte können sprechen Deutsch.",
+      "Ich Deutsch sprechen möchte können."
+    ],
+    0,
+    "Với hai động từ ở cuối, động từ nguyên mẫu können đứng cuối cùng.",
+    "syntax"
+  ],
+  [
+    "Ich freue mich ___ deinen Besuch.",
+    [
+      "auf",
+      "an",
+      "mit",
+      "bei"
+    ],
+    0,
+    "sich freuen auf + Akkusativ diễn đạt mong đợi điều sắp tới.",
+    "case"
+  ],
+  [
+    "___ Lampe",
+    [
+      "der",
+      "die",
+      "das"
+    ],
+    1,
+    "die Lampe.",
+    "article"
+  ],
+  [
+    "___ Tisch",
+    [
+      "der",
+      "die",
+      "das"
+    ],
+    0,
+    "der Tisch.",
+    "article"
+  ],
+  [
+    "Số nhiều của die Stadt?",
+    [
+      "die Städte",
+      "die Stadts",
+      "die Stadten"
+    ],
+    0,
+    "die Stadt, die Städte.",
+    "plural"
+  ],
+  [
+    "Số nhiều của das Buch?",
+    [
+      "die Buchs",
+      "die Bücher",
+      "die Buche"
+    ],
+    1,
+    "das Buch, die Bücher.",
+    "plural"
+  ],
+  [
+    "___ acht Uhr beginnt der Kurs.",
+    [
+      "Am",
+      "Um",
+      "Im"
+    ],
+    1,
+    "Giờ cụ thể dùng um.",
+    "time"
+  ],
+  [
+    "halb vier là mấy giờ?",
+    [
+      "3:30",
+      "4:30",
+      "4:00"
+    ],
+    0,
+    "Nửa tiếng trước 4 giờ.",
+    "time"
+  ],
+  [
+    "Du ___ hier nicht rauchen.",
+    [
+      "darfst",
+      "darf",
+      "dürfen"
+    ],
+    0,
+    "du darfst.",
+    "modal"
+  ],
+  [
+    "Ich muss heute ___.",
+    [
+      "arbeite",
+      "arbeiten",
+      "gearbeitet"
+    ],
+    1,
+    "Sau modal là động từ nguyên mẫu.",
+    "modal"
+  ],
+  [
+    "Đọc: „Liebe Anna, ich komme erst um 18 Uhr. Tom“. Tom báo gì?",
+    [
+      "Mãi 18 giờ Tom mới đến",
+      "Tom không đến",
+      "Anna đến lúc 8 giờ"
+    ],
+    0,
+    "erst um 18 Uhr: mãi 18 giờ mới đến.",
+    "reading"
+  ],
+  [
+    "Biển ghi „Montags geschlossen“ nghĩa là?",
+    [
+      "Thứ Hai đóng cửa",
+      "Thứ Hai mở cửa",
+      "Chỉ mở thứ Hai"
+    ],
+    0,
+    "geschlossen là đóng cửa.",
+    "reading"
+  ],
+  [
+    "Nghe và chọn ý đúng.",
+    [
+      "Cà phê giá 3 euro",
+      "Trà giá 3 euro",
+      "Cà phê giá 13 euro"
+    ],
+    0,
+    "Der Kaffee kostet drei Euro.",
+    "listening",
+    "Der Kaffee kostet drei Euro."
+  ],
+  [
+    "Nghe: cuối tuần người nói làm gì?",
+    [
+      "Đá bóng",
+      "Nấu ăn",
+      "Làm việc"
+    ],
+    0,
+    "Am Wochenende spiele ich Fußball.",
+    "listening",
+    "Am Wochenende spiele ich Fußball."
+  ]
+]

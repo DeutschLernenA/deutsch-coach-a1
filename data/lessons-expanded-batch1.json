@@ -1,0 +1,6857 @@
+[
+  {
+    "id": "A1-08",
+    "title": "Mua sắm và giá tiền",
+    "topic": "Einkaufen",
+    "level": "A1",
+    "goal": "Hỏi giá, chọn kích cỡ và số lượng; nói mình cần hoặc không cần một món đồ.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "pragmatics"
+    ],
+    "patterns": [
+      [
+        "Was kostet die Jacke?",
+        "Chiếc áo khoác giá bao nhiêu?",
+        "Was kostet...? dùng để hỏi giá; động từ kostet chia theo danh từ số ít.",
+        "Use “Was kostet …?” to ask the price of one item; use “Was kosten …?” for plural items."
+      ],
+      [
+        "Ich brauche eine Tüte.",
+        "Tôi cần một chiếc túi.",
+        "brauchen là động từ thường; Tüte giống cái nên dùng eine ở Akkusativ.",
+        "brauchen takes a direct object (Akkusativ). Feminine articles remain eine in the accusative."
+      ],
+      [
+        "Haben Sie das auch in Größe M?",
+        "Quý khách có mẫu này cỡ M không?",
+        "Câu hỏi lịch sự dùng Sie; auch nhấn mạnh “cũng có”.",
+        "Formal address uses capitalized Sie. “Auch” means “also/as well”."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Preis",
+        "die Preise",
+        "giá",
+        "price",
+        "💶"
+      ],
+      [
+        "die",
+        "Jacke",
+        "die Jacken",
+        "áo khoác",
+        "jacket",
+        "🧥"
+      ],
+      [
+        "das",
+        "Hemd",
+        "die Hemden",
+        "áo sơ mi",
+        "shirt",
+        "👔"
+      ],
+      [
+        "die",
+        "Hose",
+        "die Hosen",
+        "quần",
+        "trousers",
+        "👖"
+      ],
+      [
+        "die",
+        "Größe",
+        "die Größen",
+        "kích cỡ",
+        "size",
+        "📏"
+      ],
+      [
+        "das",
+        "Kleid",
+        "die Kleider",
+        "váy",
+        "dress",
+        "👗"
+      ],
+      [
+        "die",
+        "Tüte",
+        "die Tüten",
+        "túi đựng hàng",
+        "shopping bag",
+        "🛍️"
+      ],
+      [
+        "der",
+        "Rabatt",
+        "die Rabatte",
+        "giảm giá",
+        "discount",
+        "🏷️"
+      ],
+      [
+        "brauchen",
+        "",
+        "",
+        "cần",
+        "to need",
+        "🧾"
+      ],
+      [
+        "kosten",
+        "",
+        "",
+        "có giá",
+        "to cost",
+        "💰"
+      ],
+      [
+        "günstig",
+        "",
+        "",
+        "giá hợp lý",
+        "affordable",
+        "✅"
+      ],
+      [
+        "teuer",
+        "",
+        "",
+        "đắt",
+        "expensive",
+        "⚠️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Kundin",
+        "de": "Entschuldigung, was kostet diese Jacke?",
+        "vi": "Xin lỗi, chiếc áo khoác này giá bao nhiêu?"
+      },
+      {
+        "speaker": "Verkäufer",
+        "de": "Sie kostet 49 Euro.",
+        "vi": "Nó giá 49 euro."
+      },
+      {
+        "speaker": "Kundin",
+        "de": "Haben Sie sie auch in Größe M?",
+        "vi": "Quý cửa hàng có áo này cỡ M không?"
+      },
+      {
+        "speaker": "Verkäufer",
+        "de": "Ja, hier bitte. Möchten Sie sie anprobieren?",
+        "vi": "Có, mời chị. Chị muốn thử không?"
+      },
+      {
+        "speaker": "Kundin",
+        "de": "Ja, gern. Vielen Dank!",
+        "vi": "Vâng, rất sẵn lòng. Cảm ơn nhiều!"
+      }
+    ],
+    "reading": {
+      "title": "Im Geschäft",
+      "text": "Mina sucht eine Jacke. Die blaue Jacke kostet 49 Euro. Sie möchte Größe M anprobieren. Die Verkäuferin zeigt ihr eine passende Jacke.",
+      "translation": "Mina đang tìm một chiếc áo khoác. Chiếc áo màu xanh giá 49 euro. Cô muốn thử cỡ M. Nhân viên bán hàng đưa cho cô một chiếc áo phù hợp.",
+      "questions": [
+        [
+          "Was sucht Mina?",
+          [
+            "Eine Jacke",
+            "Ein Fahrrad",
+            "Ein Zimmer"
+          ],
+          0,
+          "Mina sucht eine Jacke."
+        ],
+        [
+          "Wie viel kostet die blaue Jacke?",
+          [
+            "39 Euro",
+            "49 Euro",
+            "59 Euro"
+          ],
+          1,
+          "Im Text steht: 49 Euro."
+        ],
+        [
+          "Welche Größe möchte sie anprobieren?",
+          [
+            "S",
+            "M",
+            "L"
+          ],
+          1,
+          "Sie möchte Größe M anprobieren."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "___ kostet das Hemd?",
+        [
+          "Wer",
+          "Was",
+          "Wo",
+          "Wann"
+        ],
+        1,
+        "Was kostet...? hỏi giá.",
+        "question"
+      ],
+      [
+        "Ich brauche ___ Tüte.",
+        [
+          "ein",
+          "eine",
+          "einen",
+          "einem"
+        ],
+        1,
+        "Tüte giống cái: eine Tüte.",
+        "case"
+      ],
+      [
+        "Câu hỏi lịch sự phù hợp?",
+        [
+          "Gib mir die Jacke!",
+          "Haben Sie Größe M?",
+          "Du bist Größe M.",
+          "Ich kostet 20 Euro."
+        ],
+        1,
+        "Dùng Sie để giao tiếp với nhân viên cửa hàng.",
+        "pragmatics"
+      ],
+      [
+        "Chọn dạng đúng: Wie viel ___ die Schuhe?",
+        [
+          "kostet",
+          "kosten",
+          "kostest",
+          "koste"
+        ],
+        1,
+        "Chủ ngữ số nhiều die Schuhe → kosten.",
+        "verb"
+      ],
+      [
+        "Từ trái nghĩa gần nhất với teuer?",
+        [
+          "günstig",
+          "spät",
+          "langsam",
+          "schwer"
+        ],
+        0,
+        "teuer = expensive; günstig = affordable/cheap.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘giá’?",
+        [
+          "die Jacke",
+          "der Preis",
+          "das Hemd",
+          "die Hose"
+        ],
+        1,
+        "der Preis = giá (English: price).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘áo khoác’?",
+        [
+          "die Größe",
+          "das Hemd",
+          "die Hose",
+          "die Jacke"
+        ],
+        3,
+        "die Jacke = áo khoác (English: jacket).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘áo sơ mi’?",
+        [
+          "die Hose",
+          "das Hemd",
+          "die Größe",
+          "das Kleid"
+        ],
+        1,
+        "das Hemd = áo sơ mi (English: shirt).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘quần’?",
+        [
+          "die Tüte",
+          "die Größe",
+          "das Kleid",
+          "die Hose"
+        ],
+        3,
+        "die Hose = quần (English: trousers).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘kích cỡ’?",
+        [
+          "das Kleid",
+          "die Größe",
+          "die Tüte",
+          "der Rabatt"
+        ],
+        1,
+        "die Größe = kích cỡ (English: size).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: kostet / diese Hose / 35 Euro",
+        "tokens": [
+          "35",
+          "Euro",
+          "kostet",
+          "diese",
+          "Hose"
+        ],
+        "answer": "Diese Hose kostet 35 Euro.",
+        "vi": "Chiếc quần này giá 35 euro."
+      },
+      {
+        "prompt": "Sắp xếp: Größe M / Sie / haben / auch / in",
+        "tokens": [
+          "auch",
+          "Sie",
+          "in",
+          "Größe",
+          "M",
+          "haben"
+        ],
+        "answer": "Haben Sie auch Größe M?",
+        "vi": "Quý cửa hàng cũng có cỡ M chứ?"
+      },
+      {
+        "prompt": "Sắp xếp: brauche / keine / Ich / Tüte",
+        "tokens": [
+          "Tüte",
+          "keine",
+          "Ich",
+          "brauche"
+        ],
+        "answer": "Ich brauche keine Tüte.",
+        "vi": "Tôi không cần túi."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi cần một chiếc áo khoác.",
+        "model": "Ich brauche eine Jacke.",
+        "accepted": [
+          "Ich brauche eine Jacke."
+        ],
+        "focus": "Akkusativ giống cái: eine Jacke."
+      },
+      {
+        "prompt": "Chiếc áo này giá 25 euro.",
+        "model": "Dieses Hemd kostet 25 Euro.",
+        "accepted": [
+          "Dieses Hemd kostet 25 Euro."
+        ],
+        "focus": "Danh từ số ít → kostet."
+      },
+      {
+        "prompt": "Quý cửa hàng có cỡ S không?",
+        "model": "Haben Sie Größe S?",
+        "accepted": [
+          "Haben Sie Größe S?"
+        ],
+        "focus": "Câu hỏi đảo động từ lên đầu; Sie viết hoa."
+      }
+    ],
+    "summary": "Hỏi giá bằng Was kostet...?; phân biệt kostet/kosten theo số ít/số nhiều; dùng brauchen + Akkusativ và Sie trong giao tiếp cửa hàng."
+  },
+  {
+    "id": "A1-09",
+    "title": "Một ngày thường nhật",
+    "topic": "Tagesablauf",
+    "level": "A1",
+    "goal": "Miêu tả thói quen hằng ngày, thời gian và động từ tách trong hiện tại.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening"
+    ],
+    "patterns": [
+      [
+        "Ich stehe um sieben Uhr auf.",
+        "Tôi thức dậy lúc bảy giờ.",
+        "aufstehen là động từ tách: phần chia steht ở vị trí 2, tiền tố auf ở cuối câu.",
+        "Separable verbs split in main clauses: the conjugated verb is in position 2, the prefix goes to the end."
+      ],
+      [
+        "Danach frühstücke ich.",
+        "Sau đó tôi ăn sáng.",
+        "Trạng từ thời gian có thể đứng đầu; động từ vẫn ở vị trí thứ hai nên chủ ngữ đứng sau.",
+        "A time adverb can occupy position 1; the finite verb remains in position 2 (V2)."
+      ],
+      [
+        "Wann gehst du schlafen?",
+        "Bạn đi ngủ lúc nào?",
+        "Wann hỏi thời điểm; schlafen gehen diễn đạt đi ngủ.",
+        "Wann asks about time. “Schlafen gehen” means to go to bed."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Wecker",
+        "die Wecker",
+        "đồng hồ báo thức",
+        "alarm clock",
+        "⏰"
+      ],
+      [
+        "aufstehen",
+        "",
+        "",
+        "thức dậy",
+        "to get up",
+        "🛏️"
+      ],
+      [
+        "das",
+        "Frühstück",
+        "die Frühstücke",
+        "bữa sáng",
+        "breakfast",
+        "🍳"
+      ],
+      [
+        "frühstücken",
+        "",
+        "",
+        "ăn sáng",
+        "to have breakfast",
+        "🥣"
+      ],
+      [
+        "duschen",
+        "",
+        "",
+        "tắm vòi sen",
+        "to shower",
+        "🚿"
+      ],
+      [
+        "anfangen",
+        "",
+        "",
+        "bắt đầu",
+        "to begin",
+        "▶️"
+      ],
+      [
+        "die",
+        "Pause",
+        "die Pausen",
+        "giờ nghỉ",
+        "break",
+        "☕"
+      ],
+      [
+        "der",
+        "Feierabend",
+        "die Feierabende",
+        "thời gian sau giờ làm",
+        "time after work",
+        "🌆"
+      ],
+      [
+        "einkaufen",
+        "",
+        "",
+        "đi mua sắm",
+        "to shop",
+        "🛒"
+      ],
+      [
+        "fernsehen",
+        "",
+        "",
+        "xem TV",
+        "to watch TV",
+        "📺"
+      ],
+      [
+        "schlafen",
+        "",
+        "",
+        "ngủ",
+        "to sleep",
+        "🌙"
+      ],
+      [
+        "danach",
+        "",
+        "",
+        "sau đó",
+        "afterwards",
+        "➡️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wann stehst du normalerweise auf?",
+        "vi": "Bạn thường thức dậy lúc mấy giờ?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich stehe um halb sieben auf.",
+        "vi": "Tôi thức dậy lúc sáu giờ rưỡi."
+      },
+      {
+        "speaker": "A",
+        "de": "Was machst du danach?",
+        "vi": "Sau đó bạn làm gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich dusche, frühstücke und fahre zur Arbeit.",
+        "vi": "Tôi tắm, ăn sáng rồi đi làm."
+      },
+      {
+        "speaker": "A",
+        "de": "Und wann hast du Feierabend?",
+        "vi": "Vậy khi nào bạn tan làm?"
+      },
+      {
+        "speaker": "B",
+        "de": "Meistens um fünf Uhr.",
+        "vi": "Thường là lúc năm giờ."
+      }
+    ],
+    "reading": {
+      "title": "Marias Alltag",
+      "text": "Maria steht jeden Morgen um halb sieben auf. Zuerst duscht sie und dann frühstückt sie. Um acht Uhr fährt sie zur Arbeit. In der Mittagspause isst sie mit Kollegen. Nach der Arbeit kauft sie manchmal ein. Um elf Uhr geht sie schlafen.",
+      "translation": "Maria thức dậy lúc sáu giờ rưỡi mỗi sáng. Đầu tiên cô tắm rồi ăn sáng. Lúc tám giờ cô đi làm. Trong giờ nghỉ trưa, cô ăn cùng đồng nghiệp. Sau giờ làm, thỉnh thoảng cô đi mua sắm. Lúc mười một giờ cô đi ngủ.",
+      "questions": [
+        [
+          "Wann steht Maria auf?",
+          [
+            "Um 6:30",
+            "Um 7:30",
+            "Um 8:00"
+          ],
+          0,
+          "halb sieben = 6:30."
+        ],
+        [
+          "Was macht sie zuerst?",
+          [
+            "Sie frühstückt.",
+            "Sie duscht.",
+            "Sie fährt zur Arbeit."
+          ],
+          1,
+          "Zuerst duscht sie."
+        ],
+        [
+          "Wann geht sie schlafen?",
+          [
+            "Um 9 Uhr",
+            "Um 10 Uhr",
+            "Um 11 Uhr"
+          ],
+          2,
+          "Um elf Uhr geht sie schlafen."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Chọn câu đúng với động từ tách aufstehen.",
+        [
+          "Ich aufstehe um sieben.",
+          "Ich stehe um sieben auf.",
+          "Ich steht um sieben auf.",
+          "Ich auf um sieben stehe."
+        ],
+        1,
+        "Động từ chia đứng vị trí 2, tiền tố auf về cuối.",
+        "syntax"
+      ],
+      [
+        "Heute ___ ich um sechs Uhr ___.",
+        [
+          "stehe / auf",
+          "aufstehe / —",
+          "steht / auf",
+          "stehen / auf"
+        ],
+        0,
+        "ich stehe ... auf.",
+        "verb"
+      ],
+      [
+        "Khi “Danach” đứng đầu câu, cấu trúc đúng là?",
+        [
+          "Danach ich frühstücke.",
+          "Danach frühstücke ich.",
+          "Danach frühstücke.",
+          "Danach ich frühstücken."
+        ],
+        1,
+        "V2: vị trí 1 Danach, vị trí 2 frühstücke.",
+        "syntax"
+      ],
+      [
+        "halb sieben là mấy giờ?",
+        [
+          "6:30",
+          "7:30",
+          "7:00",
+          "6:15"
+        ],
+        0,
+        "halb sieben = nửa giờ trước bảy giờ.",
+        "time"
+      ],
+      [
+        "Wann hỏi về điều gì?",
+        [
+          "Địa điểm",
+          "Thời điểm",
+          "Nguyên nhân",
+          "Sở hữu"
+        ],
+        1,
+        "Wann = when.",
+        "question"
+      ],
+      [
+        "Từ nào có nghĩa ‘đồng hồ báo thức’?",
+        [
+          "aufstehen",
+          "der Wecker",
+          "das Frühstück",
+          "frühstücken"
+        ],
+        1,
+        "der Wecker = đồng hồ báo thức (English: alarm clock).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘thức dậy’?",
+        [
+          "duschen",
+          "das Frühstück",
+          "frühstücken",
+          "aufstehen"
+        ],
+        3,
+        "aufstehen = thức dậy (English: to get up).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bữa sáng’?",
+        [
+          "frühstücken",
+          "das Frühstück",
+          "duschen",
+          "anfangen"
+        ],
+        1,
+        "das Frühstück = bữa sáng (English: breakfast).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ăn sáng’?",
+        [
+          "die Pause",
+          "duschen",
+          "anfangen",
+          "frühstücken"
+        ],
+        3,
+        "frühstücken = ăn sáng (English: to have breakfast).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tắm vòi sen’?",
+        [
+          "anfangen",
+          "duschen",
+          "die Pause",
+          "der Feierabend"
+        ],
+        1,
+        "duschen = tắm vòi sen (English: to shower).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: um 7 Uhr / stehe / Ich / auf",
+        "tokens": [
+          "auf",
+          "Uhr",
+          "Ich",
+          "7",
+          "stehe",
+          "um"
+        ],
+        "answer": "Ich stehe um 7 Uhr auf.",
+        "vi": "Tôi thức dậy lúc 7 giờ."
+      },
+      {
+        "prompt": "Sắp xếp: Danach / ich / frühstücke",
+        "tokens": [
+          "frühstücke",
+          "Danach",
+          "ich"
+        ],
+        "answer": "Danach frühstücke ich.",
+        "vi": "Sau đó tôi ăn sáng."
+      },
+      {
+        "prompt": "Sắp xếp: zur Arbeit / fährt / sie",
+        "tokens": [
+          "sie",
+          "zur",
+          "Arbeit",
+          "fährt"
+        ],
+        "answer": "Sie fährt zur Arbeit.",
+        "vi": "Cô ấy đi làm."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi thức dậy lúc sáu giờ.",
+        "model": "Ich stehe um sechs Uhr auf.",
+        "accepted": [
+          "Ich stehe um sechs Uhr auf."
+        ],
+        "focus": "Động từ tách aufstehen."
+      },
+      {
+        "prompt": "Sau đó tôi ăn sáng.",
+        "model": "Danach frühstücke ich.",
+        "accepted": [
+          "Danach frühstücke ich."
+        ],
+        "focus": "Đảo chủ ngữ sau trạng từ đầu câu."
+      },
+      {
+        "prompt": "Buổi tối tôi xem TV.",
+        "model": "Am Abend sehe ich fern.",
+        "accepted": [
+          "Am Abend sehe ich fern."
+        ],
+        "focus": "fernsehen là động từ tách; fern ở cuối."
+      }
+    ],
+    "summary": "Động từ tách chia ở vị trí thứ hai và tiền tố ở cuối câu chính. Khi một trạng từ như Danach đứng đầu, động từ vẫn theo quy tắc V2."
+  },
+  {
+    "id": "A1-11",
+    "title": "Nhà ở và căn phòng",
+    "topic": "Wohnen",
+    "level": "A1",
+    "goal": "Mô tả căn hộ, đồ đạc, vị trí và dùng es gibt + Akkusativ.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "In meiner Wohnung gibt es einen Balkon.",
+        "Trong căn hộ của tôi có một ban công.",
+        "es gibt luôn đi với Akkusativ; Balkon giống đực nên dùng einen.",
+        "“Es gibt” takes an accusative object. Masculine nouns change to einen."
+      ],
+      [
+        "Das Sofa steht neben dem Fenster.",
+        "Ghế sofa nằm cạnh cửa sổ.",
+        "Động từ stehen mô tả vị trí tĩnh; neben + Dativ khi trả lời Wo?",
+        "Use Dativ with two-way prepositions for location (Wo?). “Neben dem Fenster” is static position."
+      ],
+      [
+        "Ich stelle die Lampe auf den Tisch.",
+        "Tôi đặt chiếc đèn lên bàn.",
+        "stellen diễn tả chuyển động/đặt vào vị trí; auf + Akkusativ trả lời Wohin?",
+        "Use Akkusativ with two-way prepositions for direction (Wohin?). “Stellen” expresses placing something."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Wohnung",
+        "die Wohnungen",
+        "căn hộ",
+        "apartment",
+        "🏢"
+      ],
+      [
+        "das",
+        "Wohnzimmer",
+        "die Wohnzimmer",
+        "phòng khách",
+        "living room",
+        "🛋️"
+      ],
+      [
+        "das",
+        "Schlafzimmer",
+        "die Schlafzimmer",
+        "phòng ngủ",
+        "bedroom",
+        "🛏️"
+      ],
+      [
+        "der",
+        "Balkon",
+        "die Balkone",
+        "ban công",
+        "balcony",
+        "🌿"
+      ],
+      [
+        "das",
+        "Fenster",
+        "die Fenster",
+        "cửa sổ",
+        "window",
+        "🪟"
+      ],
+      [
+        "die",
+        "Miete",
+        "die Mieten",
+        "tiền thuê nhà",
+        "rent",
+        "💶"
+      ],
+      [
+        "der",
+        "Tisch",
+        "die Tische",
+        "bàn",
+        "table",
+        "🪑"
+      ],
+      [
+        "das",
+        "Sofa",
+        "die Sofas",
+        "ghế sofa",
+        "sofa",
+        "🛋️"
+      ],
+      [
+        "stehen",
+        "",
+        "",
+        "đứng/nằm ở vị trí",
+        "to stand/be located",
+        "📍"
+      ],
+      [
+        "stellen",
+        "",
+        "",
+        "đặt để ở vị trí",
+        "to put/place upright",
+        "↗️"
+      ],
+      [
+        "neben",
+        "",
+        "",
+        "bên cạnh",
+        "next to",
+        "↔️"
+      ],
+      [
+        "geräumig",
+        "",
+        "",
+        "rộng rãi",
+        "spacious",
+        "📐"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie ist deine neue Wohnung?",
+        "vi": "Căn hộ mới của bạn thế nào?"
+      },
+      {
+        "speaker": "B",
+        "de": "Sie ist hell und ziemlich geräumig.",
+        "vi": "Nó sáng và khá rộng rãi."
+      },
+      {
+        "speaker": "A",
+        "de": "Gibt es auch einen Balkon?",
+        "vi": "Có cả ban công không?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja. Das Sofa steht neben dem Fenster.",
+        "vi": "Có. Ghế sofa nằm cạnh cửa sổ."
+      },
+      {
+        "speaker": "A",
+        "de": "Und wo stellst du den Tisch hin?",
+        "vi": "Vậy bạn đặt bàn ở đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich stelle ihn an die Wand.",
+        "vi": "Tôi đặt nó sát tường."
+      }
+    ],
+    "reading": {
+      "title": "Eine neue Wohnung",
+      "text": "Jonas wohnt in einer kleinen, aber hellen Wohnung. Es gibt ein Wohnzimmer, ein Schlafzimmer und einen Balkon. Im Wohnzimmer steht ein Sofa neben dem Fenster. Jonas stellt den Tisch an die Wand. Die Miete ist nicht billig, aber die Lage ist gut.",
+      "translation": "Jonas sống trong một căn hộ nhỏ nhưng sáng sủa. Có một phòng khách, một phòng ngủ và ban công. Trong phòng khách có ghế sofa cạnh cửa sổ. Jonas đặt bàn sát tường. Tiền thuê không rẻ nhưng vị trí tốt.",
+      "questions": [
+        [
+          "Wie ist die Wohnung?",
+          [
+            "Klein und hell",
+            "Groß und dunkel",
+            "Alt und laut"
+          ],
+          0,
+          "Im Text: klein, aber hell."
+        ],
+        [
+          "Was gibt es in der Wohnung?",
+          [
+            "Nur ein Schlafzimmer",
+            "Ein Wohnzimmer, Schlafzimmer und Balkon",
+            "Zwei Balkone"
+          ],
+          1,
+          "Ba khu vực được nêu trực tiếp."
+        ],
+        [
+          "Wo steht das Sofa?",
+          [
+            "Neben dem Fenster",
+            "Vor der Tür",
+            "Auf dem Balkon"
+          ],
+          0,
+          "Das Sofa steht neben dem Fenster."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Es gibt ___ Balkon.",
+        [
+          "ein",
+          "einen",
+          "einem",
+          "einer"
+        ],
+        1,
+        "Balkon giống đực và là Akkusativ sau es gibt.",
+        "case"
+      ],
+      [
+        "Das Sofa steht neben ___ Fenster.",
+        [
+          "das",
+          "dem",
+          "den",
+          "der"
+        ],
+        1,
+        "Wo? → Dativ; das Fenster → dem Fenster.",
+        "case"
+      ],
+      [
+        "Ich stelle die Lampe auf ___ Tisch.",
+        [
+          "dem",
+          "den",
+          "der",
+          "des"
+        ],
+        1,
+        "Wohin? → Akkusativ; der Tisch → den Tisch.",
+        "case"
+      ],
+      [
+        "Động từ nào thường mô tả vị trí tĩnh?",
+        [
+          "stellen",
+          "legen",
+          "stehen",
+          "setzen"
+        ],
+        2,
+        "stehen mô tả vật ở vị trí nào đó.",
+        "vocabulary"
+      ],
+      [
+        "Cặp câu đúng phân biệt Wo/Wohin?",
+        [
+          "Wo: Dativ; Wohin: Akkusativ",
+          "Wo: Akkusativ; Wohin: Dativ",
+          "Cả hai luôn Dativ",
+          "Cả hai luôn Akkusativ"
+        ],
+        0,
+        "Với Wechselpräpositionen, vị trí tĩnh thường dùng Dativ; hướng/chuyển động có đích dùng Akkusativ.",
+        "grammar"
+      ],
+      [
+        "Từ nào có nghĩa ‘căn hộ’?",
+        [
+          "das Wohnzimmer",
+          "die Wohnung",
+          "das Schlafzimmer",
+          "der Balkon"
+        ],
+        1,
+        "die Wohnung = căn hộ (English: apartment).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘phòng khách’?",
+        [
+          "das Fenster",
+          "das Schlafzimmer",
+          "der Balkon",
+          "das Wohnzimmer"
+        ],
+        3,
+        "das Wohnzimmer = phòng khách (English: living room).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘phòng ngủ’?",
+        [
+          "der Balkon",
+          "das Schlafzimmer",
+          "das Fenster",
+          "die Miete"
+        ],
+        1,
+        "das Schlafzimmer = phòng ngủ (English: bedroom).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ban công’?",
+        [
+          "der Tisch",
+          "das Fenster",
+          "die Miete",
+          "der Balkon"
+        ],
+        3,
+        "der Balkon = ban công (English: balcony).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘cửa sổ’?",
+        [
+          "die Miete",
+          "das Fenster",
+          "der Tisch",
+          "das Sofa"
+        ],
+        1,
+        "das Fenster = cửa sổ (English: window).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: gibt / einen Balkon / es / hier",
+        "tokens": [
+          "hier",
+          "einen",
+          "es",
+          "Balkon",
+          "gibt"
+        ],
+        "answer": "Hier gibt es einen Balkon.",
+        "vi": "Ở đây có một ban công."
+      },
+      {
+        "prompt": "Sắp xếp: neben dem Fenster / steht / das Sofa",
+        "tokens": [
+          "das",
+          "Fenster",
+          "steht",
+          "neben",
+          "dem",
+          "Sofa"
+        ],
+        "answer": "Das Sofa steht neben dem Fenster.",
+        "vi": "Ghế sofa nằm cạnh cửa sổ."
+      },
+      {
+        "prompt": "Sắp xếp: auf den Tisch / stelle / die Lampe / Ich",
+        "tokens": [
+          "Ich",
+          "die",
+          "Lampe",
+          "auf",
+          "den",
+          "Tisch",
+          "stelle"
+        ],
+        "answer": "Ich stelle die Lampe auf den Tisch.",
+        "vi": "Tôi đặt đèn lên bàn."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Trong căn hộ có một ban công.",
+        "model": "In der Wohnung gibt es einen Balkon.",
+        "accepted": [
+          "In der Wohnung gibt es einen Balkon."
+        ],
+        "focus": "es gibt + Akkusativ."
+      },
+      {
+        "prompt": "Ghế sofa nằm cạnh cửa sổ.",
+        "model": "Das Sofa steht neben dem Fenster.",
+        "accepted": [
+          "Das Sofa steht neben dem Fenster."
+        ],
+        "focus": "Wo? + Dativ."
+      },
+      {
+        "prompt": "Tôi đặt chiếc đèn lên bàn.",
+        "model": "Ich stelle die Lampe auf den Tisch.",
+        "accepted": [
+          "Ich stelle die Lampe auf den Tisch."
+        ],
+        "focus": "Wohin? + Akkusativ."
+      }
+    ],
+    "summary": "es gibt đi với Akkusativ. Wechselpräpositionen như in, auf, neben dùng Dativ để nêu vị trí (Wo?) và Akkusativ để chỉ hướng/đích (Wohin?). Hãy phân biệt stehen với stellen."
+  },
+  {
+    "id": "A1-13",
+    "title": "Thời gian rảnh và sở thích",
+    "topic": "Freizeit",
+    "level": "A1",
+    "goal": "Nói về sở thích, tần suất và hoạt động cuối tuần; dùng gern, am liebsten và können.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening",
+      "speaking"
+    ],
+    "patterns": [
+      [
+        "Was machst du gern in deiner Freizeit?",
+        "Bạn thích làm gì trong thời gian rảnh?",
+        "gern đứng sau động từ để diễn tả thích làm việc gì; Freizeit là danh từ giống cái.",
+        "Use “gern” after the verb to say that you enjoy an activity. It is not a verb; it modifies the action."
+      ],
+      [
+        "Am Wochenende spiele ich oft Fußball.",
+        "Cuối tuần tôi thường chơi bóng đá.",
+        "Cụm thời gian đứng đầu câu chiếm vị trí 1 nên động từ chia đứng vị trí 2; chủ ngữ theo sau động từ.",
+        "A fronted time phrase occupies position 1, so the finite verb remains in position 2 (inversion)."
+      ],
+      [
+        "Ich kann gut schwimmen, aber ich tanze nicht gern.",
+        "Tôi bơi giỏi nhưng không thích nhảy.",
+        "Sau können là động từ nguyên mẫu ở cuối mệnh đề; nicht gern diễn đạt không thích làm gì.",
+        "A modal verb such as “können” sends the infinitive to the end of the clause; “nicht gern” means “do not enjoy”."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Freizeit",
+        "die Freizeit",
+        "thời gian rảnh",
+        "free time",
+        "🕒"
+      ],
+      [
+        "das",
+        "Hobby",
+        "die Hobbys",
+        "sở thích",
+        "hobby",
+        "🎨"
+      ],
+      [
+        "der",
+        "Sport",
+        "die Sportarten",
+        "thể thao",
+        "sport",
+        "⚽"
+      ],
+      [
+        "schwimmen",
+        "",
+        "",
+        "bơi",
+        "to swim",
+        "🏊"
+      ],
+      [
+        "wandern",
+        "",
+        "",
+        "đi bộ đường dài",
+        "to hike",
+        "🥾"
+      ],
+      [
+        "tanzen",
+        "",
+        "",
+        "nhảy/múa",
+        "to dance",
+        "💃"
+      ],
+      [
+        "Musik hören",
+        "",
+        "",
+        "nghe nhạc",
+        "to listen to music",
+        "🎧"
+      ],
+      [
+        "Fußball spielen",
+        "",
+        "",
+        "chơi bóng đá",
+        "to play football",
+        "⚽"
+      ],
+      [
+        "das",
+        "Wochenende",
+        "die Wochenenden",
+        "cuối tuần",
+        "weekend",
+        "📆"
+      ],
+      [
+        "der",
+        "Verein",
+        "die Vereine",
+        "câu lạc bộ/hội",
+        "club / association",
+        "🤝"
+      ],
+      [
+        "gern",
+        "",
+        "",
+        "thích làm gì",
+        "gladly / enjoy doing",
+        "😊"
+      ],
+      [
+        "am liebsten",
+        "",
+        "",
+        "thích nhất",
+        "most of all",
+        "⭐"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Lena",
+        "de": "Was machst du gern am Wochenende?",
+        "vi": "Cuối tuần bạn thích làm gì?"
+      },
+      {
+        "speaker": "Minh",
+        "de": "Ich spiele gern Fußball und höre Musik.",
+        "vi": "Tôi thích đá bóng và nghe nhạc."
+      },
+      {
+        "speaker": "Lena",
+        "de": "Kannst du auch schwimmen?",
+        "vi": "Bạn cũng biết bơi không?"
+      },
+      {
+        "speaker": "Minh",
+        "de": "Ja, ich kann gut schwimmen. Am liebsten gehe ich aber wandern.",
+        "vi": "Có, tôi bơi khá giỏi. Nhưng tôi thích đi bộ đường dài nhất."
+      },
+      {
+        "speaker": "Lena",
+        "de": "Das klingt toll!",
+        "vi": "Nghe tuyệt đấy!"
+      }
+    ],
+    "reading": {
+      "title": "Ein aktives Wochenende",
+      "text": "Minh hat am Wochenende oft Zeit. Am Samstag spielt er mit Freunden Fußball. Danach hört er zu Hause Musik. Am Sonntag geht er gern wandern, wenn das Wetter schön ist. Schwimmen kann er auch, aber Wandern macht ihm am meisten Spaß.",
+      "translation": "Minh thường có thời gian vào cuối tuần. Thứ Bảy anh chơi bóng đá với bạn bè. Sau đó anh nghe nhạc ở nhà. Chủ nhật anh thích đi bộ đường dài khi thời tiết đẹp. Anh cũng biết bơi, nhưng đi bộ đường dài khiến anh vui nhất.",
+      "questions": [
+        [
+          "Was macht Minh am Samstag?",
+          [
+            "Er spielt Fußball.",
+            "Er arbeitet.",
+            "Er lernt Klavier."
+          ],
+          0,
+          "Am Samstag spielt er mit Freunden Fußball."
+        ],
+        [
+          "Was macht er danach?",
+          [
+            "Er kocht.",
+            "Er hört Musik.",
+            "Er fährt zur Arbeit."
+          ],
+          1,
+          "Danach hört er zu Hause Musik."
+        ],
+        [
+          "Was macht ihm am meisten Spaß?",
+          [
+            "Schwimmen",
+            "Wandern",
+            "Tanzen"
+          ],
+          1,
+          "Wandern macht ihm am meisten Spaß."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Ich ___ gern Musik.",
+        [
+          "höre",
+          "hört",
+          "hörst",
+          "hören"
+        ],
+        0,
+        "Với ich, hören chia thành höre.",
+        "verb"
+      ],
+      [
+        "Am Sonntag ___ ich Fußball.",
+        [
+          "spiele",
+          "ich spiele",
+          "spielt",
+          "spielen"
+        ],
+        0,
+        "Khi Am Sonntag đứng đầu, động từ chia đứng trước chủ ngữ: spiele ich.",
+        "syntax"
+      ],
+      [
+        "Sau können dùng gì?",
+        [
+          "Động từ chia",
+          "Động từ nguyên mẫu",
+          "Danh từ số nhiều",
+          "Tính từ"
+        ],
+        1,
+        "Modalverb + Infinitiv ở cuối mệnh đề.",
+        "grammar"
+      ],
+      [
+        "“am liebsten” nghĩa là gì?",
+        [
+          "Ít khi nhất",
+          "Thích nhất",
+          "Ngày mai",
+          "Rất muộn"
+        ],
+        1,
+        "am liebsten = most of all / favourite activity.",
+        "vocabulary"
+      ],
+      [
+        "Chọn câu đúng.",
+        [
+          "Ich gern schwimme.",
+          "Ich schwimme gern.",
+          "Ich schwimmt gern.",
+          "Gern ich schwimme."
+        ],
+        1,
+        "gern thường đứng sau động từ được bổ nghĩa.",
+        "syntax"
+      ],
+      [
+        "Từ nào có nghĩa ‘thời gian rảnh’?",
+        [
+          "das Hobby",
+          "die Freizeit",
+          "der Sport",
+          "schwimmen"
+        ],
+        1,
+        "die Freizeit = thời gian rảnh (English: free time).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sở thích’?",
+        [
+          "wandern",
+          "der Sport",
+          "schwimmen",
+          "das Hobby"
+        ],
+        3,
+        "das Hobby = sở thích (English: hobby).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘thể thao’?",
+        [
+          "schwimmen",
+          "der Sport",
+          "wandern",
+          "tanzen"
+        ],
+        1,
+        "der Sport = thể thao (English: sport).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bơi’?",
+        [
+          "Musik hören",
+          "wandern",
+          "tanzen",
+          "schwimmen"
+        ],
+        3,
+        "schwimmen = bơi (English: to swim).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đi bộ đường dài’?",
+        [
+          "tanzen",
+          "wandern",
+          "Musik hören",
+          "Fußball spielen"
+        ],
+        1,
+        "wandern = đi bộ đường dài (English: to hike).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: gern / ich / Musik / höre",
+        "tokens": [
+          "Ich",
+          "höre",
+          "gern",
+          "Musik"
+        ],
+        "answer": "Ich höre gern Musik.",
+        "vi": "Tôi thích nghe nhạc."
+      },
+      {
+        "prompt": "Sắp xếp: am Wochenende / Fußball / spielt / er",
+        "tokens": [
+          "Am",
+          "Wochenende",
+          "spielt",
+          "er",
+          "Fußball"
+        ],
+        "answer": "Am Wochenende spielt er Fußball.",
+        "vi": "Cuối tuần anh ấy chơi bóng đá."
+      },
+      {
+        "prompt": "Sắp xếp: gut / kann / sie / schwimmen",
+        "tokens": [
+          "Sie",
+          "kann",
+          "gut",
+          "schwimmen"
+        ],
+        "answer": "Sie kann gut schwimmen.",
+        "vi": "Cô ấy bơi giỏi."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Cuối tuần tôi thích nghe nhạc.",
+        "model": "Am Wochenende höre ich gern Musik.",
+        "accepted": [
+          "Am Wochenende höre ich gern Musik."
+        ],
+        "focus": "Trạng ngữ đầu câu và vị trí 2 của động từ."
+      },
+      {
+        "prompt": "Tôi có thể chơi bóng đá.",
+        "model": "Ich kann Fußball spielen.",
+        "accepted": [
+          "Ich kann Fußball spielen."
+        ],
+        "focus": "Modalverb + Infinitiv ở cuối câu."
+      },
+      {
+        "prompt": "Tôi thích đi bộ đường dài nhất.",
+        "model": "Am liebsten gehe ich wandern.",
+        "accepted": [
+          "Am liebsten gehe ich wandern."
+        ],
+        "focus": "am liebsten và đảo vị trí động từ."
+      }
+    ],
+    "summary": "gern đặt sau động từ để diễn đạt sở thích; am liebsten nhấn mạnh lựa chọn yêu thích nhất; sau können dùng động từ nguyên mẫu."
+  },
+  {
+    "id": "A1-15",
+    "title": "Sức khỏe và đi khám",
+    "topic": "Gesundheit",
+    "level": "A1",
+    "goal": "Nói triệu chứng cơ bản, hỏi thăm sức khỏe và hiểu lời khuyên đơn giản ở phòng khám.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening",
+      "pragmatics"
+    ],
+    "patterns": [
+      [
+        "Was fehlt Ihnen? – Ich habe seit zwei Tagen Kopfschmerzen.",
+        "Ông/bà bị làm sao? – Tôi bị đau đầu đã hai ngày.",
+        "seit + Dativ diễn tả thời điểm bắt đầu kéo dài đến hiện tại; Kopfschmerzen thường dùng ở số nhiều.",
+        "“seit” takes the dative and describes something that started in the past and continues now. “Kopfschmerzen” is commonly plural."
+      ],
+      [
+        "Mein Rücken tut weh. / Mir tut der Rücken weh.",
+        "Lưng tôi bị đau.",
+        "Cấu trúc tun + weh: bộ phận cơ thể có thể làm chủ ngữ; hoặc người bị đau dùng Dativ (mir).",
+        "“weh tun” means “to hurt”. The body part can be the subject, or the person affected can appear in the dative."
+      ],
+      [
+        "Sie sollten heute viel Wasser trinken.",
+        "Hôm nay ông/bà nên uống nhiều nước.",
+        "sollten là Konjunktiv II của sollen, thường dùng để đưa lời khuyên lịch sự; động từ nguyên mẫu ở cuối.",
+        "“sollten” is a polite recommendation (“should”); the infinitive goes at the end."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Gesundheit",
+        "",
+        "sức khỏe",
+        "health",
+        "💚"
+      ],
+      [
+        "der",
+        "Kopf",
+        "die Köpfe",
+        "đầu",
+        "head",
+        "🧠"
+      ],
+      [
+        "der",
+        "Hals",
+        "die Hälse",
+        "cổ/họng",
+        "neck / throat",
+        "🗣️"
+      ],
+      [
+        "der",
+        "Rücken",
+        "die Rücken",
+        "lưng",
+        "back",
+        "🧍"
+      ],
+      [
+        "der",
+        "Bauch",
+        "die Bäuche",
+        "bụng",
+        "stomach / abdomen",
+        "🫃"
+      ],
+      [
+        "das",
+        "Fieber",
+        "die Fieber",
+        "sốt",
+        "fever",
+        "🌡️"
+      ],
+      [
+        "der",
+        "Husten",
+        "",
+        "ho",
+        "cough",
+        "🤧"
+      ],
+      [
+        "die",
+        "Schmerzen",
+        "",
+        "cơn đau",
+        "pain",
+        "🩹"
+      ],
+      [
+        "weh tun",
+        "",
+        "",
+        "đau",
+        "to hurt",
+        "🩺"
+      ],
+      [
+        "krank",
+        "",
+        "",
+        "ốm",
+        "ill / sick",
+        "🤒"
+      ],
+      [
+        "die",
+        "Apotheke",
+        "die Apotheken",
+        "hiệu thuốc",
+        "pharmacy",
+        "💊"
+      ],
+      [
+        "die",
+        "Tablette",
+        "die Tabletten",
+        "viên thuốc",
+        "tablet / pill",
+        "💊"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Arzt",
+        "de": "Guten Tag. Was fehlt Ihnen?",
+        "vi": "Xin chào. Ông/bà bị làm sao?"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Ich habe seit zwei Tagen Kopfschmerzen und Husten.",
+        "vi": "Tôi bị đau đầu và ho đã hai ngày."
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Haben Sie auch Fieber?",
+        "vi": "Ông/bà có bị sốt không?"
+      },
+      {
+        "speaker": "Patientin",
+        "de": "Nein, aber mein Hals tut weh.",
+        "vi": "Không, nhưng cổ họng tôi đau."
+      },
+      {
+        "speaker": "Arzt",
+        "de": "Trinken Sie viel Wasser und ruhen Sie sich aus.",
+        "vi": "Hãy uống nhiều nước và nghỉ ngơi."
+      }
+    ],
+    "reading": {
+      "title": "Beim Arzt",
+      "text": "Frau Nguyen fühlt sich seit Montag krank. Sie hat Kopfschmerzen und Husten, aber kein Fieber. Ihr Hals tut weh. Der Arzt empfiehlt ihr, viel Wasser zu trinken und sich auszuruhen. Wenn es morgen nicht besser ist, soll sie wiederkommen.",
+      "translation": "Cô Nguyen cảm thấy ốm từ thứ Hai. Cô bị đau đầu và ho nhưng không sốt. Cổ họng cô đau. Bác sĩ khuyên cô uống nhiều nước và nghỉ ngơi. Nếu ngày mai không đỡ hơn, cô nên quay lại.",
+      "questions": [
+        [
+          "Seit wann fühlt sich Frau Nguyen krank?",
+          [
+            "Seit Montag",
+            "Seit gestern Abend",
+            "Seit drei Wochen"
+          ],
+          0,
+          "Im Text steht: seit Montag."
+        ],
+        [
+          "Hat sie Fieber?",
+          [
+            "Ja, hohes Fieber.",
+            "Nein, sie hat kein Fieber.",
+            "Der Text sagt es nicht."
+          ],
+          1,
+          "Sie hat Kopfschmerzen und Husten, aber kein Fieber."
+        ],
+        [
+          "Was empfiehlt der Arzt?",
+          [
+            "Wenig schlafen",
+            "Viel Wasser trinken und sich ausruhen",
+            "Sport machen"
+          ],
+          1,
+          "Der Arzt empfiehlt Wasser und Ruhe."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Mein Kopf ___ weh.",
+        [
+          "tut",
+          "tun",
+          "tust",
+          "tue"
+        ],
+        0,
+        "Kopf là chủ ngữ số ít: tut weh.",
+        "verb"
+      ],
+      [
+        "Mir ___ der Rücken weh.",
+        [
+          "tut",
+          "tun",
+          "tust",
+          "tue"
+        ],
+        0,
+        "der Rücken là chủ ngữ số ít.",
+        "verb"
+      ],
+      [
+        "“seit zwei Tagen” diễn tả gì?",
+        [
+          "Hành động sẽ xảy ra",
+          "Bắt đầu trong quá khứ và còn tiếp diễn",
+          "Một thói quen trong tương lai",
+          "Một thời điểm kết thúc"
+        ],
+        1,
+        "seit liên kết thời điểm bắt đầu trong quá khứ với hiện tại.",
+        "time"
+      ],
+      [
+        "Sie ___ heute viel Wasser trinken.",
+        [
+          "sollten",
+          "sollst",
+          "soll",
+          "sollen Sie"
+        ],
+        0,
+        "Lời khuyên lịch sự: Sie sollten ... trinken.",
+        "modal"
+      ],
+      [
+        "“die Apotheke” là gì?",
+        [
+          "Bệnh viện",
+          "Hiệu thuốc",
+          "Phòng khám",
+          "Nhà thuốc tư nhân?"
+        ],
+        1,
+        "Apotheke = pharmacy.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sức khỏe’?",
+        [
+          "der Kopf",
+          "die Gesundheit",
+          "der Hals",
+          "der Rücken"
+        ],
+        1,
+        "die Gesundheit = sức khỏe (English: health).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đầu’?",
+        [
+          "der Bauch",
+          "der Hals",
+          "der Rücken",
+          "der Kopf"
+        ],
+        3,
+        "der Kopf = đầu (English: head).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘cổ/họng’?",
+        [
+          "der Rücken",
+          "der Hals",
+          "der Bauch",
+          "das Fieber"
+        ],
+        1,
+        "der Hals = cổ/họng (English: neck / throat).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘lưng’?",
+        [
+          "der Husten",
+          "der Bauch",
+          "das Fieber",
+          "der Rücken"
+        ],
+        3,
+        "der Rücken = lưng (English: back).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bụng’?",
+        [
+          "das Fieber",
+          "der Bauch",
+          "der Husten",
+          "die Schmerzen"
+        ],
+        1,
+        "der Bauch = bụng (English: stomach / abdomen).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: seit zwei Tagen / ich / Kopfschmerzen / habe",
+        "tokens": [
+          "Ich",
+          "habe",
+          "seit",
+          "zwei",
+          "Tagen",
+          "Kopfschmerzen"
+        ],
+        "answer": "Ich habe seit zwei Tagen Kopfschmerzen.",
+        "vi": "Tôi bị đau đầu đã hai ngày."
+      },
+      {
+        "prompt": "Sắp xếp: tut / mein Hals / weh",
+        "tokens": [
+          "Mein",
+          "Hals",
+          "tut",
+          "weh"
+        ],
+        "answer": "Mein Hals tut weh.",
+        "vi": "Cổ họng tôi đau."
+      },
+      {
+        "prompt": "Sắp xếp: sollten / Sie / viel Wasser / trinken",
+        "tokens": [
+          "Sie",
+          "sollten",
+          "viel",
+          "Wasser",
+          "trinken"
+        ],
+        "answer": "Sie sollten viel Wasser trinken.",
+        "vi": "Ông/bà nên uống nhiều nước."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi bị đau đầu từ hôm qua.",
+        "model": "Ich habe seit gestern Kopfschmerzen.",
+        "accepted": [
+          "Ich habe seit gestern Kopfschmerzen."
+        ],
+        "focus": "seit + Dativ và danh từ số nhiều Kopfschmerzen."
+      },
+      {
+        "prompt": "Lưng tôi bị đau.",
+        "model": "Mein Rücken tut weh.",
+        "accepted": [
+          "Mein Rücken tut weh."
+        ],
+        "focus": "Chủ ngữ số ít + tut weh."
+      },
+      {
+        "prompt": "Ông/bà nên nghỉ ngơi.",
+        "model": "Sie sollten sich ausruhen.",
+        "accepted": [
+          "Sie sollten sich ausruhen."
+        ],
+        "focus": "sollten và động từ phản thân ausruhen."
+      }
+    ],
+    "summary": "Hỏi triệu chứng bằng Was fehlt Ihnen?; dùng seit để diễn đạt thời gian kéo dài; lời khuyên lịch sự có thể dùng sollten. Đây là ngôn ngữ học tập, không phải tư vấn y tế."
+  },
+  {
+    "id": "A1-16",
+    "title": "Thời tiết và trang phục",
+    "topic": "Wetter und Kleidung",
+    "level": "A1",
+    "goal": "Miêu tả thời tiết, lựa chọn quần áo phù hợp và nói vật cần mang theo.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening",
+      "pragmatics"
+    ],
+    "patterns": [
+      [
+        "Wie ist das Wetter heute? – Es ist kalt und windig.",
+        "Hôm nay thời tiết thế nào? – Trời lạnh và có gió.",
+        "Dùng es ist + tính từ để miêu tả thời tiết; một số hiện tượng dùng động từ riêng như es regnet.",
+        "Use “es ist + adjective” for weather conditions; some weather events use a verb, e.g. “es regnet”."
+      ],
+      [
+        "Ich ziehe eine Jacke an, weil es kalt ist.",
+        "Tôi mặc áo khoác vì trời lạnh.",
+        "anziehen là động từ tách; trong câu chính tiền tố an thường về cuối. weil mở mệnh đề phụ nên động từ chia ist về cuối.",
+        "“anziehen” is separable in a main clause; “weil” introduces a subordinate clause with the finite verb at the end."
+      ],
+      [
+        "Nimm bitte einen Regenschirm mit!",
+        "Làm ơn mang theo một chiếc ô!",
+        "mitnehmen là động từ tách; mệnh lệnh thân mật với du thường dùng gốc động từ: Nimm ... mit!",
+        "“mitnehmen” is separable. The informal imperative is “Nimm … mit!”"
+      ]
+    ],
+    "words": [
+      [
+        "das",
+        "Wetter",
+        "",
+        "thời tiết",
+        "weather",
+        "🌦️"
+      ],
+      [
+        "die",
+        "Sonne",
+        "die Sonnen",
+        "mặt trời/nắng",
+        "sun",
+        "☀️"
+      ],
+      [
+        "der",
+        "Regen",
+        "",
+        "mưa",
+        "rain",
+        "🌧️"
+      ],
+      [
+        "der",
+        "Wind",
+        "die Winde",
+        "gió",
+        "wind",
+        "💨"
+      ],
+      [
+        "die",
+        "Jacke",
+        "die Jacken",
+        "áo khoác",
+        "jacket",
+        "🧥"
+      ],
+      [
+        "der",
+        "Mantel",
+        "die Mäntel",
+        "áo măng tô",
+        "coat",
+        "🧥"
+      ],
+      [
+        "der",
+        "Schal",
+        "die Schals",
+        "khăn quàng",
+        "scarf",
+        "🧣"
+      ],
+      [
+        "der",
+        "Regenschirm",
+        "die Regenschirme",
+        "ô/dù",
+        "umbrella",
+        "☂️"
+      ],
+      [
+        "warm",
+        "",
+        "",
+        "ấm",
+        "warm",
+        "🌤️"
+      ],
+      [
+        "kalt",
+        "",
+        "",
+        "lạnh",
+        "cold",
+        "❄️"
+      ],
+      [
+        "regnen",
+        "",
+        "",
+        "mưa",
+        "to rain",
+        "🌧️"
+      ],
+      [
+        "mitnehmen",
+        "",
+        "",
+        "mang theo",
+        "to take along",
+        "🎒"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Anna",
+        "de": "Wie ist das Wetter heute?",
+        "vi": "Hôm nay thời tiết thế nào?"
+      },
+      {
+        "speaker": "Tom",
+        "de": "Es ist kalt und es regnet.",
+        "vi": "Trời lạnh và đang mưa."
+      },
+      {
+        "speaker": "Anna",
+        "de": "Dann ziehe ich meinen Mantel an.",
+        "vi": "Vậy thì tôi sẽ mặc áo măng tô."
+      },
+      {
+        "speaker": "Tom",
+        "de": "Nimm auch einen Regenschirm mit!",
+        "vi": "Nhớ mang theo ô nữa nhé!"
+      },
+      {
+        "speaker": "Anna",
+        "de": "Gute Idee. Danke!",
+        "vi": "Ý hay đấy. Cảm ơn!"
+      }
+    ],
+    "reading": {
+      "title": "Ein regnerischer Tag",
+      "text": "Heute ist das Wetter schlecht. Es ist kalt und windig, und am Nachmittag regnet es. Paul zieht einen warmen Mantel und einen Schal an. Er nimmt auch einen Regenschirm mit, weil er zu Fuß zur Arbeit geht.",
+      "translation": "Hôm nay thời tiết xấu. Trời lạnh và có gió, buổi chiều còn mưa. Paul mặc áo măng tô ấm và quàng khăn. Anh cũng mang theo ô vì anh đi bộ đến chỗ làm.",
+      "questions": [
+        [
+          "Wie ist das Wetter?",
+          [
+            "Warm und sonnig",
+            "Kalt und windig",
+            "Heiß und trocken"
+          ],
+          1,
+          "Es ist kalt und windig."
+        ],
+        [
+          "Was zieht Paul an?",
+          [
+            "Einen Mantel und einen Schal",
+            "Eine Badehose",
+            "Nur ein T-Shirt"
+          ],
+          0,
+          "Er zieht einen warmen Mantel und einen Schal an."
+        ],
+        [
+          "Warum nimmt er einen Regenschirm mit?",
+          [
+            "Weil es regnet",
+            "Weil es schneit",
+            "Weil er Auto fährt"
+          ],
+          0,
+          "Am Nachmittag regnet es."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Es ___ heute.",
+        [
+          "regnet",
+          "regnen",
+          "regnetet",
+          "geregnet"
+        ],
+        0,
+        "Hiện tại ngôi es: regnet.",
+        "verb"
+      ],
+      [
+        "Ich ziehe eine Jacke ___.",
+        [
+          "an",
+          "auf",
+          "aus",
+          "ein"
+        ],
+        0,
+        "anziehen là động từ tách; an về cuối.",
+        "separable"
+      ],
+      [
+        "Mệnh đề với weil có động từ chia ở đâu?",
+        [
+          "Vị trí 2",
+          "Ngay sau weil",
+          "Cuối mệnh đề",
+          "Trước chủ ngữ"
+        ],
+        2,
+        "weil mở mệnh đề phụ: động từ chia về cuối.",
+        "syntax"
+      ],
+      [
+        "“der Regenschirm” là gì?",
+        [
+          "Khăn quàng",
+          "Áo măng tô",
+          "Ô/dù",
+          "Găng tay"
+        ],
+        2,
+        "Regenschirm = umbrella.",
+        "vocabulary"
+      ],
+      [
+        "Chọn câu mệnh lệnh thân mật đúng.",
+        [
+          "Nimm einen Schirm mit!",
+          "Nimmst einen Schirm mit!",
+          "Du nimm mit einen Schirm!",
+          "Nehmen einen Schirm mit!"
+        ],
+        0,
+        "Mệnh lệnh du: Nimm ... mit!",
+        "imperative"
+      ],
+      [
+        "Từ nào có nghĩa ‘thời tiết’?",
+        [
+          "die Sonne",
+          "das Wetter",
+          "der Regen",
+          "der Wind"
+        ],
+        1,
+        "das Wetter = thời tiết (English: weather).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘mặt trời/nắng’?",
+        [
+          "die Jacke",
+          "der Regen",
+          "der Wind",
+          "die Sonne"
+        ],
+        3,
+        "die Sonne = mặt trời/nắng (English: sun).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘mưa’?",
+        [
+          "der Wind",
+          "der Regen",
+          "die Jacke",
+          "der Mantel"
+        ],
+        1,
+        "der Regen = mưa (English: rain).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘gió’?",
+        [
+          "der Schal",
+          "die Jacke",
+          "der Mantel",
+          "der Wind"
+        ],
+        3,
+        "der Wind = gió (English: wind).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘áo khoác’?",
+        [
+          "der Mantel",
+          "die Jacke",
+          "der Schal",
+          "der Regenschirm"
+        ],
+        1,
+        "die Jacke = áo khoác (English: jacket).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: heute / es / kalt / ist",
+        "tokens": [
+          "Heute",
+          "ist",
+          "es",
+          "kalt"
+        ],
+        "answer": "Heute ist es kalt.",
+        "vi": "Hôm nay trời lạnh."
+      },
+      {
+        "prompt": "Sắp xếp: ich / eine Jacke / ziehe / an",
+        "tokens": [
+          "Ich",
+          "ziehe",
+          "eine",
+          "Jacke",
+          "an"
+        ],
+        "answer": "Ich ziehe eine Jacke an.",
+        "vi": "Tôi mặc một chiếc áo khoác."
+      },
+      {
+        "prompt": "Sắp xếp: weil / regnet / es",
+        "tokens": [
+          "weil",
+          "es",
+          "regnet"
+        ],
+        "answer": "weil es regnet",
+        "vi": "vì trời mưa."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Hôm nay trời lạnh và có gió.",
+        "model": "Heute ist es kalt und windig.",
+        "accepted": [
+          "Heute ist es kalt und windig."
+        ],
+        "focus": "es ist + tính từ."
+      },
+      {
+        "prompt": "Tôi mang theo một chiếc ô vì trời mưa.",
+        "model": "Ich nehme einen Regenschirm mit, weil es regnet.",
+        "accepted": [
+          "Ich nehme einen Regenschirm mit, weil es regnet."
+        ],
+        "focus": "mitnehmen là động từ tách; weil + động từ cuối."
+      },
+      {
+        "prompt": "Hãy mặc áo khoác vào! (thân mật)",
+        "model": "Zieh eine Jacke an!",
+        "accepted": [
+          "Zieh eine Jacke an!"
+        ],
+        "focus": "Mệnh lệnh du với động từ tách anziehen."
+      }
+    ],
+    "summary": "Miêu tả thời tiết bằng es ist + tính từ hoặc động từ thời tiết; chú ý tiền tố của động từ tách và vị trí động từ cuối trong mệnh đề weil."
+  },
+  {
+    "id": "A2-01",
+    "title": "Trải nghiệm và cuối tuần đã qua",
+    "topic": "Erlebnisse",
+    "level": "A2",
+    "goal": "Kể trải nghiệm gần đây bằng Perfekt; chọn đúng haben/sein và Partizip II.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening"
+    ],
+    "patterns": [
+      [
+        "Ich habe meine Freunde besucht.",
+        "Tôi đã thăm bạn bè.",
+        "Phần lớn ngoại động từ dùng haben; Partizip II thường đặt cuối câu.",
+        "Most transitive verbs form the Perfekt with haben; the past participle goes to the end."
+      ],
+      [
+        "Wir sind nach München gefahren.",
+        "Chúng tôi đã đi đến Munich.",
+        "Động từ chỉ di chuyển/thay đổi trạng thái thường dùng sein.",
+        "Verbs of movement or change of state commonly use sein as the auxiliary."
+      ],
+      [
+        "Am Sonntag habe ich lange ausgeschlafen.",
+        "Chủ nhật tôi đã ngủ nướng lâu.",
+        "ausgeschlafen là Partizip II của ausschlafen; động từ tách có ge nằm giữa tiền tố và gốc trong dạng phân từ.",
+        "For separable verbs, ge appears between prefix and stem: aufstehen → aufgestanden."
+      ]
+    ],
+    "words": [
+      [
+        "das",
+        "Erlebnis",
+        "die Erlebnisse",
+        "trải nghiệm",
+        "experience",
+        "✨"
+      ],
+      [
+        "der",
+        "Ausflug",
+        "die Ausflüge",
+        "chuyến đi chơi",
+        "excursion",
+        "🚌"
+      ],
+      [
+        "besuchen",
+        "",
+        "",
+        "thăm",
+        "to visit",
+        "👋"
+      ],
+      [
+        "fahren",
+        "",
+        "",
+        "đi/di chuyển",
+        "to travel/go",
+        "🚆"
+      ],
+      [
+        "bleiben",
+        "",
+        "",
+        "ở lại",
+        "to stay",
+        "🏨"
+      ],
+      [
+        "unternehmen",
+        "",
+        "",
+        "thực hiện/đi làm gì đó",
+        "to do/undertake",
+        "🗺️"
+      ],
+      [
+        "der",
+        "Besuch",
+        "die Besuche",
+        "chuyến thăm",
+        "visit",
+        "🏠"
+      ],
+      [
+        "das",
+        "Museum",
+        "die Museen",
+        "bảo tàng",
+        "museum",
+        "🏛️"
+      ],
+      [
+        "spannend",
+        "",
+        "",
+        "hấp dẫn",
+        "exciting",
+        "⚡"
+      ],
+      [
+        "gestern",
+        "",
+        "",
+        "hôm qua",
+        "yesterday",
+        "📆"
+      ],
+      [
+        "letzte Woche",
+        "",
+        "",
+        "tuần trước",
+        "last week",
+        "🗓️"
+      ],
+      [
+        "zum Glück",
+        "",
+        "",
+        "may mà",
+        "luckily",
+        "🍀"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Was hast du am Wochenende gemacht?",
+        "vi": "Cuối tuần bạn đã làm gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich habe meine Cousine besucht.",
+        "vi": "Tôi đã thăm chị/em họ."
+      },
+      {
+        "speaker": "A",
+        "de": "Seid ihr auch in die Stadt gefahren?",
+        "vi": "Các bạn cũng đã đi vào trung tâm à?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, aber es hat stark geregnet. Deshalb sind wir früh nach Hause gefahren.",
+        "vi": "Đúng vậy, nhưng trời mưa to. Vì thế chúng tôi đã về nhà sớm."
+      }
+    ],
+    "reading": {
+      "title": "Ein Wochenende in Dresden",
+      "text": "Am Samstag ist Lea mit dem Zug nach Dresden gefahren. Sie hat ein Museum besucht und am Abend in einem kleinen Restaurant gegessen. Am Sonntag hat es stark geregnet. Deshalb ist sie im Hotel geblieben und hat ein Buch gelesen. Die Reise war trotzdem sehr schön.",
+      "translation": "Thứ Bảy Lea đi tàu đến Dresden. Cô đã thăm một bảo tàng và buổi tối ăn ở một nhà hàng nhỏ. Chủ nhật trời mưa to. Vì vậy cô ở lại khách sạn và đọc một cuốn sách. Dù vậy chuyến đi vẫn rất đẹp.",
+      "questions": [
+        [
+          "Wie ist Lea nach Dresden gefahren?",
+          [
+            "Mit dem Auto",
+            "Mit dem Zug",
+            "Mit dem Flugzeug"
+          ],
+          1,
+          "Sie ist mit dem Zug gefahren."
+        ],
+        [
+          "Was hat sie am Samstag besucht?",
+          [
+            "Ein Museum",
+            "Ein Schloss",
+            "Ein Konzert"
+          ],
+          0,
+          "Sie hat ein Museum besucht."
+        ],
+        [
+          "Warum ist sie am Sonntag im Hotel geblieben?",
+          [
+            "Sie war krank.",
+            "Es hat stark geregnet.",
+            "Sie hatte keine Zeit."
+          ],
+          1,
+          "Es hat stark geregnet."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Ich ___ meine Tante besucht.",
+        [
+          "bin",
+          "habe",
+          "ist",
+          "hat"
+        ],
+        1,
+        "besuchen là ngoại động từ → haben.",
+        "grammar"
+      ],
+      [
+        "Wir ___ nach Berlin gefahren.",
+        [
+          "haben",
+          "sind",
+          "hat",
+          "seid"
+        ],
+        1,
+        "fahren chỉ di chuyển đến nơi → sein ở Perfekt.",
+        "grammar"
+      ],
+      [
+        "Partizip II của besuchen là gì?",
+        [
+          "gebesucht",
+          "besucht",
+          "besuchen",
+          "besuchtest"
+        ],
+        1,
+        "Động từ có tiền tố không tách be- không thêm ge: besucht.",
+        "verb"
+      ],
+      [
+        "Chọn câu Perfekt đúng.",
+        [
+          "Ich habe gestern nach Hause gegangen.",
+          "Ich bin gestern nach Hause gegangen.",
+          "Ich ist gestern nach Hause gegangen.",
+          "Ich gegangen bin gestern."
+        ],
+        1,
+        "gehen dùng sein; Partizip II ở cuối.",
+        "syntax"
+      ],
+      [
+        "Từ nào diễn đạt “tuần trước”?",
+        [
+          "letzte Woche",
+          "nächste Woche",
+          "jeden Tag",
+          "seit gestern"
+        ],
+        0,
+        "letzte Woche = last week.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘trải nghiệm’?",
+        [
+          "der Ausflug",
+          "das Erlebnis",
+          "besuchen",
+          "fahren"
+        ],
+        1,
+        "das Erlebnis = trải nghiệm (English: experience).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘chuyến đi chơi’?",
+        [
+          "bleiben",
+          "besuchen",
+          "fahren",
+          "der Ausflug"
+        ],
+        3,
+        "der Ausflug = chuyến đi chơi (English: excursion).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘thăm’?",
+        [
+          "fahren",
+          "besuchen",
+          "bleiben",
+          "unternehmen"
+        ],
+        1,
+        "besuchen = thăm (English: to visit).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đi/di chuyển’?",
+        [
+          "der Besuch",
+          "bleiben",
+          "unternehmen",
+          "fahren"
+        ],
+        3,
+        "fahren = đi/di chuyển (English: to travel/go).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ở lại’?",
+        [
+          "unternehmen",
+          "bleiben",
+          "der Besuch",
+          "das Museum"
+        ],
+        1,
+        "bleiben = ở lại (English: to stay).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: habe / ich / ein Museum / besucht",
+        "tokens": [
+          "besucht",
+          "ein",
+          "ich",
+          "Museum",
+          "habe"
+        ],
+        "answer": "Ich habe ein Museum besucht.",
+        "vi": "Tôi đã thăm một bảo tàng."
+      },
+      {
+        "prompt": "Sắp xếp: sind / nach Hause / wir / gefahren",
+        "tokens": [
+          "gefahren",
+          "wir",
+          "nach",
+          "Hause",
+          "sind"
+        ],
+        "answer": "Wir sind nach Hause gefahren.",
+        "vi": "Chúng tôi đã về nhà."
+      },
+      {
+        "prompt": "Sắp xếp: am Sonntag / geblieben / sie / ist",
+        "tokens": [
+          "sie",
+          "ist",
+          "am",
+          "Sonntag",
+          "geblieben"
+        ],
+        "answer": "Sie ist am Sonntag geblieben.",
+        "vi": "Chủ nhật cô ấy đã ở lại."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Hôm qua tôi đã thăm bạn tôi.",
+        "model": "Gestern habe ich meinen Freund besucht.",
+        "accepted": [
+          "Gestern habe ich meinen Freund besucht."
+        ],
+        "focus": "Perfekt với haben; besuchen → besucht."
+      },
+      {
+        "prompt": "Chúng tôi đã đi đến Hamburg.",
+        "model": "Wir sind nach Hamburg gefahren.",
+        "accepted": [
+          "Wir sind nach Hamburg gefahren."
+        ],
+        "focus": "fahren → sein + gefahren."
+      },
+      {
+        "prompt": "Tôi đã đọc một cuốn sách.",
+        "model": "Ich habe ein Buch gelesen.",
+        "accepted": [
+          "Ich habe ein Buch gelesen."
+        ],
+        "focus": "lesen → gelesen; haben."
+      }
+    ],
+    "summary": "Perfekt: haben/sein ở vị trí 2, Partizip II ở cuối. Chọn trợ động từ theo đặc tính động từ; không chỉ dựa vào việc câu có “di chuyển” theo nghĩa tiếng Việt."
+  },
+  {
+    "id": "A2-02",
+    "title": "Thích, không thích và giúp đỡ",
+    "topic": "Gefallen und Helfen",
+    "level": "A2",
+    "goal": "Dùng Dativ sau gefallen, helfen và các đại từ mir/dir/ihm/ihr/uns/euch/ihnen.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "speaking"
+    ],
+    "patterns": [
+      [
+        "Die Stadt gefällt mir.",
+        "Tôi thích thành phố này.",
+        "Cấu trúc gefallen + Dativ: thứ được thích là chủ ngữ ngữ pháp; người thích ở Dativ.",
+        "“Gefallen” takes a dative experiencer: the thing liked is the grammatical subject."
+      ],
+      [
+        "Kannst du mir bitte helfen?",
+        "Bạn có thể giúp tôi không?",
+        "helfen đi với Dativ; mir là Dativ của ich.",
+        "“helfen” governs the dative case: ich → mir, du → dir."
+      ],
+      [
+        "Das Buch gehört meiner Schwester.",
+        "Cuốn sách thuộc về chị/em gái tôi.",
+        "gehören + Dativ chỉ người sở hữu; meiner Schwester là Dativ giống cái.",
+        "“gehören” also takes a dative complement to identify the owner."
+      ]
+    ],
+    "words": [
+      [
+        "gefallen",
+        "",
+        "",
+        "làm ai đó thích",
+        "to please / be liked",
+        "❤️"
+      ],
+      [
+        "helfen",
+        "",
+        "",
+        "giúp đỡ",
+        "to help",
+        "🤝"
+      ],
+      [
+        "gehören",
+        "",
+        "",
+        "thuộc về",
+        "to belong to",
+        "🔑"
+      ],
+      [
+        "mir",
+        "",
+        "",
+        "cho tôi / tôi (Dativ)",
+        "to me",
+        "🙋"
+      ],
+      [
+        "dir",
+        "",
+        "",
+        "cho bạn / bạn (Dativ)",
+        "to you",
+        "👉"
+      ],
+      [
+        "ihm",
+        "",
+        "",
+        "cho anh ấy / nó (Dativ)",
+        "to him/it",
+        "👨"
+      ],
+      [
+        "ihr",
+        "",
+        "",
+        "cho cô ấy (Dativ)",
+        "to her",
+        "👩"
+      ],
+      [
+        "die",
+        "Erfahrung",
+        "die Erfahrungen",
+        "kinh nghiệm",
+        "experience",
+        "🧠"
+      ],
+      [
+        "die",
+        "Meinung",
+        "die Meinungen",
+        "ý kiến",
+        "opinion",
+        "💬"
+      ],
+      [
+        "nützlich",
+        "",
+        "",
+        "hữu ích",
+        "useful",
+        "🧰"
+      ],
+      [
+        "freundlich",
+        "",
+        "",
+        "thân thiện",
+        "friendly",
+        "😊"
+      ],
+      [
+        "der",
+        "Nachbar",
+        "die Nachbarn",
+        "hàng xóm",
+        "neighbour",
+        "🏘️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie gefällt dir die neue Stadt?",
+        "vi": "Bạn thấy thành phố mới thế nào?"
+      },
+      {
+        "speaker": "B",
+        "de": "Sie gefällt mir sehr gut. Die Leute sind freundlich.",
+        "vi": "Tôi rất thích. Mọi người thân thiện."
+      },
+      {
+        "speaker": "A",
+        "de": "Kannst du mir bei der Anmeldung helfen?",
+        "vi": "Bạn có thể giúp tôi làm thủ tục đăng ký không?"
+      },
+      {
+        "speaker": "B",
+        "de": "Natürlich. Ich helfe dir gern.",
+        "vi": "Tất nhiên. Tôi rất sẵn lòng giúp bạn."
+      }
+    ],
+    "reading": {
+      "title": "Ein hilfsbereiter Nachbar",
+      "text": "Frau Nguyen ist neu im Haus. Ihr Nachbar Herr Weber hilft ihr beim Ausfüllen eines Formulars. Die Nachbarschaft gefällt Frau Nguyen, weil die Menschen freundlich sind. Das Wörterbuch gehört ihrer Tochter, aber sie darf es benutzen.",
+      "translation": "Bà Nguyen mới chuyển đến tòa nhà. Người hàng xóm Weber giúp bà điền một biểu mẫu. Bà Nguyen thích khu dân cư này vì mọi người thân thiện. Cuốn từ điển thuộc về con gái bà, nhưng bà được phép sử dụng nó.",
+      "questions": [
+        [
+          "Wer hilft Frau Nguyen?",
+          [
+            "Ihre Tochter",
+            "Herr Weber",
+            "Der Arzt"
+          ],
+          1,
+          "Herr Weber hilft ihr."
+        ],
+        [
+          "Was gefällt Frau Nguyen?",
+          [
+            "Die Nachbarschaft",
+            "Das Formular",
+            "Das Wetter"
+          ],
+          0,
+          "Die Nachbarschaft gefällt ihr."
+        ],
+        [
+          "Wem gehört das Wörterbuch?",
+          [
+            "Herrn Weber",
+            "Frau Nguyen",
+            "Ihrer Tochter"
+          ],
+          2,
+          "Es gehört ihrer Tochter."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Die Musik gefällt ___.",
+        [
+          "ich",
+          "mich",
+          "mir",
+          "mein"
+        ],
+        2,
+        "gefallen + Dativ; ich → mir.",
+        "case"
+      ],
+      [
+        "Kannst du ___ helfen?",
+        [
+          "ich",
+          "mich",
+          "mir",
+          "mein"
+        ],
+        2,
+        "helfen + Dativ; ich → mir.",
+        "case"
+      ],
+      [
+        "Das Auto gehört ___ Vater.",
+        [
+          "mein",
+          "meinen",
+          "meinem",
+          "meiner"
+        ],
+        2,
+        "Vater giống đực, Dativ: meinem Vater.",
+        "case"
+      ],
+      [
+        "Chọn câu đúng.",
+        [
+          "Ich gefalle die Stadt.",
+          "Die Stadt gefällt mir.",
+          "Die Stadt gefallen mir.",
+          "Mir gefallt die Stadt."
+        ],
+        1,
+        "Die Stadt số ít nên gefällt; người thích ở Dativ mir.",
+        "syntax"
+      ],
+      [
+        "Dativ của du là gì?",
+        [
+          "dich",
+          "dir",
+          "dein",
+          "du"
+        ],
+        1,
+        "Personal pronoun: du → dir (Dativ).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘làm ai đó thích’?",
+        [
+          "helfen",
+          "gefallen",
+          "gehören",
+          "mir"
+        ],
+        1,
+        "gefallen = làm ai đó thích (English: to please / be liked).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘giúp đỡ’?",
+        [
+          "dir",
+          "gehören",
+          "mir",
+          "helfen"
+        ],
+        3,
+        "helfen = giúp đỡ (English: to help).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘thuộc về’?",
+        [
+          "mir",
+          "gehören",
+          "dir",
+          "ihm"
+        ],
+        1,
+        "gehören = thuộc về (English: to belong to).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘cho tôi / tôi (Dativ)’?",
+        [
+          "ihr",
+          "dir",
+          "ihm",
+          "mir"
+        ],
+        3,
+        "mir = cho tôi / tôi (Dativ) (English: to me).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘cho bạn / bạn (Dativ)’?",
+        [
+          "ihm",
+          "dir",
+          "ihr",
+          "die Erfahrung"
+        ],
+        1,
+        "dir = cho bạn / bạn (Dativ) (English: to you).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: gefällt / mir / die Wohnung",
+        "tokens": [
+          "die",
+          "Wohnung",
+          "mir",
+          "gefällt"
+        ],
+        "answer": "Die Wohnung gefällt mir.",
+        "vi": "Tôi thích căn hộ này."
+      },
+      {
+        "prompt": "Sắp xếp: helfen / Kannst / mir / du",
+        "tokens": [
+          "du",
+          "mir",
+          "Kannst",
+          "helfen"
+        ],
+        "answer": "Kannst du mir helfen?",
+        "vi": "Bạn có thể giúp tôi không?"
+      },
+      {
+        "prompt": "Sắp xếp: gehört / meiner Mutter / das Buch",
+        "tokens": [
+          "meiner",
+          "Mutter",
+          "das",
+          "Buch",
+          "gehört"
+        ],
+        "answer": "Das Buch gehört meiner Mutter.",
+        "vi": "Cuốn sách thuộc về mẹ tôi."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi thích thành phố này.",
+        "model": "Die Stadt gefällt mir.",
+        "accepted": [
+          "Die Stadt gefällt mir."
+        ],
+        "focus": "gefallen + Dativ."
+      },
+      {
+        "prompt": "Bạn có thể giúp tôi không?",
+        "model": "Kannst du mir helfen?",
+        "accepted": [
+          "Kannst du mir helfen?"
+        ],
+        "focus": "helfen + Dativ."
+      },
+      {
+        "prompt": "Chiếc xe thuộc về anh trai tôi.",
+        "model": "Das Auto gehört meinem Bruder.",
+        "accepted": [
+          "Das Auto gehört meinem Bruder."
+        ],
+        "focus": "Dativ giống đực: meinem Bruder."
+      }
+    ],
+    "summary": "Một số động từ thường đi với Dativ như gefallen, helfen, gehören. Ghi nhớ đại từ Dativ theo cặp: ich–mir, du–dir, er–ihm, sie–ihr, wir–uns."
+  },
+  {
+    "id": "A2-03",
+    "title": "Sắp xếp đồ đạc và vị trí",
+    "topic": "Einrichten",
+    "level": "A2",
+    "goal": "Phân biệt Wo? và Wohin? với giới từ hai chiều; dùng stellen/legen/hängen.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Das Buch liegt auf dem Tisch.",
+        "Cuốn sách nằm trên bàn.",
+        "liegt mô tả vị trí tĩnh; auf + Dativ khi trả lời Wo?",
+        "Static position (Wo?) uses dative with two-way prepositions."
+      ],
+      [
+        "Ich lege das Buch auf den Tisch.",
+        "Tôi đặt cuốn sách lên bàn.",
+        "legen diễn tả đặt theo chiều ngang và có hướng; auf + Akkusativ khi trả lời Wohin?",
+        "Direction or placement toward a destination (Wohin?) uses accusative."
+      ],
+      [
+        "Die Lampe hängt über dem Bett.",
+        "Đèn treo phía trên giường.",
+        "hängen có thể diễn tả trạng thái hoặc hành động; ngữ cảnh và câu hỏi xác định cách.",
+        "“hängen” can describe a state or an action; the question determines the case."
+      ]
+    ],
+    "words": [
+      [
+        "liegen",
+        "",
+        "",
+        "nằm",
+        "to lie",
+        "📘"
+      ],
+      [
+        "legen",
+        "",
+        "",
+        "đặt nằm",
+        "to lay",
+        "📥"
+      ],
+      [
+        "stehen",
+        "",
+        "",
+        "đứng/ở vị trí",
+        "to stand",
+        "🪑"
+      ],
+      [
+        "stellen",
+        "",
+        "",
+        "đặt đứng",
+        "to put upright",
+        "📦"
+      ],
+      [
+        "hängen",
+        "",
+        "",
+        "treo / ở trạng thái treo",
+        "to hang",
+        "🖼️"
+      ],
+      [
+        "die",
+        "Wand",
+        "die Wände",
+        "bức tường",
+        "wall",
+        "🧱"
+      ],
+      [
+        "der",
+        "Teppich",
+        "die Teppiche",
+        "thảm",
+        "carpet",
+        "🧶"
+      ],
+      [
+        "das",
+        "Regal",
+        "die Regale",
+        "kệ",
+        "shelf",
+        "📚"
+      ],
+      [
+        "zwischen",
+        "",
+        "",
+        "ở giữa",
+        "between",
+        "↔️"
+      ],
+      [
+        "unter",
+        "",
+        "",
+        "ở dưới",
+        "under",
+        "⬇️"
+      ],
+      [
+        "über",
+        "",
+        "",
+        "ở phía trên",
+        "above",
+        "⬆️"
+      ],
+      [
+        "gegenüber",
+        "",
+        "",
+        "đối diện",
+        "opposite",
+        "↔️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wo steht das Regal?",
+        "vi": "Cái kệ đang ở đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Es steht neben der Tür.",
+        "vi": "Nó ở cạnh cửa."
+      },
+      {
+        "speaker": "A",
+        "de": "Wohin stellst du den Sessel?",
+        "vi": "Bạn sẽ đặt ghế bành đi đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich stelle ihn zwischen das Sofa und das Fenster.",
+        "vi": "Tôi đặt nó giữa ghế sofa và cửa sổ."
+      }
+    ],
+    "reading": {
+      "title": "Das Arbeitszimmer",
+      "text": "Im Arbeitszimmer steht ein Regal an der Wand. Die Bücher liegen auf den Regalböden. Ein kleiner Teppich liegt unter dem Schreibtisch. Neben dem Fenster hängt ein Bild. Heute stellt Paul den Sessel zwischen den Schreibtisch und die Tür.",
+      "translation": "Trong phòng làm việc có một cái kệ sát tường. Sách nằm trên các ngăn kệ. Một tấm thảm nhỏ nằm dưới bàn làm việc. Một bức tranh treo cạnh cửa sổ. Hôm nay Paul đặt ghế bành vào giữa bàn làm việc và cửa.",
+      "questions": [
+        [
+          "Wo liegt der Teppich?",
+          [
+            "Unter dem Schreibtisch",
+            "Auf dem Tisch",
+            "Neben der Tür"
+          ],
+          0,
+          "Er liegt unter dem Schreibtisch."
+        ],
+        [
+          "Was hängt neben dem Fenster?",
+          [
+            "Ein Regal",
+            "Ein Bild",
+            "Eine Lampe"
+          ],
+          1,
+          "Ein Bild hängt neben dem Fenster."
+        ],
+        [
+          "Wohin stellt Paul den Sessel?",
+          [
+            "An die Wand",
+            "Zwischen Schreibtisch und Tür",
+            "Unter den Tisch"
+          ],
+          1,
+          "Er stellt ihn zwischen den Schreibtisch und die Tür."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Wo liegt das Buch? – Es liegt auf ___ Tisch.",
+        [
+          "den",
+          "dem",
+          "der",
+          "das"
+        ],
+        1,
+        "Wo? → Dativ: auf dem Tisch.",
+        "case"
+      ],
+      [
+        "Wohin legst du das Buch? – Auf ___ Tisch.",
+        [
+          "dem",
+          "den",
+          "der",
+          "des"
+        ],
+        1,
+        "Wohin? → Akkusativ: auf den Tisch.",
+        "case"
+      ],
+      [
+        "Chọn cặp động từ đúng: “đang nằm” / “đặt nằm”.",
+        [
+          "legen / liegen",
+          "liegen / legen",
+          "stellen / stehen",
+          "hängen / legen"
+        ],
+        1,
+        "liegen = state; legen = action of placing horizontally.",
+        "vocabulary"
+      ],
+      [
+        "Das Bild hängt ___ der Wand.",
+        [
+          "an",
+          "auf",
+          "in",
+          "durch"
+        ],
+        0,
+        "an der Wand = trên/sát mặt tường, vị trí tĩnh Dativ.",
+        "preposition"
+      ],
+      [
+        "Wohin stellst du den Stuhl? – Neben ___ Tisch.",
+        [
+          "dem",
+          "den",
+          "des",
+          "der"
+        ],
+        1,
+        "Wohin? → Akkusativ: neben den Tisch.",
+        "case"
+      ],
+      [
+        "Từ nào có nghĩa ‘nằm’?",
+        [
+          "legen",
+          "liegen",
+          "stehen",
+          "stellen"
+        ],
+        1,
+        "liegen = nằm (English: to lie).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đặt nằm’?",
+        [
+          "hängen",
+          "stehen",
+          "stellen",
+          "legen"
+        ],
+        3,
+        "legen = đặt nằm (English: to lay).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đứng/ở vị trí’?",
+        [
+          "stellen",
+          "stehen",
+          "hängen",
+          "die Wand"
+        ],
+        1,
+        "stehen = đứng/ở vị trí (English: to stand).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đặt đứng’?",
+        [
+          "der Teppich",
+          "hängen",
+          "die Wand",
+          "stellen"
+        ],
+        3,
+        "stellen = đặt đứng (English: to put upright).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘treo / ở trạng thái treo’?",
+        [
+          "die Wand",
+          "hängen",
+          "der Teppich",
+          "das Regal"
+        ],
+        1,
+        "hängen = treo / ở trạng thái treo (English: to hang).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: auf dem Tisch / liegt / das Buch",
+        "tokens": [
+          "das",
+          "Buch",
+          "auf",
+          "dem",
+          "Tisch",
+          "liegt"
+        ],
+        "answer": "Das Buch liegt auf dem Tisch.",
+        "vi": "Cuốn sách nằm trên bàn."
+      },
+      {
+        "prompt": "Sắp xếp: auf den Tisch / lege / Ich / das Buch",
+        "tokens": [
+          "das",
+          "Buch",
+          "Ich",
+          "lege",
+          "auf",
+          "den",
+          "Tisch"
+        ],
+        "answer": "Ich lege das Buch auf den Tisch.",
+        "vi": "Tôi đặt cuốn sách lên bàn."
+      },
+      {
+        "prompt": "Sắp xếp: zwischen die Stühle / stellt / er / den Tisch",
+        "tokens": [
+          "er",
+          "den",
+          "Tisch",
+          "stellt",
+          "zwischen",
+          "die",
+          "Stühle"
+        ],
+        "answer": "Er stellt den Tisch zwischen die Stühle.",
+        "vi": "Anh ấy đặt bàn vào giữa các ghế."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Cuốn sách nằm trên bàn.",
+        "model": "Das Buch liegt auf dem Tisch.",
+        "accepted": [
+          "Das Buch liegt auf dem Tisch."
+        ],
+        "focus": "Wo? + Dativ."
+      },
+      {
+        "prompt": "Tôi đặt cuốn sách lên bàn.",
+        "model": "Ich lege das Buch auf den Tisch.",
+        "accepted": [
+          "Ich lege das Buch auf den Tisch."
+        ],
+        "focus": "Wohin? + Akkusativ."
+      },
+      {
+        "prompt": "Bức tranh treo trên tường.",
+        "model": "Das Bild hängt an der Wand.",
+        "accepted": [
+          "Das Bild hängt an der Wand."
+        ],
+        "focus": "Vị trí tĩnh: an + Dativ."
+      }
+    ],
+    "summary": "Với Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen): Wo? thường dùng Dativ; Wohin? dùng Akkusativ. Học theo cặp trạng thái/hành động: liegen–legen, stehen–stellen."
+  },
+  {
+    "id": "B1-01",
+    "title": "Tiểu sử và những cột mốc",
+    "topic": "Lebensläufe",
+    "level": "B1",
+    "goal": "Kể lại quá trình học tập, công việc và mốc thời gian bằng Präteritum và Perfekt.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Nach dem Studium arbeitete sie in einer Agentur.",
+        "Sau khi học xong đại học, cô ấy làm việc tại một công ty agency.",
+        "Präteritum thường dùng trong văn kể; động từ yếu thêm -te.",
+        "Simple past (Präteritum) is common in written narratives; weak verbs typically add -te."
+      ],
+      [
+        "Von 2019 bis 2022 war er in Köln tätig.",
+        "Từ 2019 đến 2022 anh ấy làm việc tại Cologne.",
+        "war là Präteritum của sein; cấu trúc von...bis diễn đạt khoảng thời gian.",
+        "“war” is the Präteritum of sein; von … bis marks a time span."
+      ],
+      [
+        "Seitdem hat sie viel Berufserfahrung gesammelt.",
+        "Từ đó đến nay cô ấy đã tích lũy nhiều kinh nghiệm nghề nghiệp.",
+        "seitdem nối sự kiện trước với khoảng thời gian kéo dài đến hiện tại; Perfekt nhấn mạnh kết quả.",
+        "“Seitdem” links a past starting point to a period continuing into the present."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Lebenslauf",
+        "die Lebensläufe",
+        "sơ yếu lý lịch/CV",
+        "CV",
+        "📄"
+      ],
+      [
+        "die",
+        "Ausbildung",
+        "die Ausbildungen",
+        "đào tạo nghề",
+        "vocational training",
+        "🧰"
+      ],
+      [
+        "das",
+        "Studium",
+        "die Studien",
+        "việc học đại học",
+        "university studies",
+        "🎓"
+      ],
+      [
+        "die",
+        "Berufserfahrung",
+        "die Berufserfahrungen",
+        "kinh nghiệm nghề nghiệp",
+        "work experience",
+        "💼"
+      ],
+      [
+        "die",
+        "Bewerbung",
+        "die Bewerbungen",
+        "hồ sơ ứng tuyển",
+        "application",
+        "✉️"
+      ],
+      [
+        "die",
+        "Kenntnis",
+        "die Kenntnisse",
+        "kiến thức/kỹ năng",
+        "knowledge/skills",
+        "🧠"
+      ],
+      [
+        "abschließen",
+        "",
+        "",
+        "hoàn thành",
+        "to complete",
+        "✅"
+      ],
+      [
+        "sich bewerben",
+        "",
+        "",
+        "ứng tuyển",
+        "to apply",
+        "📨"
+      ],
+      [
+        "tätig",
+        "",
+        "",
+        "đang làm việc trong lĩnh vực",
+        "active/working as",
+        "🛠️"
+      ],
+      [
+        "anschließend",
+        "",
+        "",
+        "sau đó",
+        "subsequently",
+        "➡️"
+      ],
+      [
+        "die",
+        "Abteilung",
+        "die Abteilungen",
+        "phòng ban",
+        "department",
+        "🏢"
+      ],
+      [
+        "die",
+        "Verantwortung",
+        "die Verantwortungen",
+        "trách nhiệm",
+        "responsibility",
+        "🎯"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Was haben Sie nach dem Studium gemacht?",
+        "vi": "Sau khi tốt nghiệp đại học, anh/chị đã làm gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Zuerst arbeitete ich zwei Jahre im Vertrieb.",
+        "vi": "Đầu tiên tôi làm kinh doanh hai năm."
+      },
+      {
+        "speaker": "A",
+        "de": "Und was machten Sie anschließend?",
+        "vi": "Sau đó anh/chị làm gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Danach wechselte ich in die Produktentwicklung. Seitdem habe ich viel Erfahrung gesammelt.",
+        "vi": "Sau đó tôi chuyển sang phát triển sản phẩm. Từ đó đến nay tôi đã tích lũy nhiều kinh nghiệm."
+      }
+    ],
+    "reading": {
+      "title": "Beruflicher Werdegang",
+      "text": "Nach dem Schulabschluss begann Daniel eine Ausbildung zum Industriekaufmann. 2018 schloss er die Ausbildung ab und arbeitete zunächst im Einkauf. Drei Jahre später wechselte er in den Vertrieb. Seitdem hat er mehrere internationale Projekte betreut und seine Sprachkenntnisse verbessert.",
+      "translation": "Sau khi tốt nghiệp phổ thông, Daniel bắt đầu học nghề nhân viên quản trị công nghiệp. Năm 2018 anh hoàn thành khóa học và ban đầu làm trong bộ phận mua hàng. Ba năm sau anh chuyển sang kinh doanh. Từ đó đến nay anh đã phụ trách nhiều dự án quốc tế và cải thiện khả năng ngôn ngữ.",
+      "questions": [
+        [
+          "Welche Ausbildung machte Daniel?",
+          [
+            "Industriekaufmann",
+            "Koch",
+            "Mechaniker"
+          ],
+          0,
+          "Er begann eine Ausbildung zum Industriekaufmann."
+        ],
+        [
+          "Wo arbeitete er zunächst?",
+          [
+            "Im Vertrieb",
+            "Im Einkauf",
+            "In der Produktion"
+          ],
+          1,
+          "Er arbeitete zunächst im Einkauf."
+        ],
+        [
+          "Was hat er seitdem gemacht?",
+          [
+            "Projekte betreut und Sprachen verbessert",
+            "Eine zweite Schule besucht",
+            "In eine andere Stadt gezogen"
+          ],
+          0,
+          "Die letzten beiden Aussagen stehen im letzten Satz."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Präteritum của arbeiten là gì?",
+        [
+          "arbeitete",
+          "gearbeitet",
+          "arbeit",
+          "arbeiteten"
+        ],
+        0,
+        "Động từ yếu: arbeiten → arbeitete (ich/er/sie).",
+        "verb"
+      ],
+      [
+        "Chọn dạng đúng: 2020 ___ er in Berlin tätig.",
+        [
+          "ist",
+          "war",
+          "wäre",
+          "gewesen"
+        ],
+        1,
+        "war là Präteritum của sein.",
+        "verb"
+      ],
+      [
+        "Seitdem ___ sie viel Erfahrung gesammelt.",
+        [
+          "ist",
+          "hat",
+          "war",
+          "wird"
+        ],
+        1,
+        "sammeln dùng haben trong Perfekt: hat gesammelt.",
+        "grammar"
+      ],
+      [
+        "Từ nối nào diễn đạt “sau đó/tiếp theo”?",
+        [
+          "anschließend",
+          "obwohl",
+          "während",
+          "dennoch"
+        ],
+        0,
+        "anschließend = subsequently.",
+        "vocabulary"
+      ],
+      [
+        "Chọn câu CV phù hợp văn phong trung tính.",
+        [
+          "Ich war voll krass im Job.",
+          "Ich war von 2021 bis 2023 im Einkauf tätig.",
+          "Ich mache Sachen.",
+          "Ich habe so gearbeitet."
+        ],
+        1,
+        "Câu chính xác, trung tính và có mốc thời gian.",
+        "register"
+      ],
+      [
+        "Từ nào có nghĩa ‘sơ yếu lý lịch/CV’?",
+        [
+          "die Ausbildung",
+          "der Lebenslauf",
+          "das Studium",
+          "die Berufserfahrung"
+        ],
+        1,
+        "der Lebenslauf = sơ yếu lý lịch/CV (English: CV).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đào tạo nghề’?",
+        [
+          "die Bewerbung",
+          "das Studium",
+          "die Berufserfahrung",
+          "die Ausbildung"
+        ],
+        3,
+        "die Ausbildung = đào tạo nghề (English: vocational training).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘việc học đại học’?",
+        [
+          "die Berufserfahrung",
+          "das Studium",
+          "die Bewerbung",
+          "die Kenntnis"
+        ],
+        1,
+        "das Studium = việc học đại học (English: university studies).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘kinh nghiệm nghề nghiệp’?",
+        [
+          "abschließen",
+          "die Bewerbung",
+          "die Kenntnis",
+          "die Berufserfahrung"
+        ],
+        3,
+        "die Berufserfahrung = kinh nghiệm nghề nghiệp (English: work experience).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘hồ sơ ứng tuyển’?",
+        [
+          "die Kenntnis",
+          "die Bewerbung",
+          "abschließen",
+          "sich bewerben"
+        ],
+        1,
+        "die Bewerbung = hồ sơ ứng tuyển (English: application).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: arbeitete / sie / in einer Agentur / anschließend",
+        "tokens": [
+          "Anschließend",
+          "arbeitete",
+          "sie",
+          "in",
+          "einer",
+          "Agentur"
+        ],
+        "answer": "Anschließend arbeitete sie in einer Agentur.",
+        "vi": "Sau đó cô ấy làm việc tại một công ty agency."
+      },
+      {
+        "prompt": "Sắp xếp: hat / Erfahrung / gesammelt / er / viel",
+        "tokens": [
+          "Er",
+          "hat",
+          "viel",
+          "Erfahrung",
+          "gesammelt"
+        ],
+        "answer": "Er hat viel Erfahrung gesammelt.",
+        "vi": "Anh ấy đã tích lũy nhiều kinh nghiệm."
+      },
+      {
+        "prompt": "Sắp xếp: von 2020 bis 2023 / tätig / war / ich",
+        "tokens": [
+          "Ich",
+          "war",
+          "von",
+          "2020",
+          "bis",
+          "2023",
+          "tätig"
+        ],
+        "answer": "Ich war von 2020 bis 2023 tätig.",
+        "vi": "Tôi làm việc trong giai đoạn 2020–2023."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Từ năm 2021 đến 2023 tôi làm việc trong bộ phận bán hàng.",
+        "model": "Von 2021 bis 2023 arbeitete ich im Vertrieb.",
+        "accepted": [
+          "Von 2021 bis 2023 arbeitete ich im Vertrieb."
+        ],
+        "focus": "Präteritum và mốc thời gian."
+      },
+      {
+        "prompt": "Sau đó tôi chuyển sang phát triển sản phẩm.",
+        "model": "Anschließend wechselte ich in die Produktentwicklung.",
+        "accepted": [
+          "Anschließend wechselte ich in die Produktentwicklung."
+        ],
+        "focus": "Động từ yếu: wechseln → wechselte."
+      },
+      {
+        "prompt": "Tôi đã tích lũy nhiều kinh nghiệm.",
+        "model": "Ich habe viel Erfahrung gesammelt.",
+        "accepted": [
+          "Ich habe viel Erfahrung gesammelt."
+        ],
+        "focus": "Perfekt với haben."
+      }
+    ],
+    "summary": "Trong CV và văn kể, Präteritum giúp thuật lại mốc sự nghiệp gọn gàng; Perfekt thường dùng để nói về trải nghiệm và kết quả còn liên quan đến hiện tại. Phân biệt văn phong trang trọng với khẩu ngữ."
+  },
+  {
+    "id": "B1-02",
+    "title": "Tuổi thơ và ký ức",
+    "topic": "Kindheit",
+    "level": "B1",
+    "goal": "Kể chuyện quá khứ và phân biệt als với wenn; nối các sự kiện theo trình tự.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Als ich zehn Jahre alt war, lebte ich auf dem Land.",
+        "Khi tôi mười tuổi, tôi sống ở vùng quê.",
+        "als dùng cho một thời điểm/khoảng thời gian xác định trong quá khứ; động từ xuống cuối mệnh đề phụ.",
+        "“Als” is used for a single period/event in the past; the finite verb moves to the end of the subordinate clause."
+      ],
+      [
+        "Wenn wir Ferien hatten, besuchten wir unsere Großeltern.",
+        "Mỗi khi được nghỉ, chúng tôi đến thăm ông bà.",
+        "wenn có thể diễn đạt hành động lặp lại; mệnh đề phụ kết thúc bằng động từ.",
+        "“Wenn” is used for repeated past situations as well as present/future conditions."
+      ],
+      [
+        "Bevor ich zur Schule ging, spielte ich draußen.",
+        "Trước khi đi học, tôi chơi ở ngoài.",
+        "bevor giới thiệu hành động xảy ra trước; mệnh đề phụ có động từ ở cuối.",
+        "“Bevor” introduces the earlier action; subordinate-clause word order sends the verb to the end."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Kindheit",
+        "die Kindheiten",
+        "tuổi thơ",
+        "childhood",
+        "🧒"
+      ],
+      [
+        "die",
+        "Erinnerung",
+        "die Erinnerungen",
+        "ký ức",
+        "memory",
+        "📷"
+      ],
+      [
+        "die",
+        "Ferien",
+        "die Ferien",
+        "kỳ nghỉ",
+        "holidays",
+        "🏖️"
+      ],
+      [
+        "die",
+        "Großeltern",
+        "die Großeltern",
+        "ông bà",
+        "grandparents",
+        "👵"
+      ],
+      [
+        "das",
+        "Dorf",
+        "die Dörfer",
+        "ngôi làng",
+        "village",
+        "🏡"
+      ],
+      [
+        "draußen",
+        "",
+        "",
+        "ở bên ngoài",
+        "outside",
+        "🌳"
+      ],
+      [
+        "früher",
+        "",
+        "",
+        "trước đây",
+        "formerly",
+        "⏳"
+      ],
+      [
+        "damals",
+        "",
+        "",
+        "hồi đó",
+        "back then",
+        "📆"
+      ],
+      [
+        "aufwachsen",
+        "",
+        "",
+        "lớn lên",
+        "to grow up",
+        "🌱"
+      ],
+      [
+        "erleben",
+        "",
+        "",
+        "trải qua",
+        "to experience",
+        "🎞️"
+      ],
+      [
+        "die",
+        "Schulzeit",
+        "die Schulzeiten",
+        "thời đi học",
+        "school years",
+        "🏫"
+      ],
+      [
+        "gemeinsam",
+        "",
+        "",
+        "cùng nhau",
+        "together",
+        "🤝"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wo bist du aufgewachsen?",
+        "vi": "Bạn lớn lên ở đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich bin in einem kleinen Dorf aufgewachsen.",
+        "vi": "Tôi lớn lên ở một ngôi làng nhỏ."
+      },
+      {
+        "speaker": "A",
+        "de": "Was hast du gemacht, wenn du Ferien hattest?",
+        "vi": "Bạn thường làm gì mỗi khi được nghỉ?"
+      },
+      {
+        "speaker": "B",
+        "de": "Wenn wir Ferien hatten, besuchten wir oft meine Großeltern.",
+        "vi": "Mỗi khi nghỉ, chúng tôi thường đến thăm ông bà."
+      }
+    ],
+    "reading": {
+      "title": "Ein Sommer auf dem Land",
+      "text": "Als Paul klein war, wohnte er bei seinen Großeltern auf dem Land. Jeden Sommer verbrachte er dort mehrere Wochen. Wenn das Wetter schön war, spielte er mit seinen Cousins am Fluss. Bevor die Schule wieder anfing, half er seiner Großmutter im Garten.",
+      "translation": "Khi Paul còn nhỏ, cậu sống với ông bà ở vùng quê. Mỗi mùa hè cậu ở đó vài tuần. Khi thời tiết đẹp, cậu chơi với anh em họ bên bờ sông. Trước khi trường học bắt đầu lại, cậu giúp bà làm vườn.",
+      "questions": [
+        [
+          "Wo wohnte Paul als Kind?",
+          [
+            "Bei seinen Großeltern",
+            "In Berlin",
+            "Bei seinem Lehrer"
+          ],
+          0,
+          "Er wohnte bei seinen Großeltern."
+        ],
+        [
+          "Was machte er bei schönem Wetter?",
+          [
+            "Er las Bücher.",
+            "Er spielte am Fluss.",
+            "Er arbeitete im Büro."
+          ],
+          1,
+          "Er spielte mit seinen Cousins am Fluss."
+        ],
+        [
+          "Wobei half er seiner Großmutter?",
+          [
+            "In der Küche",
+            "Im Garten",
+            "In der Schule"
+          ],
+          1,
+          "Er half ihr im Garten."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "___ ich klein war, spielte ich oft draußen.",
+        [
+          "Wenn",
+          "Als",
+          "Obwohl",
+          "Damit"
+        ],
+        1,
+        "als cho giai đoạn xác định trong quá khứ.",
+        "conjunction"
+      ],
+      [
+        "___ wir Ferien hatten, fuhren wir ans Meer.",
+        [
+          "Wenn",
+          "Als",
+          "Bevor",
+          "Dass"
+        ],
+        0,
+        "wenn có thể chỉ tình huống lặp lại trong quá khứ.",
+        "conjunction"
+      ],
+      [
+        "Trong mệnh đề phụ với bevor, động từ chia ở đâu?",
+        [
+          "Vị trí 2",
+          "Ngay sau chủ ngữ",
+          "Cuối mệnh đề",
+          "Đầu câu"
+        ],
+        2,
+        "bevor là liên từ phụ thuộc; động từ chia về cuối.",
+        "syntax"
+      ],
+      [
+        "Chọn câu đúng.",
+        [
+          "Als ich war zehn, ...",
+          "Als ich zehn war, ...",
+          "Als zehn ich war, ...",
+          "Als war ich zehn, ..."
+        ],
+        1,
+        "Mệnh đề phụ: Als ich zehn war.",
+        "syntax"
+      ],
+      [
+        "“aufwachsen” nghĩa là gì?",
+        [
+          "Lớn lên",
+          "Chuyển nhà",
+          "Đi làm",
+          "Nghỉ ngơi"
+        ],
+        0,
+        "aufwachsen = to grow up.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tuổi thơ’?",
+        [
+          "die Erinnerung",
+          "die Kindheit",
+          "die Ferien",
+          "die Großeltern"
+        ],
+        1,
+        "die Kindheit = tuổi thơ (English: childhood).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ký ức’?",
+        [
+          "das Dorf",
+          "die Ferien",
+          "die Großeltern",
+          "die Erinnerung"
+        ],
+        3,
+        "die Erinnerung = ký ức (English: memory).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘kỳ nghỉ’?",
+        [
+          "die Großeltern",
+          "die Ferien",
+          "das Dorf",
+          "draußen"
+        ],
+        1,
+        "die Ferien = kỳ nghỉ (English: holidays).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ông bà’?",
+        [
+          "früher",
+          "das Dorf",
+          "draußen",
+          "die Großeltern"
+        ],
+        3,
+        "die Großeltern = ông bà (English: grandparents).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ngôi làng’?",
+        [
+          "draußen",
+          "das Dorf",
+          "früher",
+          "damals"
+        ],
+        1,
+        "das Dorf = ngôi làng (English: village).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: als / klein / ich / war",
+        "tokens": [
+          "ich",
+          "Als",
+          "klein",
+          "war"
+        ],
+        "answer": "Als ich klein war, ...",
+        "vi": "Khi tôi còn nhỏ, ..."
+      },
+      {
+        "prompt": "Sắp xếp: wenn / schön / das Wetter / war",
+        "tokens": [
+          "das",
+          "Wetter",
+          "Wenn",
+          "schön",
+          "war"
+        ],
+        "answer": "Wenn das Wetter schön war, ...",
+        "vi": "Khi thời tiết đẹp, ..."
+      },
+      {
+        "prompt": "Sắp xếp: bevor / die Schule / anfing",
+        "tokens": [
+          "die",
+          "Schule",
+          "Bevor",
+          "anfing"
+        ],
+        "answer": "Bevor die Schule anfing, ...",
+        "vi": "Trước khi trường học bắt đầu, ..."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Khi tôi còn nhỏ, tôi sống ở một ngôi làng.",
+        "model": "Als ich klein war, lebte ich in einem Dorf.",
+        "accepted": [
+          "Als ich klein war, lebte ich in einem Dorf."
+        ],
+        "focus": "als + động từ cuối; Präteritum."
+      },
+      {
+        "prompt": "Mỗi khi trời đẹp, chúng tôi chơi bên ngoài.",
+        "model": "Wenn das Wetter schön war, spielten wir draußen.",
+        "accepted": [
+          "Wenn das Wetter schön war, spielten wir draußen."
+        ],
+        "focus": "wenn cho hành động lặp lại."
+      },
+      {
+        "prompt": "Trước khi đi học, tôi ăn sáng.",
+        "model": "Bevor ich zur Schule ging, frühstückte ich.",
+        "accepted": [
+          "Bevor ich zur Schule ging, frühstückte ich."
+        ],
+        "focus": "bevor + Nebensatz."
+      }
+    ],
+    "summary": "Als thường kể một giai đoạn/sự kiện quá khứ đơn lẻ; wenn diễn tả sự lặp lại hoặc điều kiện. Với als, wenn, bevor, động từ chia của mệnh đề phụ đứng cuối."
+  },
+  {
+    "id": "B1-03",
+    "title": "Giả định và mong muốn",
+    "topic": "Wünsche",
+    "level": "B1",
+    "goal": "Diễn đạt mong muốn, tình huống giả định và lời khuyên bằng Konjunktiv II.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing",
+      "speaking"
+    ],
+    "patterns": [
+      [
+        "Wenn ich mehr Zeit hätte, würde ich reisen.",
+        "Nếu có nhiều thời gian hơn, tôi sẽ đi du lịch.",
+        "Konjunktiv II mô tả giả định; hätte là dạng giả định của haben.",
+        "Konjunktiv II expresses hypothetical or unreal situations; hätte is the subjunctive form of haben."
+      ],
+      [
+        "Ich würde gern in Deutschland arbeiten.",
+        "Tôi rất muốn làm việc tại Đức.",
+        "würde + Infinitiv là cấu trúc linh hoạt cho mong muốn/giả định.",
+        "würde + infinitive is a productive construction for hypothetical actions and wishes."
+      ],
+      [
+        "An deiner Stelle würde ich früher anfangen.",
+        "Nếu ở vị trí bạn, tôi sẽ bắt đầu sớm hơn.",
+        "An deiner Stelle là cụm đưa ra lời khuyên; würde ich giữ quy tắc V2 sau trạng ngữ đầu câu.",
+        "“An deiner Stelle” introduces advice; the finite verb remains in second position."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Wunsch",
+        "die Wünsche",
+        "mong muốn",
+        "wish",
+        "🌠"
+      ],
+      [
+        "die",
+        "Möglichkeit",
+        "die Möglichkeiten",
+        "khả năng",
+        "possibility",
+        "🚪"
+      ],
+      [
+        "die",
+        "Entscheidung",
+        "die Entscheidungen",
+        "quyết định",
+        "decision",
+        "⚖️"
+      ],
+      [
+        "hätte",
+        "",
+        "",
+        "đã có / có (giả định)",
+        "would have",
+        "💭"
+      ],
+      [
+        "würde",
+        "",
+        "",
+        "sẽ (giả định)",
+        "would",
+        "🔮"
+      ],
+      [
+        "könnte",
+        "",
+        "",
+        "có thể (giả định)",
+        "could",
+        "🧩"
+      ],
+      [
+        "an deiner Stelle",
+        "",
+        "",
+        "nếu ở vị trí bạn",
+        "in your position",
+        "🧭"
+      ],
+      [
+        "wünschen",
+        "",
+        "",
+        "mong ước",
+        "to wish",
+        "✨"
+      ],
+      [
+        "sich leisten",
+        "",
+        "",
+        "có đủ khả năng chi trả",
+        "to afford",
+        "💳"
+      ],
+      [
+        "wahrscheinlich",
+        "",
+        "",
+        "có lẽ",
+        "probably",
+        "📊"
+      ],
+      [
+        "die",
+        "Reise",
+        "die Reisen",
+        "chuyến đi",
+        "trip",
+        "✈️"
+      ],
+      [
+        "die",
+        "Weiterbildung",
+        "die Weiterbildungen",
+        "đào tạo nâng cao",
+        "further training",
+        "📚"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Was würdest du machen, wenn du ein Jahr frei hättest?",
+        "vi": "Bạn sẽ làm gì nếu có một năm rảnh?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich würde eine lange Reise machen.",
+        "vi": "Tôi sẽ thực hiện một chuyến đi dài."
+      },
+      {
+        "speaker": "A",
+        "de": "Und wenn du genug Geld hättest?",
+        "vi": "Nếu bạn có đủ tiền thì sao?"
+      },
+      {
+        "speaker": "B",
+        "de": "Dann könnte ich auch einen Sprachkurs in Deutschland besuchen.",
+        "vi": "Khi đó tôi cũng có thể tham gia một khóa học ngôn ngữ ở Đức."
+      }
+    ],
+    "reading": {
+      "title": "Ein neuer Plan",
+      "text": "Nora möchte sich beruflich weiterentwickeln. Wenn sie mehr Zeit hätte, würde sie einen Deutschkurs besuchen. Sie würde gern einige Monate in Deutschland leben. An ihrer Stelle würden viele Menschen zuerst Geld sparen und dann einen konkreten Plan machen.",
+      "translation": "Nora muốn phát triển nghề nghiệp. Nếu có nhiều thời gian hơn, cô sẽ tham gia một khóa tiếng Đức. Cô muốn sống ở Đức vài tháng. Ở vị trí của cô, nhiều người sẽ tiết kiệm tiền trước rồi lập kế hoạch cụ thể.",
+      "questions": [
+        [
+          "Was möchte Nora machen?",
+          [
+            "Einen Deutschkurs besuchen",
+            "Ein Auto kaufen",
+            "Umziehen ohne Plan"
+          ],
+          0,
+          "Sie würde einen Deutschkurs besuchen."
+        ],
+        [
+          "Was würde sie gern tun?",
+          [
+            "In Deutschland leben",
+            "Ein Restaurant eröffnen",
+            "Ein Buch schreiben"
+          ],
+          0,
+          "Sie würde gern einige Monate in Deutschland leben."
+        ],
+        [
+          "Was sollten viele Menschen zuerst tun?",
+          [
+            "Geld sparen",
+            "Sofort kündigen",
+            "Nichts planen"
+          ],
+          0,
+          "Der Text nennt zuerst Geld sparen."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Wenn ich mehr Geld ___, würde ich ein Auto kaufen.",
+        [
+          "habe",
+          "hatte",
+          "hätte",
+          "haben"
+        ],
+        2,
+        "Konjunktiv II von haben: hätte.",
+        "grammar"
+      ],
+      [
+        "Ich ___ gern in München arbeiten.",
+        [
+          "werde",
+          "würde",
+          "wurde",
+          "werde ich"
+        ],
+        1,
+        "würde + Infinitiv expresses a hypothetical wish.",
+        "grammar"
+      ],
+      [
+        "An deiner Stelle ___ ich zuerst sparen.",
+        [
+          "werde",
+          "würde",
+          "bin",
+          "habe"
+        ],
+        1,
+        "Lời khuyên giả định: würde ich.",
+        "pragmatics"
+      ],
+      [
+        "Chọn câu đúng.",
+        [
+          "Wenn ich Zeit hätte, ich würde lernen.",
+          "Wenn ich Zeit hätte, würde ich lernen.",
+          "Wenn hätte ich Zeit, würde lernen ich.",
+          "Wenn ich hätte Zeit, ich lernen würde."
+        ],
+        1,
+        "Mệnh đề wenn: động từ cuối; mệnh đề chính sau dấu phẩy có V2.",
+        "syntax"
+      ],
+      [
+        "“sich etwas leisten können” nghĩa là gì?",
+        [
+          "Có đủ khả năng chi trả",
+          "Đặt lịch hẹn",
+          "Tự giới thiệu",
+          "Từ chối lời mời"
+        ],
+        0,
+        "sich etwas leisten können = can afford something.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘mong muốn’?",
+        [
+          "die Möglichkeit",
+          "der Wunsch",
+          "die Entscheidung",
+          "hätte"
+        ],
+        1,
+        "der Wunsch = mong muốn (English: wish).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘khả năng’?",
+        [
+          "würde",
+          "die Entscheidung",
+          "hätte",
+          "die Möglichkeit"
+        ],
+        3,
+        "die Möglichkeit = khả năng (English: possibility).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘quyết định’?",
+        [
+          "hätte",
+          "die Entscheidung",
+          "würde",
+          "könnte"
+        ],
+        1,
+        "die Entscheidung = quyết định (English: decision).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘đã có / có (giả định)’?",
+        [
+          "an deiner Stelle",
+          "würde",
+          "könnte",
+          "hätte"
+        ],
+        3,
+        "hätte = đã có / có (giả định) (English: would have).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sẽ (giả định)’?",
+        [
+          "könnte",
+          "würde",
+          "an deiner Stelle",
+          "wünschen"
+        ],
+        1,
+        "würde = sẽ (giả định) (English: would).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: mehr Zeit / hätte / ich / würde / reisen / ich",
+        "tokens": [
+          "Wenn",
+          "ich",
+          "mehr",
+          "Zeit",
+          "hätte",
+          "würde",
+          "ich",
+          "reisen"
+        ],
+        "answer": "Wenn ich mehr Zeit hätte, würde ich reisen.",
+        "vi": "Nếu có nhiều thời gian hơn, tôi sẽ đi du lịch."
+      },
+      {
+        "prompt": "Sắp xếp: gern / ich / in Deutschland / würde / arbeiten",
+        "tokens": [
+          "Ich",
+          "würde",
+          "gern",
+          "in",
+          "Deutschland",
+          "arbeiten"
+        ],
+        "answer": "Ich würde gern in Deutschland arbeiten.",
+        "vi": "Tôi rất muốn làm việc tại Đức."
+      },
+      {
+        "prompt": "Sắp xếp: deiner Stelle / an / würde / sparen / ich",
+        "tokens": [
+          "An",
+          "deiner",
+          "Stelle",
+          "würde",
+          "ich",
+          "sparen"
+        ],
+        "answer": "An deiner Stelle würde ich sparen.",
+        "vi": "Nếu ở vị trí bạn, tôi sẽ tiết kiệm."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Nếu tôi có nhiều thời gian hơn, tôi sẽ học tiếng Đức mỗi ngày.",
+        "model": "Wenn ich mehr Zeit hätte, würde ich jeden Tag Deutsch lernen.",
+        "accepted": [
+          "Wenn ich mehr Zeit hätte, würde ich jeden Tag Deutsch lernen."
+        ],
+        "focus": "hätte + würde ... Infinitiv."
+      },
+      {
+        "prompt": "Tôi muốn có thể sống ở Đức một năm.",
+        "model": "Ich würde gern ein Jahr in Deutschland leben können.",
+        "accepted": [
+          "Ich würde gern ein Jahr in Deutschland leben können."
+        ],
+        "focus": "Động từ nguyên mẫu và können ở cuối cụm."
+      },
+      {
+        "prompt": "Nếu là bạn, tôi sẽ hỏi thêm thông tin.",
+        "model": "An deiner Stelle würde ich weitere Informationen erfragen.",
+        "accepted": [
+          "An deiner Stelle würde ich weitere Informationen erfragen."
+        ],
+        "focus": "Lời khuyên lịch sự."
+      }
+    ],
+    "summary": "Konjunktiv II dùng để diễn đạt giả định, mong muốn và lời khuyên. Nắm các dạng phổ biến hätte, wäre, könnte và cấu trúc würde + Infinitiv; trong câu wenn, động từ chia đi cuối."
+  },
+  {
+    "id": "B2-01",
+    "title": "Giải pháp và khả năng thực hiện",
+    "topic": "Lösungen",
+    "level": "B2",
+    "goal": "Diễn đạt giải pháp với bị động có động từ khuyết thiếu và cấu trúc sich lassen.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing",
+      "register"
+    ],
+    "patterns": [
+      [
+        "Das Problem kann schnell gelöst werden.",
+        "Vấn đề có thể được giải quyết nhanh chóng.",
+        "Bị động hiện tại: Modalverb chia ở vị trí 2; Partizip II + werden ở cuối.",
+        "Passive with a modal: conjugated modal in position 2, then past participle + werden at the end."
+      ],
+      [
+        "Die Datei lässt sich problemlos öffnen.",
+        "Tệp có thể mở dễ dàng.",
+        "sich lassen + Infinitiv diễn đạt khả năng/độ dễ thực hiện, gần nghĩa “can be”.",
+        "“sich lassen + infinitive” expresses feasibility and often corresponds to “can be” in English."
+      ],
+      [
+        "Es muss eine alternative Lösung gefunden werden.",
+        "Cần phải tìm ra một giải pháp thay thế.",
+        "Bị động với müssen: muss chia; gefunden werden đặt cuối.",
+        "Modal passive: the modal is finite, while the participle and werden stay at the end."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Lösung",
+        "die Lösungen",
+        "giải pháp",
+        "solution",
+        "🧩"
+      ],
+      [
+        "die",
+        "Maßnahme",
+        "die Maßnahmen",
+        "biện pháp",
+        "measure",
+        "🛠️"
+      ],
+      [
+        "die",
+        "Umsetzung",
+        "die Umsetzungen",
+        "việc triển khai",
+        "implementation",
+        "🚀"
+      ],
+      [
+        "vermeiden",
+        "",
+        "",
+        "tránh",
+        "to avoid",
+        "🚫"
+      ],
+      [
+        "ermöglichen",
+        "",
+        "",
+        "tạo điều kiện",
+        "to enable",
+        "🔓"
+      ],
+      [
+        "die",
+        "Voraussetzung",
+        "die Voraussetzungen",
+        "điều kiện tiên quyết",
+        "prerequisite",
+        "📌"
+      ],
+      [
+        "umsetzen",
+        "",
+        "",
+        "triển khai",
+        "to implement",
+        "⚙️"
+      ],
+      [
+        "zuverlässig",
+        "",
+        "",
+        "đáng tin cậy",
+        "reliable",
+        "✅"
+      ],
+      [
+        "nachhaltig",
+        "",
+        "",
+        "bền vững",
+        "sustainable",
+        "🌱"
+      ],
+      [
+        "die",
+        "Herausforderung",
+        "die Herausforderungen",
+        "thách thức",
+        "challenge",
+        "⛰️"
+      ],
+      [
+        "der",
+        "Ansatz",
+        "die Ansätze",
+        "cách tiếp cận",
+        "approach",
+        "🧭"
+      ],
+      [
+        "sich lassen",
+        "",
+        "",
+        "có thể được / có thể làm",
+        "can be done",
+        "🔧"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie lässt sich der Energieverbrauch senken?",
+        "vi": "Có thể giảm mức tiêu thụ năng lượng bằng cách nào?"
+      },
+      {
+        "speaker": "B",
+        "de": "Durch bessere Isolierung und intelligente Steuerung.",
+        "vi": "Bằng cách cách nhiệt tốt hơn và điều khiển thông minh."
+      },
+      {
+        "speaker": "A",
+        "de": "Können die Maßnahmen kurzfristig umgesetzt werden?",
+        "vi": "Các biện pháp có thể được triển khai trong ngắn hạn không?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ein Teil kann sofort umgesetzt werden; weitere Schritte müssen vorbereitet werden.",
+        "vi": "Một phần có thể triển khai ngay; các bước tiếp theo cần được chuẩn bị."
+      }
+    ],
+    "reading": {
+      "title": "Ein praktikabler Lösungsansatz",
+      "text": "Der Energieverbrauch eines Bürogebäudes soll reduziert werden. Zunächst müssen die Beleuchtung und die Heizungssteuerung überprüft werden. Danach lassen sich unnötige Laufzeiten vermeiden. Einige Maßnahmen können ohne größere Umbauten umgesetzt werden. Für die Dämmung muss jedoch ein genauer Zeitplan erstellt werden.",
+      "translation": "Mức tiêu thụ năng lượng của một tòa nhà văn phòng cần được giảm xuống. Trước tiên phải kiểm tra hệ thống chiếu sáng và điều khiển sưởi. Sau đó có thể tránh thời gian vận hành không cần thiết. Một số biện pháp có thể triển khai mà không cần cải tạo lớn. Tuy nhiên, đối với cách nhiệt cần lập lịch trình chính xác.",
+      "questions": [
+        [
+          "Was soll reduziert werden?",
+          [
+            "Der Energieverbrauch",
+            "Die Bürofläche",
+            "Die Arbeitszeit"
+          ],
+          0,
+          "Der Energieverbrauch soll reduziert werden."
+        ],
+        [
+          "Welche Maßnahmen sind ohne Umbau möglich?",
+          [
+            "Alle Maßnahmen",
+            "Einige Maßnahmen",
+            "Keine Maßnahmen"
+          ],
+          1,
+          "Einige Maßnahmen können ohne größere Umbauten umgesetzt werden."
+        ],
+        [
+          "Wofür braucht man einen Zeitplan?",
+          [
+            "Für die Dämmung",
+            "Für die Beleuchtung",
+            "Für den Einkauf"
+          ],
+          0,
+          "Für die Dämmung muss ein Zeitplan erstellt werden."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Das Problem muss schnell ___ werden.",
+        [
+          "lösen",
+          "gelöst",
+          "gelöste",
+          "gelösen"
+        ],
+        1,
+        "Modalpassiv: Partizip II + werden.",
+        "grammar"
+      ],
+      [
+        "Die Datei ___ sich problemlos öffnen.",
+        [
+          "lässt",
+          "lassen",
+          "ließ",
+          "gelassen"
+        ],
+        0,
+        "Subjekt die Datei số ít → lässt sich öffnen.",
+        "verb"
+      ],
+      [
+        "Chọn cấu trúc bị động với Modalverb đúng.",
+        [
+          "Die Lösung muss finden.",
+          "Die Lösung muss gefunden werden.",
+          "Die Lösung wird muss gefunden.",
+          "Die Lösung muss werden gefunden."
+        ],
+        1,
+        "müssen ở vị trí 2; gefunden werden ở cuối.",
+        "syntax"
+      ],
+      [
+        "“die Umsetzung” gần nghĩa nhất với?",
+        [
+          "Implementation",
+          "Avoidance",
+          "Prerequisite",
+          "Opinion"
+        ],
+        0,
+        "Umsetzung = implementation/putting into practice.",
+        "vocabulary"
+      ],
+      [
+        "Câu nào nhấn mạnh tính khả thi?",
+        [
+          "Es ist schwierig.",
+          "Die Datei lässt sich öffnen.",
+          "Niemand öffnet die Datei.",
+          "Die Datei wurde gestern gelöscht."
+        ],
+        1,
+        "sich lassen + Infinitiv diễn đạt khả năng.",
+        "pragmatics"
+      ],
+      [
+        "Từ nào có nghĩa ‘giải pháp’?",
+        [
+          "die Maßnahme",
+          "die Lösung",
+          "die Umsetzung",
+          "vermeiden"
+        ],
+        1,
+        "die Lösung = giải pháp (English: solution).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘biện pháp’?",
+        [
+          "ermöglichen",
+          "die Umsetzung",
+          "vermeiden",
+          "die Maßnahme"
+        ],
+        3,
+        "die Maßnahme = biện pháp (English: measure).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘việc triển khai’?",
+        [
+          "vermeiden",
+          "die Umsetzung",
+          "ermöglichen",
+          "die Voraussetzung"
+        ],
+        1,
+        "die Umsetzung = việc triển khai (English: implementation).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tránh’?",
+        [
+          "umsetzen",
+          "ermöglichen",
+          "die Voraussetzung",
+          "vermeiden"
+        ],
+        3,
+        "vermeiden = tránh (English: to avoid).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tạo điều kiện’?",
+        [
+          "die Voraussetzung",
+          "ermöglichen",
+          "umsetzen",
+          "zuverlässig"
+        ],
+        1,
+        "ermöglichen = tạo điều kiện (English: to enable).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: kann / das Problem / gelöst / werden",
+        "tokens": [
+          "Das",
+          "Problem",
+          "kann",
+          "gelöst",
+          "werden"
+        ],
+        "answer": "Das Problem kann gelöst werden.",
+        "vi": "Vấn đề có thể được giải quyết."
+      },
+      {
+        "prompt": "Sắp xếp: lässt / sich / die Aufgabe / vereinfachen",
+        "tokens": [
+          "Die",
+          "Aufgabe",
+          "lässt",
+          "sich",
+          "vereinfachen"
+        ],
+        "answer": "Die Aufgabe lässt sich vereinfachen.",
+        "vi": "Nhiệm vụ có thể được đơn giản hóa."
+      },
+      {
+        "prompt": "Sắp xếp: vorbereitet / müssen / weitere Schritte / werden",
+        "tokens": [
+          "Weitere",
+          "Schritte",
+          "müssen",
+          "vorbereitet",
+          "werden"
+        ],
+        "answer": "Weitere Schritte müssen vorbereitet werden.",
+        "vi": "Các bước tiếp theo cần được chuẩn bị."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Vấn đề cần được giải quyết nhanh chóng.",
+        "model": "Das Problem muss schnell gelöst werden.",
+        "accepted": [
+          "Das Problem muss schnell gelöst werden."
+        ],
+        "focus": "Modalpassiv."
+      },
+      {
+        "prompt": "Tệp này có thể mở dễ dàng.",
+        "model": "Diese Datei lässt sich leicht öffnen.",
+        "accepted": [
+          "Diese Datei lässt sich leicht öffnen."
+        ],
+        "focus": "sich lassen + Infinitiv."
+      },
+      {
+        "prompt": "Các biện pháp có thể được triển khai ngay.",
+        "model": "Die Maßnahmen können sofort umgesetzt werden.",
+        "accepted": [
+          "Die Maßnahmen können sofort umgesetzt werden."
+        ],
+        "focus": "Modalverb + Partizip II + werden."
+      }
+    ],
+    "summary": "Bị động với Modalverb: müssen/können/sollen chia ở vị trí 2; Partizip II + werden ở cuối. sich lassen + Infinitiv là lựa chọn gọn để diễn đạt “có thể được”."
+  },
+  {
+    "id": "B2-02",
+    "title": "Cơ hội đã bỏ lỡ",
+    "topic": "Verpasste Chancen",
+    "level": "B2",
+    "goal": "Phân tích tình huống quá khứ không có thật bằng Konjunktiv II Vergangenheit.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Wenn ich früher losgefahren wäre, hätte ich den Zug erreicht.",
+        "Nếu tôi xuất phát sớm hơn, tôi đã kịp chuyến tàu.",
+        "Mệnh đề điều kiện quá khứ: wäre/hätte + Partizip II; kết quả cũng dùng Konjunktiv II Vergangenheit.",
+        "Past counterfactuals use wäre/hätte + past participle in both the condition and the result clause."
+      ],
+      [
+        "Hätte ich die Nachricht gelesen, hätte ich reagiert.",
+        "Giá mà tôi đọc tin nhắn, tôi đã phản hồi.",
+        "Có thể đảo trợ động từ Konjunktiv II lên đầu để tạo câu điều kiện không có wenn.",
+        "A conditional clause can omit wenn by placing the auxiliary at the beginning."
+      ],
+      [
+        "Sie wäre beinahe zu spät gekommen.",
+        "Cô ấy suýt nữa đã đến muộn.",
+        "beinahe/fast nhấn mạnh việc suýt xảy ra; wäre gekommen là Konjunktiv II của quá khứ với sein.",
+        "beinahe/fast means “almost”; wäre gekommen is the past subjunctive form of kommen."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Chance",
+        "die Chancen",
+        "cơ hội",
+        "opportunity",
+        "🎯"
+      ],
+      [
+        "verpassen",
+        "",
+        "",
+        "bỏ lỡ",
+        "to miss",
+        "⏳"
+      ],
+      [
+        "beinahe",
+        "",
+        "",
+        "suýt nữa",
+        "almost",
+        "⚠️"
+      ],
+      [
+        "der",
+        "Fehler",
+        "die Fehler",
+        "lỗi",
+        "mistake",
+        "❌"
+      ],
+      [
+        "bedauern",
+        "",
+        "",
+        "hối tiếc",
+        "to regret",
+        "😔"
+      ],
+      [
+        "die",
+        "Vorausplanung",
+        "die Vorausplanungen",
+        "việc lên kế hoạch trước",
+        "advance planning",
+        "🗓️"
+      ],
+      [
+        "rechtzeitig",
+        "",
+        "",
+        "đúng lúc",
+        "in time",
+        "⏱️"
+      ],
+      [
+        "die",
+        "Verspätung",
+        "die Verspätungen",
+        "sự chậm trễ",
+        "delay",
+        "🚉"
+      ],
+      [
+        "erreichen",
+        "",
+        "",
+        "kịp/đạt tới",
+        "to catch/reach",
+        "🏁"
+      ],
+      [
+        "die",
+        "Entscheidung",
+        "die Entscheidungen",
+        "quyết định",
+        "decision",
+        "⚖️"
+      ],
+      [
+        "hätte",
+        "",
+        "",
+        "đã có (giả định)",
+        "would have",
+        "💭"
+      ],
+      [
+        "wäre",
+        "",
+        "",
+        "đã là/đã đi (giả định)",
+        "would have been/gone",
+        "🔮"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Warum hast du den Zug verpasst?",
+        "vi": "Tại sao bạn lỡ chuyến tàu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich bin zu spät losgefahren.",
+        "vi": "Tôi đã xuất phát quá muộn."
+      },
+      {
+        "speaker": "A",
+        "de": "Wenn du früher losgefahren wärst, hättest du ihn erreicht.",
+        "vi": "Nếu bạn xuất phát sớm hơn, bạn đã kịp chuyến tàu rồi."
+      },
+      {
+        "speaker": "B",
+        "de": "Ja, das hätte ich besser planen müssen.",
+        "vi": "Đúng vậy, đáng lẽ tôi phải lên kế hoạch tốt hơn."
+      }
+    ],
+    "reading": {
+      "title": "Ein verpasster Anschluss",
+      "text": "Mara kam zu spät am Bahnhof an und verpasste ihren Anschlusszug. Wenn sie den Fahrplan vorher geprüft hätte, wäre sie früher losgefahren. Dann hätte sie den Zug noch erreicht. Sie bedauerte den Fehler, aber sie wusste nun, wie wichtig eine gute Planung ist.",
+      "translation": "Mara đến ga muộn và lỡ chuyến tàu nối tiếp. Nếu cô kiểm tra lịch tàu trước, cô đã xuất phát sớm hơn. Khi đó cô đã kịp chuyến tàu. Cô hối tiếc về sai sót, nhưng giờ đã hiểu việc lên kế hoạch tốt quan trọng thế nào.",
+      "questions": [
+        [
+          "Was hat Mara verpasst?",
+          [
+            "Ihren Anschlusszug",
+            "Den Flug",
+            "Ein Meeting"
+          ],
+          0,
+          "Sie verpasste ihren Anschlusszug."
+        ],
+        [
+          "Was hätte sie vorher prüfen sollen?",
+          [
+            "Den Wetterbericht",
+            "Den Fahrplan",
+            "Die Rechnung"
+          ],
+          1,
+          "Den Fahrplan."
+        ],
+        [
+          "Was hätte eine bessere Planung bewirkt?",
+          [
+            "Sie hätte den Zug erreicht.",
+            "Sie wäre zu Hause geblieben.",
+            "Sie hätte ein Taxi genommen."
+          ],
+          0,
+          "Dann hätte sie den Zug noch erreicht."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Wenn ich früher ___, hätte ich den Zug erreicht.",
+        [
+          "losfahre",
+          "losgefahren wäre",
+          "losgefahren bin",
+          "fuhr los"
+        ],
+        1,
+        "Điều kiện quá khứ không có thật: wäre + Partizip II.",
+        "grammar"
+      ],
+      [
+        "Hätte ich die E-Mail gelesen, ___ ich geantwortet.",
+        [
+          "habe",
+          "hätte",
+          "hatte",
+          "würde"
+        ],
+        1,
+        "Câu điều kiện đảo không có wenn; kết quả: hätte + Partizip II.",
+        "syntax"
+      ],
+      [
+        "Chọn dạng đúng của kommen trong Konjunktiv II Vergangenheit.",
+        [
+          "wäre gekommen",
+          "hätte gekommen",
+          "würde gekommen",
+          "ist gekommen"
+        ],
+        0,
+        "kommen dùng sein: wäre gekommen.",
+        "verb"
+      ],
+      [
+        "beinahe nghĩa là gì?",
+        [
+          "Có lẽ",
+          "Suýt nữa",
+          "Ngay lập tức",
+          "Trong khi đó"
+        ],
+        1,
+        "beinahe = almost.",
+        "vocabulary"
+      ],
+      [
+        "Câu nào diễn tả sự hối tiếc về quá khứ?",
+        [
+          "Ich wäre gern hier.",
+          "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+          "Ich komme morgen.",
+          "Ich würde später kommen."
+        ],
+        1,
+        "Câu giả định quá khứ thể hiện điều đã không xảy ra.",
+        "pragmatics"
+      ],
+      [
+        "Từ nào có nghĩa ‘cơ hội’?",
+        [
+          "verpassen",
+          "die Chance",
+          "beinahe",
+          "der Fehler"
+        ],
+        1,
+        "die Chance = cơ hội (English: opportunity).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bỏ lỡ’?",
+        [
+          "bedauern",
+          "beinahe",
+          "der Fehler",
+          "verpassen"
+        ],
+        3,
+        "verpassen = bỏ lỡ (English: to miss).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘suýt nữa’?",
+        [
+          "der Fehler",
+          "beinahe",
+          "bedauern",
+          "die Vorausplanung"
+        ],
+        1,
+        "beinahe = suýt nữa (English: almost).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘lỗi’?",
+        [
+          "rechtzeitig",
+          "bedauern",
+          "die Vorausplanung",
+          "der Fehler"
+        ],
+        3,
+        "der Fehler = lỗi (English: mistake).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘hối tiếc’?",
+        [
+          "die Vorausplanung",
+          "bedauern",
+          "rechtzeitig",
+          "die Verspätung"
+        ],
+        1,
+        "bedauern = hối tiếc (English: to regret).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: früher / wäre / ich / losgefahren",
+        "tokens": [
+          "Wenn",
+          "ich",
+          "früher",
+          "losgefahren",
+          "wäre"
+        ],
+        "answer": "Wenn ich früher losgefahren wäre, ...",
+        "vi": "Nếu tôi xuất phát sớm hơn, ..."
+      },
+      {
+        "prompt": "Sắp xếp: hätte / den Zug / ich / erreicht",
+        "tokens": [
+          "hätte",
+          "ich",
+          "den",
+          "Zug",
+          "erreicht"
+        ],
+        "answer": "... hätte ich den Zug erreicht.",
+        "vi": "... tôi đã kịp chuyến tàu."
+      },
+      {
+        "prompt": "Sắp xếp: gelesen / hätte / ich / die Nachricht",
+        "tokens": [
+          "Hätte",
+          "ich",
+          "die",
+          "Nachricht",
+          "gelesen"
+        ],
+        "answer": "Hätte ich die Nachricht gelesen, ...",
+        "vi": "Giá mà tôi đọc tin nhắn, ..."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Nếu tôi biết điều đó, tôi đã đến sớm hơn.",
+        "model": "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+        "accepted": [
+          "Wenn ich das gewusst hätte, wäre ich früher gekommen."
+        ],
+        "focus": "Quá khứ không có thật với wissen và kommen."
+      },
+      {
+        "prompt": "Nếu cô ấy đặt báo thức, cô ấy đã không ngủ quên.",
+        "model": "Wenn sie den Wecker gestellt hätte, hätte sie nicht verschlafen.",
+        "accepted": [
+          "Wenn sie den Wecker gestellt hätte, hätte sie nicht verschlafen."
+        ],
+        "focus": "hätte + Partizip II."
+      },
+      {
+        "prompt": "Giá mà chúng tôi kiểm tra lịch trước.",
+        "model": "Hätten wir den Fahrplan vorher geprüft!",
+        "accepted": [
+          "Hätten wir den Fahrplan vorher geprüft!"
+        ],
+        "focus": "Câu điều kiện đảo với hätte."
+      }
+    ],
+    "summary": "Konjunktiv II Vergangenheit mô tả giả định trái với thực tế đã xảy ra: hätte/wäre + Partizip II. Chọn trợ động từ theo động từ gốc, không chọn tùy ý."
+  },
+  {
+    "id": "B2-03",
+    "title": "Học tập và mối quan hệ tỷ lệ",
+    "topic": "Lernen und Zusammenhänge",
+    "level": "B2",
+    "goal": "Dùng cặp liên từ je...desto/umso để diễn đạt quan hệ tăng tiến và lập luận.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing",
+      "argumentation"
+    ],
+    "patterns": [
+      [
+        "Je mehr man übt, desto sicherer spricht man.",
+        "Càng luyện tập nhiều, người ta nói càng tự tin.",
+        "Sau je là mệnh đề phụ với động từ cuối; sau desto/umso là mệnh đề chính đảo động từ lên vị trí 2.",
+        "After “je” comes a subordinate clause (verb-final); after “desto/umso” comes an inverted main clause."
+      ],
+      [
+        "Je länger ich lerne, umso leichter fällt mir das Lesen.",
+        "Tôi học càng lâu thì việc đọc càng trở nên dễ hơn với tôi.",
+        "Cấu trúc je...umso cho thấy hai mức độ thay đổi song song.",
+        "“je … umso” expresses a proportional increase/decrease between two variables."
+      ],
+      [
+        "Mit zunehmender Übung verbessert sich die Aussprache.",
+        "Khi mức luyện tập tăng lên, phát âm được cải thiện.",
+        "mit + Dativ; zunehmender là tính từ/phân từ dùng như thuộc ngữ trong cụm danh từ.",
+        "“mit” takes dative; “zunehmender Übung” is a nominal phrase with an inflected participial adjective."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Übung",
+        "die Übungen",
+        "bài luyện tập",
+        "exercise",
+        "🏋️"
+      ],
+      [
+        "die",
+        "Lernstrategie",
+        "die Lernstrategien",
+        "chiến lược học",
+        "learning strategy",
+        "🧠"
+      ],
+      [
+        "der",
+        "Fortschritt",
+        "die Fortschritte",
+        "tiến bộ",
+        "progress",
+        "📈"
+      ],
+      [
+        "die",
+        "Aussprache",
+        "die Aussprachen",
+        "phát âm",
+        "pronunciation",
+        "🗣️"
+      ],
+      [
+        "die",
+        "Konzentration",
+        "die Konzentrationen",
+        "sự tập trung",
+        "concentration",
+        "🎯"
+      ],
+      [
+        "zunehmend",
+        "",
+        "",
+        "ngày càng tăng",
+        "increasing",
+        "⬆️"
+      ],
+      [
+        "effektiv",
+        "",
+        "",
+        "hiệu quả",
+        "effective",
+        "⚙️"
+      ],
+      [
+        "nachvollziehbar",
+        "",
+        "",
+        "dễ hiểu/dễ theo dõi",
+        "comprehensible",
+        "💡"
+      ],
+      [
+        "die",
+        "Wiederholung",
+        "die Wiederholungen",
+        "sự ôn tập",
+        "revision",
+        "🔁"
+      ],
+      [
+        "sich verbessern",
+        "",
+        "",
+        "cải thiện",
+        "to improve",
+        "🌱"
+      ],
+      [
+        "umso",
+        "",
+        "",
+        "càng...thì càng",
+        "the ... the ...",
+        "↗️"
+      ],
+      [
+        "je",
+        "",
+        "",
+        "càng (trong cặp je...desto)",
+        "the (in the pair)",
+        "🔗"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie kann ich meinen Wortschatz schneller erweitern?",
+        "vi": "Làm sao tôi có thể mở rộng vốn từ nhanh hơn?"
+      },
+      {
+        "speaker": "B",
+        "de": "Je regelmäßiger du wiederholst, desto länger bleiben die Wörter im Gedächtnis.",
+        "vi": "Bạn ôn càng đều thì từ càng lưu lại lâu trong trí nhớ."
+      },
+      {
+        "speaker": "A",
+        "de": "Soll ich lange oder kurze Einheiten lernen?",
+        "vi": "Tôi nên học những buổi dài hay ngắn?"
+      },
+      {
+        "speaker": "B",
+        "de": "Je kürzer und konzentrierter die Einheit ist, umso leichter kannst du dranbleiben.",
+        "vi": "Buổi học càng ngắn và tập trung, bạn càng dễ duy trì."
+      }
+    ],
+    "reading": {
+      "title": "Eine wirksame Lernroutine",
+      "text": "Je regelmäßiger Lernende neue Wörter wiederholen, desto besser können sie sie langfristig behalten. Kurze, konzentrierte Einheiten sind oft effektiver als seltene, sehr lange Sitzungen. Mit zunehmender Übung verbessert sich nicht nur die Aussprache, sondern auch das Hörverständnis. Entscheidend ist eine realistische Routine.",
+      "translation": "Người học càng ôn từ mới đều đặn thì càng có thể ghi nhớ chúng lâu hơn. Những buổi học ngắn và tập trung thường hiệu quả hơn các buổi rất dài nhưng hiếm khi diễn ra. Khi luyện tập tăng lên, không chỉ phát âm mà cả khả năng nghe hiểu cũng được cải thiện. Điều quyết định là một thói quen thực tế.",
+      "questions": [
+        [
+          "Was ist oft effektiver?",
+          [
+            "Kurze, konzentrierte Einheiten",
+            "Sehr lange Sitzungen ohne Pause",
+            "Nur einmal im Monat lernen"
+          ],
+          0,
+          "Der Text empfiehlt kurze, konzentrierte Einheiten."
+        ],
+        [
+          "Was verbessert sich mit Übung?",
+          [
+            "Nur die Grammatik",
+            "Aussprache und Hörverständnis",
+            "Nur die Lesegeschwindigkeit"
+          ],
+          1,
+          "Beides wird ausdrücklich genannt."
+        ],
+        [
+          "Was ist entscheidend?",
+          [
+            "Eine realistische Routine",
+            "Möglichst viele Apps",
+            "Lernen ohne Wiederholung"
+          ],
+          0,
+          "Der letzte Satz nennt die Routine."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Je mehr ich lese, ___ besser verstehe ich.",
+        [
+          "denn",
+          "desto",
+          "weil",
+          "obwohl"
+        ],
+        1,
+        "je...desto là cặp liên từ tăng tiến.",
+        "conjunction"
+      ],
+      [
+        "Trong mệnh đề sau je, động từ chia thường ở đâu?",
+        [
+          "Vị trí 2",
+          "Cuối mệnh đề",
+          "Đầu câu",
+          "Sau dấu phẩy"
+        ],
+        1,
+        "je mở mệnh đề phụ → động từ cuối.",
+        "syntax"
+      ],
+      [
+        "Je regelmäßiger du übst, desto ___ sprichst du.",
+        [
+          "sicherer",
+          "sicher",
+          "am sichersten",
+          "Sicherheit"
+        ],
+        0,
+        "So sánh hơn sicherer phù hợp quan hệ tăng tiến.",
+        "grammar"
+      ],
+      [
+        "Chọn câu đúng.",
+        [
+          "Je länger ich lerne, umso leichter fällt mir das Lesen.",
+          "Je länger ich lerne, umso das Lesen leichter fällt mir.",
+          "Je ich länger lerne, umso leichter mir fällt Lesen.",
+          "Je länger lerne ich, umso fällt Lesen leichter."
+        ],
+        0,
+        "Mệnh đề je có động từ cuối; mệnh đề umso đảo động từ trước chủ ngữ.",
+        "syntax"
+      ],
+      [
+        "“nachvollziehbar” gần nghĩa với?",
+        [
+          "Comprehensible",
+          "Expensive",
+          "Uncertain",
+          "Temporary"
+        ],
+        0,
+        "nachvollziehbar = understandable/comprehensible.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bài luyện tập’?",
+        [
+          "die Lernstrategie",
+          "die Übung",
+          "der Fortschritt",
+          "die Aussprache"
+        ],
+        1,
+        "die Übung = bài luyện tập (English: exercise).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘chiến lược học’?",
+        [
+          "die Konzentration",
+          "der Fortschritt",
+          "die Aussprache",
+          "die Lernstrategie"
+        ],
+        3,
+        "die Lernstrategie = chiến lược học (English: learning strategy).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tiến bộ’?",
+        [
+          "die Aussprache",
+          "der Fortschritt",
+          "die Konzentration",
+          "zunehmend"
+        ],
+        1,
+        "der Fortschritt = tiến bộ (English: progress).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘phát âm’?",
+        [
+          "effektiv",
+          "die Konzentration",
+          "zunehmend",
+          "die Aussprache"
+        ],
+        3,
+        "die Aussprache = phát âm (English: pronunciation).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sự tập trung’?",
+        [
+          "zunehmend",
+          "die Konzentration",
+          "effektiv",
+          "nachvollziehbar"
+        ],
+        1,
+        "die Konzentration = sự tập trung (English: concentration).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: je / mehr / übst / desto / sicherer / sprichst du",
+        "tokens": [
+          "Je",
+          "mehr",
+          "du",
+          "übst",
+          ",",
+          "desto",
+          "sicherer",
+          "sprichst",
+          "du"
+        ],
+        "answer": "Je mehr du übst, desto sicherer sprichst du.",
+        "vi": "Bạn càng luyện nhiều, càng nói tự tin."
+      },
+      {
+        "prompt": "Sắp xếp: je / länger / ich / lerne / umso / leichter / wird es",
+        "tokens": [
+          "Je",
+          "länger",
+          "ich",
+          "lerne",
+          ",",
+          "umso",
+          "leichter",
+          "wird",
+          "es"
+        ],
+        "answer": "Je länger ich lerne, umso leichter wird es.",
+        "vi": "Tôi học càng lâu thì càng dễ."
+      },
+      {
+        "prompt": "Sắp xếp: je / regelmäßiger / wiederholst / desto / besser / behältst du es",
+        "tokens": [
+          "Je",
+          "regelmäßiger",
+          "du",
+          "wiederholst",
+          ",",
+          "desto",
+          "besser",
+          "behältst",
+          "du",
+          "es"
+        ],
+        "answer": "Je regelmäßiger du wiederholst, desto besser behältst du es.",
+        "vi": "Bạn ôn càng đều thì càng nhớ tốt."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Bạn càng luyện nhiều, bạn càng tiến bộ nhanh.",
+        "model": "Je mehr du übst, desto schneller machst du Fortschritte.",
+        "accepted": [
+          "Je mehr du übst, desto schneller machst du Fortschritte."
+        ],
+        "focus": "je-clause verb-final; desto-clause inversion."
+      },
+      {
+        "prompt": "Tôi càng tập trung, tôi càng ít mắc lỗi.",
+        "model": "Je konzentrierter ich bin, desto weniger Fehler mache ich.",
+        "accepted": [
+          "Je konzentrierter ich bin, desto weniger Fehler mache ich."
+        ],
+        "focus": "Comparative forms and word order."
+      },
+      {
+        "prompt": "Việc ôn tập càng đều đặn, kết quả càng ổn định.",
+        "model": "Je regelmäßiger die Wiederholung ist, desto stabiler sind die Ergebnisse.",
+        "accepted": [
+          "Je regelmäßiger die Wiederholung ist, desto stabiler sind die Ergebnisse."
+        ],
+        "focus": "Nominal subjects and comparative adjectives."
+      }
+    ],
+    "summary": "je...desto/umso expresses a proportional relationship. Remember two different word-order patterns: verb-final after je; inversion (finite verb before subject) after desto/umso."
+  },
+  {
+    "id": "C1-01",
+    "title": "Tin đồn, nguồn tin và mức độ chắc chắn",
+    "topic": "Gerüchte",
+    "level": "C1",
+    "goal": "Phân biệt sắc thái các Modalverben trong suy đoán và tường thuật thông tin chưa xác minh.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "register",
+      "argumentation"
+    ],
+    "patterns": [
+      [
+        "Er soll das Unternehmen verlassen haben.",
+        "Nghe nói ông ấy đã rời công ty.",
+        "sollen trong nghĩa thuật lại thông tin từ nguồn khác; Perfekt của động từ chính ở cuối.",
+        "“sollen” can mark reported information or hearsay, not an obligation."
+      ],
+      [
+        "Sie dürfte bereits angekommen sein.",
+        "Có lẽ bà ấy đã đến nơi rồi.",
+        "dürfte diễn tả suy đoán có cơ sở; sein + Partizip II ở cuối.",
+        "“dürfte” expresses a fairly probable inference; the perfect infinitive appears at the end."
+      ],
+      [
+        "Das kann kaum stimmen.",
+        "Điều đó khó mà đúng được.",
+        "kaum phủ định mức độ; können diễn đạt khả năng/độ tin cậy thấp trong ngữ cảnh này.",
+        "“kaum” means hardly; können can express possibility rather than permission or ability."
+      ]
+    ],
+    "words": [
+      [
+        "das",
+        "Gerücht",
+        "die Gerüchte",
+        "tin đồn",
+        "rumour",
+        "🗣️"
+      ],
+      [
+        "die",
+        "Quelle",
+        "die Quellen",
+        "nguồn tin",
+        "source",
+        "🔎"
+      ],
+      [
+        "die",
+        "Behauptung",
+        "die Behauptungen",
+        "lời khẳng định",
+        "claim",
+        "📣"
+      ],
+      [
+        "die",
+        "Bestätigung",
+        "die Bestätigungen",
+        "sự xác nhận",
+        "confirmation",
+        "✔️"
+      ],
+      [
+        "angeblich",
+        "",
+        "",
+        "được cho là",
+        "allegedly",
+        "📰"
+      ],
+      [
+        "mutmaßlich",
+        "",
+        "",
+        "có khả năng là / được nghi là",
+        "presumably",
+        "🕵️"
+      ],
+      [
+        "zutreffen",
+        "",
+        "",
+        "đúng/sự thật",
+        "to be accurate",
+        "🎯"
+      ],
+      [
+        "bestreiten",
+        "",
+        "",
+        "phủ nhận",
+        "to deny",
+        "✋"
+      ],
+      [
+        "die",
+        "Vermutung",
+        "die Vermutungen",
+        "sự phỏng đoán",
+        "assumption",
+        "💭"
+      ],
+      [
+        "glaubwürdig",
+        "",
+        "",
+        "đáng tin",
+        "credible",
+        "🧾"
+      ],
+      [
+        "offenbar",
+        "",
+        "",
+        "rõ ràng/có vẻ như",
+        "apparently",
+        "👁️"
+      ],
+      [
+        "die",
+        "Stellungnahme",
+        "die Stellungnahmen",
+        "tuyên bố/ý kiến chính thức",
+        "statement",
+        "📄"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Hast du gehört, dass der Vorstand zurücktritt?",
+        "vi": "Bạn nghe tin chủ tịch hội đồng quản trị từ chức chưa?"
+      },
+      {
+        "speaker": "B",
+        "de": "Das wird behauptet, aber eine offizielle Bestätigung gibt es noch nicht.",
+        "vi": "Có người khẳng định như vậy, nhưng vẫn chưa có xác nhận chính thức."
+      },
+      {
+        "speaker": "A",
+        "de": "Er soll bereits Gespräche geführt haben.",
+        "vi": "Nghe nói ông ấy đã tiến hành các cuộc trao đổi."
+      },
+      {
+        "speaker": "B",
+        "de": "Das dürfte stimmen. Wir sollten jedoch die Stellungnahme abwarten.",
+        "vi": "Điều đó có lẽ đúng. Tuy nhiên, chúng ta nên chờ tuyên bố chính thức."
+      }
+    ],
+    "reading": {
+      "title": "Ein unbestätigter Bericht",
+      "text": "In mehreren Medien wurde berichtet, die Geschäftsführerin solle das Unternehmen verlassen haben. Eine Sprecherin bestätigte die Meldung zunächst nicht. Sie erklärte lediglich, eine Stellungnahme werde zu gegebener Zeit veröffentlicht. Die Personalentscheidung dürfte intern bereits diskutiert worden sein; gesicherte Informationen liegen jedoch noch nicht vor.",
+      "translation": "Một số cơ quan truyền thông đưa tin rằng nữ giám đốc điều hành được cho là đã rời công ty. Người phát ngôn ban đầu không xác nhận thông tin. Bà chỉ giải thích rằng tuyên bố sẽ được công bố vào thời điểm thích hợp. Quyết định nhân sự có lẽ đã được thảo luận nội bộ; tuy nhiên hiện vẫn chưa có thông tin chắc chắn.",
+      "questions": [
+        [
+          "Was wurde nicht bestätigt?",
+          [
+            "Der angebliche Weggang",
+            "Die Pressekonferenz",
+            "Der Jahresbericht"
+          ],
+          0,
+          "Die Sprecherin bestätigte die Meldung nicht."
+        ],
+        [
+          "Was soll später veröffentlicht werden?",
+          [
+            "Eine Stellungnahme",
+            "Eine Stellenanzeige",
+            "Ein Vertrag"
+          ],
+          0,
+          "Eine Stellungnahme werde veröffentlicht."
+        ],
+        [
+          "Sind die Informationen gesichert?",
+          [
+            "Ja, vollständig",
+            "Nein, noch nicht",
+            "Nur teilweise bestätigt"
+          ],
+          1,
+          "Es liegen noch keine gesicherten Informationen vor."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "“Er soll das getan haben” signalisiert typischerweise ...",
+        [
+          "eine direkte Verpflichtung",
+          "überlieferte Information / hearsay",
+          "eine sichere Tatsache",
+          "eine höfliche Bitte"
+        ],
+        1,
+        "sollen có thể đánh dấu thông tin được thuật lại, chưa chắc người nói trực tiếp xác nhận.",
+        "pragmatics"
+      ],
+      [
+        "Sie dürfte angekommen sein drückt aus ...",
+        [
+          "eine nahezu sichere Vergangenheit ohne Modalität",
+          "eine plausible Vermutung",
+          "einen Befehl",
+          "eine Fähigkeit"
+        ],
+        1,
+        "dürfte biểu thị suy đoán có cơ sở / khả năng cao.",
+        "modality"
+      ],
+      [
+        "Chọn dạng đúng: Er soll die Firma ___ haben.",
+        [
+          "verlassen",
+          "verließ",
+          "verlässt",
+          "verlassend"
+        ],
+        0,
+        "Modalverb + infinitive perfect: verlassen haben.",
+        "syntax"
+      ],
+      [
+        "Từ nào gần nghĩa với angeblich?",
+        [
+          "allegedly",
+          "confirmed",
+          "certainly",
+          "officially"
+        ],
+        0,
+        "angeblich = allegedly / supposedly.",
+        "vocabulary"
+      ],
+      [
+        "Cách diễn đạt thận trọng nhất khi chưa có xác nhận?",
+        [
+          "Das ist definitiv wahr.",
+          "Es wird berichtet, dass ...",
+          "Ich garantiere das.",
+          "Es steht außer Zweifel."
+        ],
+        1,
+        "Es wird berichtet cho biết nguồn tin mà không khẳng định sự thật tuyệt đối.",
+        "register"
+      ],
+      [
+        "Từ nào có nghĩa ‘tin đồn’?",
+        [
+          "die Quelle",
+          "das Gerücht",
+          "die Behauptung",
+          "die Bestätigung"
+        ],
+        1,
+        "das Gerücht = tin đồn (English: rumour).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘nguồn tin’?",
+        [
+          "angeblich",
+          "die Behauptung",
+          "die Bestätigung",
+          "die Quelle"
+        ],
+        3,
+        "die Quelle = nguồn tin (English: source).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘lời khẳng định’?",
+        [
+          "die Bestätigung",
+          "die Behauptung",
+          "angeblich",
+          "mutmaßlich"
+        ],
+        1,
+        "die Behauptung = lời khẳng định (English: claim).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sự xác nhận’?",
+        [
+          "zutreffen",
+          "angeblich",
+          "mutmaßlich",
+          "die Bestätigung"
+        ],
+        3,
+        "die Bestätigung = sự xác nhận (English: confirmation).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘được cho là’?",
+        [
+          "mutmaßlich",
+          "angeblich",
+          "zutreffen",
+          "bestreiten"
+        ],
+        1,
+        "angeblich = được cho là (English: allegedly).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: soll / er / das Unternehmen / verlassen / haben",
+        "tokens": [
+          "Er",
+          "soll",
+          "das",
+          "Unternehmen",
+          "verlassen",
+          "haben"
+        ],
+        "answer": "Er soll das Unternehmen verlassen haben.",
+        "vi": "Nghe nói ông ấy đã rời công ty."
+      },
+      {
+        "prompt": "Sắp xếp: dürfte / sie / angekommen / sein",
+        "tokens": [
+          "Sie",
+          "dürfte",
+          "angekommen",
+          "sein"
+        ],
+        "answer": "Sie dürfte angekommen sein.",
+        "vi": "Có lẽ bà ấy đã đến nơi."
+      },
+      {
+        "prompt": "Sắp xếp: kann / kaum / stimmen / das",
+        "tokens": [
+          "Das",
+          "kann",
+          "kaum",
+          "stimmen"
+        ],
+        "answer": "Das kann kaum stimmen.",
+        "vi": "Điều đó khó mà đúng."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Nghe nói giám đốc đã từ chức.",
+        "model": "Der Geschäftsführer soll zurückgetreten sein.",
+        "accepted": [
+          "Der Geschäftsführer soll zurückgetreten sein."
+        ],
+        "focus": "sollen + Partizip II + sein."
+      },
+      {
+        "prompt": "Có lẽ báo cáo đã được công bố.",
+        "model": "Der Bericht dürfte veröffentlicht worden sein.",
+        "accepted": [
+          "Der Bericht dürfte veröffentlicht worden sein."
+        ],
+        "focus": "dürfte + passive perfect infinitive."
+      },
+      {
+        "prompt": "Thông tin này vẫn chưa được xác nhận.",
+        "model": "Diese Information ist noch nicht bestätigt worden.",
+        "accepted": [
+          "Diese Information ist noch nicht bestätigt worden."
+        ],
+        "focus": "Bị động Perfekt."
+      }
+    ],
+    "summary": "Modalverben có thể mang nghĩa nhận định của người nói. sollen thường báo cáo hearsay; dürfte là suy đoán có xác suất cao; kann kaum thể hiện mức độ nghi ngờ. Luôn phân biệt nguồn tin với sự kiện đã xác minh."
+  },
+  {
+    "id": "C1-02",
+    "title": "Cải cách và cụm phân từ mở rộng",
+    "topic": "Reformen",
+    "level": "C1",
+    "goal": "Đọc và viết văn phong học thuật/báo chí với Partizipialattribute và mệnh đề quan hệ rút gọn.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "register",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Die von Fachleuten vorgeschlagene Reform wurde vertagt.",
+        "Cải cách do các chuyên gia đề xuất đã bị hoãn.",
+        "Cụm von Fachleuten vorgeschlagene bổ nghĩa cho Reform; Partizip II mang sắc thái bị động.",
+        "The participial attribute “von Fachleuten vorgeschlagene” modifies Reform; past participles often carry passive meaning."
+      ],
+      [
+        "Die seit Jahren diskutierte Maßnahme tritt nun in Kraft.",
+        "Biện pháp được thảo luận nhiều năm nay giờ có hiệu lực.",
+        "seit Jahren + Partizip I/II tạo cụm thông tin cô đọng; tritt in Kraft là cụm động từ.",
+        "Participial modifiers compress relative clauses; “in Kraft treten” is a fixed verb phrase."
+      ],
+      [
+        "Die Regierung plant eine umfassend überarbeitete Verordnung.",
+        "Chính phủ lên kế hoạch cho một nghị định được sửa đổi toàn diện.",
+        "Partizip II có thể dùng như tính từ và nhận đuôi tính từ theo mạo từ/cách/giống/số.",
+        "Past participles function as adjectives and take normal adjective endings."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Reform",
+        "die Reformen",
+        "cải cách",
+        "reform",
+        "🏛️"
+      ],
+      [
+        "die",
+        "Verordnung",
+        "die Verordnungen",
+        "nghị định/quy định",
+        "regulation",
+        "📜"
+      ],
+      [
+        "der",
+        "Fachmann",
+        "die Fachleute",
+        "chuyên gia",
+        "expert",
+        "🧑‍🔬"
+      ],
+      [
+        "vertagen",
+        "",
+        "",
+        "hoãn lại",
+        "to postpone",
+        "⏸️"
+      ],
+      [
+        "in Kraft treten",
+        "",
+        "",
+        "có hiệu lực",
+        "to enter into force",
+        "⚖️"
+      ],
+      [
+        "überarbeiten",
+        "",
+        "",
+        "chỉnh sửa",
+        "to revise",
+        "📝"
+      ],
+      [
+        "die",
+        "Auswirkung",
+        "die Auswirkungen",
+        "tác động",
+        "impact",
+        "🌊"
+      ],
+      [
+        "umstritten",
+        "",
+        "",
+        "gây tranh cãi",
+        "controversial",
+        "⚡"
+      ],
+      [
+        "vorgeschlagen",
+        "",
+        "",
+        "được đề xuất",
+        "proposed",
+        "💡"
+      ],
+      [
+        "weitreichend",
+        "",
+        "",
+        "sâu rộng",
+        "far-reaching",
+        "🌐"
+      ],
+      [
+        "die",
+        "Umsetzung",
+        "die Umsetzungen",
+        "việc thực thi",
+        "implementation",
+        "⚙️"
+      ],
+      [
+        "die",
+        "Anhörung",
+        "die Anhörungen",
+        "phiên điều trần",
+        "hearing",
+        "🎙️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Warum wurde die Reform vertagt?",
+        "vi": "Tại sao cải cách bị hoãn?"
+      },
+      {
+        "speaker": "B",
+        "de": "Die von mehreren Fachverbänden kritisierte Vorlage muss überarbeitet werden.",
+        "vi": "Dự thảo bị nhiều hiệp hội chuyên môn chỉ trích cần được chỉnh sửa."
+      },
+      {
+        "speaker": "A",
+        "de": "Wann tritt die neue Verordnung in Kraft?",
+        "vi": "Khi nào quy định mới có hiệu lực?"
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist noch offen. Zunächst soll eine öffentliche Anhörung stattfinden.",
+        "vi": "Điều đó vẫn chưa rõ. Trước tiên sẽ diễn ra một phiên điều trần công khai."
+      }
+    ],
+    "reading": {
+      "title": "Eine umstrittene Reform",
+      "text": "Die von einer unabhängigen Kommission ausgearbeitete Reform sollte ursprünglich im Frühjahr in Kraft treten. Wegen der von Fachverbänden geäußerten Kritik wurde die Vorlage jedoch vertagt. Die nun überarbeitete Fassung soll nach einer öffentlichen Anhörung erneut geprüft werden.",
+      "translation": "Cải cách do một ủy ban độc lập soạn thảo ban đầu dự kiến có hiệu lực vào mùa xuân. Tuy nhiên, do những chỉ trích được các hiệp hội chuyên môn nêu ra, dự thảo đã bị hoãn. Bản đã chỉnh sửa hiện nay sẽ được xem xét lại sau một phiên điều trần công khai.",
+      "questions": [
+        [
+          "Wer hat die Reform ausgearbeitet?",
+          [
+            "Eine unabhängige Kommission",
+            "Ein Minister allein",
+            "Ein privates Unternehmen"
+          ],
+          0,
+          "Von einer unabhängigen Kommission ausgearbeitet."
+        ],
+        [
+          "Warum wurde die Vorlage vertagt?",
+          [
+            "Wegen der Kritik",
+            "Wegen fehlender Finanzierung",
+            "Wegen eines Streiks"
+          ],
+          0,
+          "Wegen der von Fachverbänden geäußerten Kritik."
+        ],
+        [
+          "Was soll anschließend geschehen?",
+          [
+            "Eine öffentliche Anhörung und erneute Prüfung",
+            "Sofortige Umsetzung",
+            "Endgültige Ablehnung"
+          ],
+          0,
+          "Die Fassung soll nach der Anhörung erneut geprüft werden."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Die ___ Reform wurde vertagt.",
+        [
+          "von Fachleuten vorgeschlagene",
+          "von Fachleuten vorschlagen",
+          "Fachleute vorgeschlagen",
+          "vorgeschlagenen Fachleute"
+        ],
+        0,
+        "Partizip II vorgeschlagen dùng làm thuộc ngữ, chia đuôi -e với die Reform.",
+        "grammar"
+      ],
+      [
+        "“Die seit Jahren diskutierte Maßnahme” có thể viết thành mệnh đề quan hệ nào?",
+        [
+          "die Maßnahme, die seit Jahren diskutiert wird",
+          "die Maßnahme, seit Jahren diskutieren",
+          "die Maßnahme, die diskutiert seit Jahren",
+          "die Maßnahme, seit Jahren wird diskutieren"
+        ],
+        0,
+        "Partizipialattribut rút gọn mệnh đề quan hệ bị động.",
+        "syntax"
+      ],
+      [
+        "in Kraft treten nghĩa là gì?",
+        [
+          "Có hiệu lực",
+          "Bị hoãn",
+          "Bị bác bỏ",
+          "Được đề xuất"
+        ],
+        0,
+        "in Kraft treten = enter into force.",
+        "vocabulary"
+      ],
+      [
+        "Chọn từ phù hợp: Die Vorlage wurde wegen der Kritik ___.",
+        [
+          "vertagt",
+          "vertagen",
+          "vertagend",
+          "vertagte"
+        ],
+        0,
+        "Bị động Präteritum: wurde vertagt.",
+        "verb"
+      ],
+      [
+        "Cụm phân từ mở rộng thường có tác dụng gì trong văn viết?",
+        [
+          "Rút gọn và cô đọng thông tin",
+          "Làm câu mang nghĩa tương lai",
+          "Thay thế mọi động từ",
+          "Chỉ dùng trong khẩu ngữ"
+        ],
+        0,
+        "Participial attributes compress relative clauses and suit dense written registers.",
+        "register"
+      ],
+      [
+        "Từ nào có nghĩa ‘cải cách’?",
+        [
+          "die Verordnung",
+          "die Reform",
+          "der Fachmann",
+          "vertagen"
+        ],
+        1,
+        "die Reform = cải cách (English: reform).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘nghị định/quy định’?",
+        [
+          "in Kraft treten",
+          "der Fachmann",
+          "vertagen",
+          "die Verordnung"
+        ],
+        3,
+        "die Verordnung = nghị định/quy định (English: regulation).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘chuyên gia’?",
+        [
+          "vertagen",
+          "der Fachmann",
+          "in Kraft treten",
+          "überarbeiten"
+        ],
+        1,
+        "der Fachmann = chuyên gia (English: expert).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘hoãn lại’?",
+        [
+          "die Auswirkung",
+          "in Kraft treten",
+          "überarbeiten",
+          "vertagen"
+        ],
+        3,
+        "vertagen = hoãn lại (English: to postpone).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘có hiệu lực’?",
+        [
+          "überarbeiten",
+          "in Kraft treten",
+          "die Auswirkung",
+          "umstritten"
+        ],
+        1,
+        "in Kraft treten = có hiệu lực (English: to enter into force).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: von Fachleuten / vorgeschlagene / die Reform",
+        "tokens": [
+          "Die",
+          "von",
+          "Fachleuten",
+          "vorgeschlagene",
+          "Reform"
+        ],
+        "answer": "Die von Fachleuten vorgeschlagene Reform ...",
+        "vi": "Cải cách do chuyên gia đề xuất ..."
+      },
+      {
+        "prompt": "Sắp xếp: seit Jahren / diskutierte / die Maßnahme",
+        "tokens": [
+          "Die",
+          "seit",
+          "Jahren",
+          "diskutierte",
+          "Maßnahme"
+        ],
+        "answer": "Die seit Jahren diskutierte Maßnahme ...",
+        "vi": "Biện pháp được thảo luận nhiều năm ..."
+      },
+      {
+        "prompt": "Sắp xếp: wurde / die Vorlage / vertagt",
+        "tokens": [
+          "Die",
+          "Vorlage",
+          "wurde",
+          "vertagt"
+        ],
+        "answer": "Die Vorlage wurde vertagt.",
+        "vi": "Dự thảo đã bị hoãn."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Cải cách do chuyên gia đề xuất đã bị hoãn.",
+        "model": "Die von Fachleuten vorgeschlagene Reform wurde vertagt.",
+        "accepted": [
+          "Die von Fachleuten vorgeschlagene Reform wurde vertagt."
+        ],
+        "focus": "Partizipialattribut + Passiv."
+      },
+      {
+        "prompt": "Biện pháp được thảo luận nhiều năm nay có hiệu lực vào tháng tới.",
+        "model": "Die seit Jahren diskutierte Maßnahme tritt nächsten Monat in Kraft.",
+        "accepted": [
+          "Die seit Jahren diskutierte Maßnahme tritt nächsten Monat in Kraft."
+        ],
+        "focus": "Partizipialattribute and fixed verb phrase."
+      },
+      {
+        "prompt": "Bản đã được chỉnh sửa sẽ được công bố.",
+        "model": "Die überarbeitete Fassung wird veröffentlicht.",
+        "accepted": [
+          "Die überarbeitete Fassung wird veröffentlicht."
+        ],
+        "focus": "Partizip II as adjective + passive."
+      }
+    ],
+    "summary": "Partizipialattribute cô đọng mệnh đề quan hệ: die Reform, die vorgeschlagen wurde → die vorgeschlagene Reform. Phải chia đuôi tính từ đúng theo giống, số, cách và loại mạo từ; đây là cấu trúc thiên về văn viết."
+  },
+  {
+    "id": "C1-03",
+    "title": "Khí hậu và chuyển đổi văn phong",
+    "topic": "Klima",
+    "level": "C1",
+    "goal": "Diễn đạt nguyên nhân, hệ quả và biến đổi bằng danh hóa, cụm phân từ và liên kết học thuật.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "register",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "Bei steigenden Temperaturen nimmt der Energiebedarf zu.",
+        "Khi nhiệt độ tăng, nhu cầu năng lượng tăng lên.",
+        "bei + Dativ mở bối cảnh; steigenden là tính từ phân từ; zunehmen là động từ tách.",
+        "“bei” takes dative; participial adjectives compress information; zunehmen is separable."
+      ],
+      [
+        "Aufgrund der anhaltenden Trockenheit sinkt der Ertrag.",
+        "Do tình trạng khô hạn kéo dài, sản lượng giảm.",
+        "aufgrund thường đi với Genitiv trong văn phong chuẩn; danh từ hóa anhaltende Trockenheit.",
+        "“aufgrund” typically governs genitive in formal standard German; nominalisation creates a compact formal style."
+      ],
+      [
+        "Die Reduzierung der Emissionen erfordert langfristige Maßnahmen.",
+        "Việc cắt giảm phát thải đòi hỏi các biện pháp dài hạn.",
+        "Động từ reduzieren chuyển thành danh từ die Reduzierung; cụm der Emissionen là Genitiv.",
+        "Verb-to-noun nominalisation: reduzieren → die Reduzierung; the complement appears in genitive."
+      ]
+    ],
+    "words": [
+      [
+        "das",
+        "Klima",
+        "die Klimate",
+        "khí hậu",
+        "climate",
+        "🌍"
+      ],
+      [
+        "die",
+        "Emission",
+        "die Emissionen",
+        "khí thải/phát thải",
+        "emission",
+        "🏭"
+      ],
+      [
+        "der",
+        "Energiebedarf",
+        "die Energiebedarfe",
+        "nhu cầu năng lượng",
+        "energy demand",
+        "⚡"
+      ],
+      [
+        "die",
+        "Trockenheit",
+        "",
+        "sự khô hạn",
+        "drought/dryness",
+        "☀️"
+      ],
+      [
+        "der",
+        "Ertrag",
+        "die Erträge",
+        "sản lượng",
+        "yield",
+        "🌾"
+      ],
+      [
+        "die",
+        "Reduzierung",
+        "die Reduzierungen",
+        "sự cắt giảm",
+        "reduction",
+        "📉"
+      ],
+      [
+        "die",
+        "Maßnahme",
+        "die Maßnahmen",
+        "biện pháp",
+        "measure",
+        "🛠️"
+      ],
+      [
+        "nachhaltig",
+        "",
+        "",
+        "bền vững",
+        "sustainable",
+        "🌱"
+      ],
+      [
+        "zunehmen",
+        "",
+        "",
+        "tăng lên",
+        "to increase",
+        "⬆️"
+      ],
+      [
+        "sinken",
+        "",
+        "",
+        "giảm xuống",
+        "to decrease",
+        "⬇️"
+      ],
+      [
+        "die",
+        "Auswirkung",
+        "die Auswirkungen",
+        "hệ quả/tác động",
+        "effect/impact",
+        "🌊"
+      ],
+      [
+        "langfristig",
+        "",
+        "",
+        "dài hạn",
+        "long-term",
+        "🗓️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Welche Folgen hat die anhaltende Trockenheit?",
+        "vi": "Tình trạng khô hạn kéo dài gây ra hậu quả gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Die Erträge sinken, und der Wasserbedarf nimmt zu.",
+        "vi": "Sản lượng giảm, còn nhu cầu nước tăng."
+      },
+      {
+        "speaker": "A",
+        "de": "Welche Maßnahmen sind langfristig sinnvoll?",
+        "vi": "Những biện pháp nào có ý nghĩa về lâu dài?"
+      },
+      {
+        "speaker": "B",
+        "de": "Die Reduzierung der Emissionen und eine nachhaltige Wasserplanung sind entscheidend.",
+        "vi": "Việc giảm phát thải và quy hoạch nước bền vững là yếu tố then chốt."
+      }
+    ],
+    "reading": {
+      "title": "Folgen des Klimawandels",
+      "text": "Mit steigenden Durchschnittstemperaturen nimmt in vielen Regionen der Bewässerungsbedarf zu. Gleichzeitig sinken die Erträge, wenn längere Trockenperioden auftreten. Die Reduzierung der Emissionen bleibt eine zentrale Aufgabe. Darüber hinaus müssen Anpassungsmaßnahmen langfristig geplant und regelmäßig überprüft werden.",
+      "translation": "Khi nhiệt độ trung bình tăng, nhu cầu tưới tiêu ở nhiều khu vực tăng lên. Đồng thời, sản lượng giảm khi xuất hiện các giai đoạn khô hạn kéo dài. Việc cắt giảm phát thải vẫn là nhiệm vụ trọng tâm. Ngoài ra, các biện pháp thích ứng cần được lên kế hoạch dài hạn và kiểm tra thường xuyên.",
+      "questions": [
+        [
+          "Was nimmt bei steigenden Temperaturen zu?",
+          [
+            "Der Bewässerungsbedarf",
+            "Die Niederschlagsmenge überall",
+            "Die Bodenqualität"
+          ],
+          0,
+          "Der Bewässerungsbedarf nimmt zu."
+        ],
+        [
+          "Was bleibt eine zentrale Aufgabe?",
+          [
+            "Die Reduzierung der Emissionen",
+            "Die Erhöhung des Verbrauchs",
+            "Der Verzicht auf Planung"
+          ],
+          0,
+          "Die Reduzierung der Emissionen."
+        ],
+        [
+          "Wie sollen Anpassungsmaßnahmen geplant werden?",
+          [
+            "Langfristig",
+            "Spontan",
+            "Einmalig"
+          ],
+          0,
+          "Sie müssen langfristig geplant werden."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Bei ___ Temperaturen steigt der Energiebedarf.",
+        [
+          "steigende",
+          "steigenden",
+          "gestiegen",
+          "steigen"
+        ],
+        1,
+        "bei + Dativ plural → steigenden Temperaturen.",
+        "case"
+      ],
+      [
+        "“die Reduzierung der Emissionen” là ví dụ của ...",
+        [
+          "Nominalisierung",
+          "Konjunktiv II",
+          "Indirekte Frage",
+          "Partizip Perfekt"
+        ],
+        0,
+        "reduzieren → die Reduzierung.",
+        "grammar"
+      ],
+      [
+        "Aufgrund ___ Trockenheit sinkt der Ertrag.",
+        [
+          "die",
+          "der",
+          "den",
+          "dem"
+        ],
+        1,
+        "aufgrund + Genitiv; die Trockenheit → der Trockenheit.",
+        "case"
+      ],
+      [
+        "Trái nghĩa với zunehmen là gì?",
+        [
+          "abnehmen",
+          "aufnehmen",
+          "annehmen",
+          "mitnehmen"
+        ],
+        0,
+        "zunehmen = increase; abnehmen = decrease.",
+        "vocabulary"
+      ],
+      [
+        "Câu nào phù hợp văn phong phân tích?",
+        [
+          "Das Wetter ist voll schlimm.",
+          "Die anhaltende Trockenheit beeinträchtigt die Erträge.",
+          "Es ist irgendwie trocken.",
+          "Alle finden das doof."
+        ],
+        1,
+        "Câu khách quan, chính xác và giàu thông tin hơn.",
+        "register"
+      ],
+      [
+        "Từ nào có nghĩa ‘khí hậu’?",
+        [
+          "die Emission",
+          "das Klima",
+          "der Energiebedarf",
+          "die Trockenheit"
+        ],
+        1,
+        "das Klima = khí hậu (English: climate).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘khí thải/phát thải’?",
+        [
+          "der Ertrag",
+          "der Energiebedarf",
+          "die Trockenheit",
+          "die Emission"
+        ],
+        3,
+        "die Emission = khí thải/phát thải (English: emission).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘nhu cầu năng lượng’?",
+        [
+          "die Trockenheit",
+          "der Energiebedarf",
+          "der Ertrag",
+          "die Reduzierung"
+        ],
+        1,
+        "der Energiebedarf = nhu cầu năng lượng (English: energy demand).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sự khô hạn’?",
+        [
+          "die Maßnahme",
+          "der Ertrag",
+          "die Reduzierung",
+          "die Trockenheit"
+        ],
+        3,
+        "die Trockenheit = sự khô hạn (English: drought/dryness).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘sản lượng’?",
+        [
+          "die Reduzierung",
+          "der Ertrag",
+          "die Maßnahme",
+          "nachhaltig"
+        ],
+        1,
+        "der Ertrag = sản lượng (English: yield).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: der Energiebedarf / bei steigenden Temperaturen / nimmt zu",
+        "tokens": [
+          "Bei",
+          "steigenden",
+          "Temperaturen",
+          "nimmt",
+          "der",
+          "Energiebedarf",
+          "zu"
+        ],
+        "answer": "Bei steigenden Temperaturen nimmt der Energiebedarf zu.",
+        "vi": "Khi nhiệt độ tăng, nhu cầu năng lượng tăng."
+      },
+      {
+        "prompt": "Sắp xếp: der Emissionen / die Reduzierung / ist wichtig",
+        "tokens": [
+          "Die",
+          "Reduzierung",
+          "der",
+          "Emissionen",
+          "ist",
+          "wichtig"
+        ],
+        "answer": "Die Reduzierung der Emissionen ist wichtig.",
+        "vi": "Việc cắt giảm phát thải rất quan trọng."
+      },
+      {
+        "prompt": "Sắp xếp: aufgrund / sinken / der Trockenheit / die Erträge",
+        "tokens": [
+          "Aufgrund",
+          "der",
+          "Trockenheit",
+          "sinken",
+          "die",
+          "Erträge"
+        ],
+        "answer": "Aufgrund der Trockenheit sinken die Erträge.",
+        "vi": "Do khô hạn, sản lượng giảm."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Khi nhiệt độ tăng, nhu cầu năng lượng tăng.",
+        "model": "Bei steigenden Temperaturen nimmt der Energiebedarf zu.",
+        "accepted": [
+          "Bei steigenden Temperaturen nimmt der Energiebedarf zu."
+        ],
+        "focus": "bei + Dativ; động từ tách zunehmen."
+      },
+      {
+        "prompt": "Việc cắt giảm phát thải là cần thiết.",
+        "model": "Die Reduzierung der Emissionen ist notwendig.",
+        "accepted": [
+          "Die Reduzierung der Emissionen ist notwendig."
+        ],
+        "focus": "Nominalisierung + Genitiv."
+      },
+      {
+        "prompt": "Do khô hạn kéo dài, sản lượng giảm.",
+        "model": "Aufgrund der anhaltenden Trockenheit sinken die Erträge.",
+        "accepted": [
+          "Aufgrund der anhaltenden Trockenheit sinken die Erträge."
+        ],
+        "focus": "aufgrund + Genitiv."
+      }
+    ],
+    "summary": "Văn phong học thuật tiếng Đức thường dùng danh hóa và cụm phân từ để cô đọng thông tin. Chú ý Genitiv sau aufgrund trong văn phong chuẩn, Dativ sau bei và động từ tách như zunehmen."
+  }
+]

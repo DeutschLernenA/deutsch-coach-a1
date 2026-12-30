@@ -1,0 +1,57 @@
+{
+  "batch": "1",
+  "completeLessonIds": [
+    "A1-08",
+    "A1-09",
+    "A1-11",
+    "A1-13",
+    "A1-15",
+    "A1-16",
+    "A2-01",
+    "A2-02",
+    "A2-03",
+    "B1-01",
+    "B1-02",
+    "B1-03",
+    "B2-01",
+    "B2-02",
+    "B2-03",
+    "C1-01",
+    "C1-02",
+    "C1-03"
+  ],
+  "legacyA1LessonCount": 13,
+  "newFullLessonCount": 18,
+  "levels": {
+    "A1": {
+      "topicCount": 18,
+      "fullTopics": 17
+    },
+    "A2": {
+      "topicCount": 10,
+      "fullTopics": 3
+    },
+    "B1": {
+      "topicCount": 10,
+      "fullTopics": 3
+    },
+    "B2": {
+      "topicCount": 10,
+      "fullTopics": 3
+    },
+    "C1": {
+      "topicCount": 8,
+      "fullTopics": 3
+    }
+  },
+  "learningDesign": [
+    "dialogue with browser text-to-speech",
+    "2–3 sentence patterns with Vietnamese and English explanations",
+    "10–12 vocabulary items",
+    "short reading with comprehension checks",
+    "10 mixed quiz questions",
+    "3 sentence-order tasks",
+    "3 writing prompts",
+    "lesson summary"
+  ]
+}
