@@ -153,7 +153,7 @@ assert.match(js, /recommendedLevel/);
 assert.match(js, /không bắt buộc đi tuần tự từ bài chào hỏi/);
 assert.match(js, /domainTopics/);
 assert.match(JSON.stringify(legacy), /Guten Morgen, Anna!/);
-assert.doesNotMatch(JSON.stringify(legacy), /Begrüßung/);
+assert.match(JSON.stringify(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0]), /Wie geht es dir/);
 
 assert.match(app, /function readingOptionVi/);
 assert.match(app, /function uniqueReadingText/);
