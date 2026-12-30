@@ -30,7 +30,11 @@ assert.equal(roadmap.length, 7);
 assert.equal(Object.keys(curriculum.levels).join(','), 'A1,A2,B1,B2,C1');
 assert.deepEqual(Object.fromEntries(Object.entries(curriculum.levels).map(([k,v])=>[k,v.bai.length])), {A1:18,A2:10,B1:10,B2:10,C1:8});
 assert.equal(manifest.completeLessonIds.length, 18);
-assert.equal(manifest.schemaVersion, 2);\nassert.deepEqual(manifest.languages, ['de','vi','en']);\nassert.ok(manifest.lessonBatches.includes('data/lessons-expanded-batch1.json'));\nassert.equal(lessonSchema.properties.schemaVersion.const, 2);\nassert.deepEqual(lessonSchema.properties.languages.items.enum, ['de','vi','en']);
+assert.equal(manifest.schemaVersion, 2);
+assert.deepEqual(manifest.languages, ['de','vi','en']);
+assert.ok(manifest.lessonBatches.includes('data/lessons-expanded-batch1.json'));
+assert.equal(lessonSchema.properties.schemaVersion.const, 2);
+assert.deepEqual(lessonSchema.properties.languages.items.enum, ['de','vi','en']);
 
 const quizTotal = lessons.reduce((total, lesson) => total + lesson.quiz.length, 0);
 assert.equal(quizTotal, 310);
@@ -65,7 +69,9 @@ assert.equal(legacy[10].words.filter((word) => word[1] === 'Bahnhof').length, 1)
 assert.doesNotMatch(JSON.stringify(lessons), /sở hữu cách giống cái/);
 assert.doesNotMatch(JSON.stringify(lessons), /"—"/);
 assert.match(js, /version: 7/);
-assert.match(js, /lessonBatches/);\nassert.match(js, /normalizeLesson/);\nassert.match(js, /reconcileStableLessonIds/);
+assert.match(js, /lessonBatches/);
+assert.match(js, /normalizeLesson/);
+assert.match(js, /reconcileStableLessonIds/);
 assert.match(js, /migrateLessonStep/);
 assert.match(js, /const intervals = \[1, 3, 7, 14\]/);
 assert.match(js, /item\.due = Date\.now\(\) \+ DAY/);
