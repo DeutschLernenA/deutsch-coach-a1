@@ -1,7 +1,7 @@
 const CACHE = 'deutsch-coach-a1-v2-anki';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
-  './assets/icon-192.png', './assets/icon-512.png',
+  './assets/icon.svg',
   './data-safety.js', './study-engine.js', './app.js', './phase2.js', './anki.js',
   './data/diagnostic.json', './data/lessons-a1.json', './data/roadmap.json',
   './data/explanations.json', './data/curriculum-a1-c1.json', './data/content-manifest.json',
