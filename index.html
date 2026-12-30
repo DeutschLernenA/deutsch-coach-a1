@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#182b45">
-<title>Deutsch Coach – Gia sư tiếng Đức</title>
+<title>Deutsch Coach – Từ vựng Đức A1–B2+ và gia sư tiếng Đức</title>
 <link rel="stylesheet" href="styles.css">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.svg">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <meta name="description" content="Deutsch Coach – ứng dụng tự học tiếng Đức A1–C1 bằng tiếng Việt, có hỗ trợ giải thích Đức–Việt–Anh.">
 </head>
 <body><main class="wrap" id="app">
 <header class="top"><div><div class="brand">🇩🇪 Deutsch Coach</div><div class="sub">Gia sư tiếng Đức cá nhân · A0 → C1 theo lộ trình CEFR</div></div><div class="actions"><button class="btn" id="themeBtn" aria-label="Đổi giao diện">☾</button><button class="btn" id="exportBtn">Xuất dữ liệu</button></div></header>
 <section class="card"><div class="row"><b>Tổng quan học tập</b><span class="pill" id="levelPill">Chưa kiểm tra đầu vào</span></div><div class="grid mt-12"><div class="stat"><b id="dayStat">0</b><span class="small muted">Số ngày học</span></div><div class="stat"><b id="vocabStat">0</b><span class="small muted">Từ vựng đã học</span></div><div class="stat"><b id="lessonStat">0</b><span class="small muted">Bài hoàn thành</span></div><div class="stat"><b id="reviewStat">0</b><span class="small muted">Mục cần ôn</span></div></div><div class="progress mt-13"><i id="mainProgress"></i></div><div class="small muted mt-6" id="progressText">Làm bài kiểm tra đầu vào để hệ thống xây dựng lộ trình.</div></section>
-<nav class="tabs" id="tabs"><button class="tab active" data-page="home">🏠 Tổng quan</button><button class="tab" data-page="diagnostic">🧭 Kiểm tra đầu vào</button><button class="tab" data-page="plan">🗺️ Lộ trình A1–C1</button><button class="tab" data-page="review">🔁 Ôn tập</button><button class="tab" data-page="vocabulary">📚 Từ vựng A1</button><button class="tab" data-page="practice">📖 Đọc & Viết</button><button class="tab" data-page="data">💾 Dữ liệu</button></nav>
+<nav class="tabs" id="tabs"><button class="tab active" data-page="home">🏠 Tổng quan</button><button class="tab" data-page="diagnostic">🧭 Kiểm tra đầu vào</button><button class="tab" data-page="plan">🗺️ Lộ trình A1–C1</button><button class="tab" data-page="review">🔁 Ôn tập</button><button class="tab" data-page="vocabulary">📚 Từ vựng A1–B2+</button><button class="tab" data-page="practice">📖 Đọc & Viết</button><button class="tab" data-page="data">💾 Dữ liệu</button></nav>
 <section id="homePage">
 <div class="card" id="welcome"><h2 id="welcomeGreeting">Chào mừng bạn đến với Deutsch Coach!</h2><p class="muted">Hồ sơ và tiến độ chỉ được lưu cục bộ trên thiết bị này.</p><div class="profile-bar mt-8" id="profileBar"><input class="input" id="profileName" maxlength="60" autocomplete="given-name" placeholder="Tên bạn muốn được gọi" aria-label="Tên người học"><button class="btn" id="saveProfile" type="button">Lưu hồ sơ</button><button class="profile-switch" id="switchProfile" type="button" aria-label="Đổi hoặc tạo hồ sơ" title="Đổi hoặc tạo hồ sơ">⋯</button></div><p class="small muted" id="profileIdentity"></p><div class="notice small mt-12">Bài kiểm tra đầu vào gồm 36 câu, khoảng 15–25 phút. Có phần từ vựng, ngữ pháp, đọc hiểu và vận dụng. Không giới hạn thời gian hay số lần làm lại.</div><button class="btn primary" id="startDiag">Bắt đầu kiểm tra đầu vào →</button><button class="btn" id="startA0">Mới hoàn toàn (A0) → Vào thẳng Bài 1</button></div>
 <div class="card"><div class="row"><h3 class="m-0">Bài tiếp theo được đề xuất</h3><span class="pill" id="nextTag">Chờ đánh giá</span></div><div id="nextLesson" class="muted my-9">Hoàn thành bài kiểm tra để hệ thống chọn điểm bắt đầu phù hợp.</div><button class="btn primary" id="startNext" disabled>Vào bài học →</button></div>
@@ -24,11 +24,11 @@
 <section id="reviewPage" class="hide"><div class="card"><h2 class="mt-0">Ôn tập ngắt quãng</h2><p class="muted">Lỗi sai được lên lịch ôn sau 1, 3, 7 và 14 ngày. Ôn lại giúp chuyển kiến thức sang trí nhớ dài hạn.</p><div id="reviewSummary" class="notice small" aria-live="polite"></div><div id="reviewItems"></div><div class="actions mt-12"><button class="btn" id="reviewStart">Làm mới danh sách ôn đến hạn</button><button class="btn primary" id="reviewDiagnostic">Làm lại kiểm tra đầu vào</button></div></div></section>
 <section id="vocabularyPage" class="hide">
  <div class="card">
-  <div class="row"><h2 class="mt-0">Từ vựng Anki A1</h2><span class="pill">German Frequency Deck v2.1</span></div>
-  <p class="muted">Kho dữ liệu được trích xuất từ bộ Anki bạn cung cấp. Nghĩa tiếng Anh và ví dụ được giữ theo nguồn; bộ gốc không có nghĩa tiếng Việt nên ứng dụng không tự bịa bản dịch. Mạo từ và số nhiều chỉ được dùng trong câu hỏi khi nguồn đủ căn cứ.</p>
+  <div class="row"><h2 class="mt-0">Toàn bộ từ vựng Anki A1–B2+</h2><span class="pill">German Frequency Deck v2.1</span></div>
+  <p class="muted">Toàn bộ 5.009 ghi chú từ gói Anki gốc, gồm A1, A2, B1 và B2+. Có tìm kiếm, lọc cấp độ/từ loại, ví dụ, IPA, bảng chia động từ khi nguồn có và luyện tập theo cấp độ. Nghĩa tiếng Anh được giữ nguyên; không tự tạo nghĩa tiếng Việt, mạo từ, số nhiều hay chủ đề còn thiếu.</p>
   <div id="ankiSummary" class="notice small" aria-live="polite">Kho từ vựng chưa tải.</div>
-  <div class="anki-controls mt-12"><input id="ankiSearch" class="input" type="search" placeholder="Tìm từ Đức, nghĩa Anh hoặc câu ví dụ…"><select id="ankiPosFilter" class="input"><option value="all">Tất cả loại từ</option></select><label class="anki-drafts"><input id="ankiShowDrafts" type="checkbox"> Hiện cả mục cần rà soát</label></div>
-  <div class="actions mt-12"><button class="btn primary" id="ankiPracticeStart" type="button">Luyện 10 câu ngẫu nhiên</button></div>
+  <div class="anki-controls mt-12"><input id="ankiSearch" class="input" type="search" placeholder="Tìm từ Đức, nghĩa Anh hoặc câu ví dụ…"><select id="ankiLevelFilter" class="input" aria-label="Lọc cấp độ"><option value="all">Tất cả cấp độ · A1–B2+</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2+">B2+ (không tách C1)</option></select><select id="ankiPosFilter" class="input" aria-label="Lọc từ loại"><option value="all">Tất cả loại từ</option></select><label class="anki-drafts"><input id="ankiShowDrafts" type="checkbox" checked> Hiện cả mục cần rà soát</label></div>
+  <div class="actions mt-12"><button class="btn primary" id="ankiPracticeStart" type="button">Luyện 10 câu ngẫu nhiên theo bộ lọc cấp độ</button></div>
   <div id="ankiPractice" class="mt-12"></div>
   <div id="ankiList" class="mt-12"><div class="notice">Mở tab này để tải kho từ vựng.</div></div>
  </div>
