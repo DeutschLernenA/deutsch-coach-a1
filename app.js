@@ -244,7 +244,7 @@
     const record = {
       id: item.id,
       type: item.type || 'question',
-      topicTag: item.topicTag || item.type || 'general',
+      topicTag: item.topicTag || existing?.topicTag || item.type || 'general',
       prompt: item.prompt || item.title || 'Ôn tập',
       answer: item.answer || '',
       explanation: item.explanation || '',
@@ -741,7 +741,7 @@
       }).join(''));
     $('reviewItems').querySelectorAll('[data-review-filter]').forEach(b=>b.onclick=()=>{reviewTopicFilter=b.dataset.reviewFilter;revealedReviews.clear();renderReviews();});
     if($('reviewClearFilter'))$('reviewClearFilter').onclick=()=>{reviewTopicFilter=null;renderReviews();};
-    $('reviewItems').querySelectorAll('[data-review-choice]').forEach(b=>b.onclick=()=>{
+    $('reviewItems').querySelectorAll('[data-copy-review]').forEach(b=>b.onclick=async()=>{const item=state.reviews.find(r=>r.id===b.dataset.copyReview);if(!item)return;const text='Giải thích câu hỏi tiếng Đức bằng tiếng Việt, nêu quy tắc và ví dụ.\\nCâu hỏi: '+item.prompt+'\\nĐáp án tham khảo: '+item.answer+'\\nGiải thích: '+item.explanation;try{await navigator.clipboard.writeText(text);b.textContent='Đã sao chép';}catch{b.textContent='Không thể sao chép';}});\n    $('reviewItems').querySelectorAll('[data-review-choice]').forEach(b=>b.onclick=()=>{
       const item=state.reviews.find(r=>r.id===b.dataset.reviewId),card=b.closest('.review-card');
       const correct=Number(b.dataset.reviewChoice)===0;
       card.querySelectorAll('[data-review-choice]').forEach(x=>x.disabled=true);
