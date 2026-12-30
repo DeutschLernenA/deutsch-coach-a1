@@ -152,7 +152,7 @@ assert.match(js, /function placementTrack/);
 assert.match(js, /recommendedLevel/);
 assert.match(js, /không bắt buộc đi tuần tự từ bài chào hỏi/);
 assert.match(js, /domainTopics/);
-assert.match(js, /Guten Morgen, Anna!/);
+assert.match(JSON.stringify(legacy), /Guten Morgen, Anna!/);
 assert.doesNotMatch(JSON.stringify(legacy), /Begrüßung/);
 
 assert.match(app, /function readingOptionVi/);
