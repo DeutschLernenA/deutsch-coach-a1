@@ -998,3 +998,3354 @@
         "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
         "model": "Meine Telefonnummer ist ...",
         "accepted": [
+          "Meine Telefonnummer ist ..."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Đại từ nhân xưng và sein",
+    "topic": "Personalpronomen und sein",
+    "level": "A1",
+    "goal": "Dùng đúng ich, du, er/sie/es, wir, ihr, sie/Sie và sein.",
+    "patterns": [
+      [
+        "Ich bin ...",
+        "Tôi là ...",
+        "bin đi với ich.",
+        "Use this pattern in a short everyday exchange: Ich bin ..."
+      ],
+      [
+        "Du bist ...",
+        "Bạn là ...",
+        "bist đi với du.",
+        "Use this pattern in a short everyday exchange: Du bist ..."
+      ],
+      [
+        "Wir sind ...",
+        "Chúng tôi là ...",
+        "sind đi với wir.",
+        "Use this pattern in a short everyday exchange: Wir sind ..."
+      ]
+    ],
+    "words": [
+      [
+        "ich",
+        "",
+        "",
+        "tôi",
+        "",
+        ""
+      ],
+      [
+        "du",
+        "",
+        "",
+        "bạn thân mật",
+        "",
+        ""
+      ],
+      [
+        "er",
+        "",
+        "",
+        "anh ấy",
+        "",
+        ""
+      ],
+      [
+        "sie",
+        "",
+        "",
+        "cô ấy / họ",
+        "",
+        ""
+      ],
+      [
+        "es",
+        "",
+        "",
+        "nó",
+        "",
+        ""
+      ],
+      [
+        "wir",
+        "",
+        "",
+        "chúng tôi",
+        "",
+        ""
+      ],
+      [
+        "ihr",
+        "",
+        "",
+        "các bạn",
+        "",
+        ""
+      ],
+      [
+        "Sie",
+        "",
+        "",
+        "ông/bà/anh/chị (lịch sự)",
+        "",
+        ""
+      ],
+      [
+        "wir",
+        "",
+        "",
+        "chúng tôi",
+        "we",
+        "👥"
+      ],
+      [
+        "ihr",
+        "",
+        "",
+        "các bạn",
+        "you (plural)",
+        "👥"
+      ]
+    ],
+    "quiz": [
+      [
+        "Er ___ müde.",
+        [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        2,
+        "sein chia với er thành ist."
+      ],
+      [
+        "Wir ___ aus Hanoi.",
+        [
+          "sind",
+          "seid",
+          "ist"
+        ],
+        0,
+        "sein chia với wir thành sind."
+      ],
+      [
+        "Sie (lịch sự) ___ Herr Müller.",
+        [
+          "sind",
+          "seid",
+          "bist"
+        ],
+        0,
+        "Sie lịch sự chia động từ giống ngôi thứ ba số nhiều: sind."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tôi’?",
+        [
+          "ich",
+          "du",
+          "er",
+          "sie"
+        ],
+        0,
+        "‘tôi’ tương ứng với ich. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bạn thân mật’?",
+        [
+          "du",
+          "er",
+          "sie",
+          "es"
+        ],
+        0,
+        "‘bạn thân mật’ tương ứng với du. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘anh ấy’?",
+        [
+          "er",
+          "sie",
+          "es",
+          "wir"
+        ],
+        0,
+        "‘anh ấy’ tương ứng với er. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘cô ấy / họ’?",
+        [
+          "sie",
+          "es",
+          "wir",
+          "ihr"
+        ],
+        0,
+        "‘cô ấy / họ’ tương ứng với sie. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nó’?",
+        [
+          "es",
+          "wir",
+          "ihr",
+          "Sie"
+        ],
+        0,
+        "‘nó’ tương ứng với es. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘chúng tôi’?",
+        [
+          "wir",
+          "ihr",
+          "Sie",
+          "ich"
+        ],
+        0,
+        "‘chúng tôi’ tương ứng với wir. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘các bạn’?",
+        [
+          "ihr",
+          "Sie",
+          "ich",
+          "du"
+        ],
+        0,
+        "‘các bạn’ tương ứng với ihr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Chúng tôi là sinh viên.",
+      "Wir sind Studenten.",
+      [
+        "Wir sind Studenten.",
+        "Wir sind Studentinnen und Studenten."
+      ]
+    ],
+    "id": "A1-SUPP-01",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Personalpronomen und sein: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich bin ...",
+        "vi": "Tôi là ..."
+      },
+      {
+        "speaker": "B",
+        "de": "Wir sind ...",
+        "vi": "Chúng tôi là ..."
+      },
+      {
+        "speaker": "A",
+        "de": "Ich bin ...",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Wir sind ...",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich bin ... Wir sind ...",
+      "translation": "Tôi là ... Chúng tôi là ...",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Personalpronomen und sein",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Personalpronomen und sein."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "...",
+          "bin",
+          "Ich"
+        ],
+        "answer": "Ich bin ...",
+        "vi": "Tôi là ..."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "...",
+          "bist",
+          "Du"
+        ],
+        "answer": "Du bist ...",
+        "vi": "Bạn là ..."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "...",
+          "sind",
+          "Wir"
+        ],
+        "answer": "Wir sind ...",
+        "vi": "Chúng tôi là ..."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Chúng tôi là sinh viên.",
+        "model": "Wir sind Studenten.",
+        "accepted": [
+          "Wir sind Studenten.",
+          "Wir sind Studentinnen und Studenten."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Wir sind Studenten.",
+        "accepted": [
+          "Wir sind Studenten.",
+          "Wir sind Studentinnen und Studenten."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Wir sind ...",
+        "accepted": [
+          "Wir sind ..."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Động từ thường ở hiện tại",
+    "topic": "Verben im Präsens",
+    "level": "A1",
+    "goal": "Chia động từ wohnen, lernen, arbeiten, machen và sprechen.",
+    "patterns": [
+      [
+        "Ich lerne Deutsch.",
+        "Tôi học tiếng Đức.",
+        "Động từ chia theo chủ ngữ; ich thường có đuôi -e.",
+        "Use this pattern in a short everyday exchange: Ich lerne Deutsch."
+      ],
+      [
+        "Er arbeitet in Hanoi.",
+        "Anh ấy làm việc ở Hà Nội.",
+        "Với gốc động từ kết thúc bằng -t/-d, ngôi er thường thêm -et.",
+        "Use this pattern in a short everyday exchange: Er arbeitet in Hanoi."
+      ]
+    ],
+    "words": [
+      [
+        "lernen",
+        "",
+        "",
+        "học",
+        "",
+        ""
+      ],
+      [
+        "wohnen",
+        "",
+        "",
+        "sống",
+        "",
+        ""
+      ],
+      [
+        "arbeiten",
+        "",
+        "",
+        "làm việc",
+        "",
+        ""
+      ],
+      [
+        "machen",
+        "",
+        "",
+        "làm",
+        "",
+        ""
+      ],
+      [
+        "sprechen",
+        "",
+        "",
+        "nói",
+        "",
+        ""
+      ],
+      [
+        "verstehen",
+        "",
+        "",
+        "hiểu",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Arbeit",
+        "die Arbeiten",
+        "công việc",
+        "",
+        ""
+      ],
+      [
+        "lernen",
+        "",
+        "",
+        "học",
+        "to learn",
+        "📚"
+      ],
+      [
+        "arbeiten",
+        "",
+        "",
+        "làm việc",
+        "to work",
+        "💼"
+      ],
+      [
+        "schreiben",
+        "",
+        "",
+        "viết",
+        "to write",
+        "✍️"
+      ]
+    ],
+    "quiz": [
+      [
+        "Du ___ Deutsch.",
+        [
+          "lerne",
+          "lernst",
+          "lernt"
+        ],
+        1,
+        "du thường có đuôi -st."
+      ],
+      [
+        "Er ___ in Hanoi.",
+        [
+          "wohne",
+          "wohnst",
+          "wohnt"
+        ],
+        2,
+        "er thường có đuôi -t."
+      ],
+      [
+        "Wir ___ zusammen.",
+        [
+          "lernen",
+          "lernt",
+          "lernst"
+        ],
+        0,
+        "wir dùng dạng lernen."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘học’?",
+        [
+          "lernen",
+          "wohnen",
+          "arbeiten",
+          "machen"
+        ],
+        0,
+        "‘học’ tương ứng với lernen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘sống’?",
+        [
+          "wohnen",
+          "arbeiten",
+          "machen",
+          "sprechen"
+        ],
+        0,
+        "‘sống’ tương ứng với wohnen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘làm việc’?",
+        [
+          "arbeiten",
+          "machen",
+          "sprechen",
+          "verstehen"
+        ],
+        0,
+        "‘làm việc’ tương ứng với arbeiten. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘làm’?",
+        [
+          "machen",
+          "sprechen",
+          "verstehen",
+          "die Arbeit"
+        ],
+        0,
+        "‘làm’ tương ứng với machen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nói’?",
+        [
+          "sprechen",
+          "verstehen",
+          "die Arbeit",
+          "lernen"
+        ],
+        0,
+        "‘nói’ tương ứng với sprechen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘hiểu’?",
+        [
+          "verstehen",
+          "die Arbeit",
+          "lernen",
+          "wohnen"
+        ],
+        0,
+        "‘hiểu’ tương ứng với verstehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘công việc’?",
+        [
+          "die Arbeit",
+          "lernen",
+          "wohnen",
+          "arbeiten"
+        ],
+        0,
+        "‘công việc’ tương ứng với die Arbeit. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi học tiếng Đức.",
+      "Ich lerne Deutsch.",
+      [
+        "Ich lerne Deutsch."
+      ]
+    ],
+    "id": "A1-06",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Verben im Präsens: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich lerne Deutsch.",
+        "vi": "Tôi học tiếng Đức."
+      },
+      {
+        "speaker": "B",
+        "de": "Er arbeitet in Hanoi.",
+        "vi": "Anh ấy làm việc ở Hà Nội."
+      },
+      {
+        "speaker": "A",
+        "de": "Ich lerne Deutsch.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Er arbeitet in Hanoi.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich lerne Deutsch. Er arbeitet in Hanoi.",
+      "translation": "Tôi học tiếng Đức. Anh ấy làm việc ở Hà Nội.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Verben im Präsens",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Verben im Präsens."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Deutsch.",
+          "lerne",
+          "Ich"
+        ],
+        "answer": "Ich lerne Deutsch.",
+        "vi": "Tôi học tiếng Đức."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "Hanoi.",
+          "in",
+          "arbeitet",
+          "Er"
+        ],
+        "answer": "Er arbeitet in Hanoi.",
+        "vi": "Anh ấy làm việc ở Hà Nội."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Deutsch.",
+          "lerne",
+          "Ich"
+        ],
+        "answer": "Ich lerne Deutsch.",
+        "vi": "Tôi học tiếng Đức."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi học tiếng Đức.",
+        "model": "Ich lerne Deutsch.",
+        "accepted": [
+          "Ich lerne Deutsch."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich lerne Deutsch.",
+        "accepted": [
+          "Ich lerne Deutsch."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Er arbeitet in Hanoi.",
+        "accepted": [
+          "Er arbeitet in Hanoi."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Danh từ và der–die–das",
+    "topic": "Artikel und Plural",
+    "level": "A1",
+    "goal": "Ghi nhớ giống danh từ cùng số nhiều; dùng mạo từ xác định và không xác định.",
+    "patterns": [
+      [
+        "Das ist ein Tisch.",
+        "Đây là một cái bàn.",
+        "Tisch giống đực nên dùng ein.",
+        "Use this pattern in a short everyday exchange: Das ist ein Tisch."
+      ],
+      [
+        "Das ist eine Lampe.",
+        "Đây là một chiếc đèn.",
+        "Lampe giống cái nên dùng eine.",
+        "Use this pattern in a short everyday exchange: Das ist eine Lampe."
+      ],
+      [
+        "Das ist ein Buch.",
+        "Đây là một quyển sách.",
+        "Buch giống trung nên dùng ein.",
+        "Use this pattern in a short everyday exchange: Das ist ein Buch."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Tisch",
+        "die Tische",
+        "bàn",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Lampe",
+        "die Lampen",
+        "đèn",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Buch",
+        "die Bücher",
+        "sách",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Stuhl",
+        "die Stühle",
+        "ghế",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Tür",
+        "die Türen",
+        "cửa",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Fenster",
+        "die Fenster",
+        "cửa sổ",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Wohnung",
+        "die Wohnungen",
+        "căn hộ",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Zimmer",
+        "die Zimmer",
+        "phòng",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Stuhl",
+        "die Stühle",
+        "ghế",
+        "chair",
+        "🪑"
+      ],
+      [
+        "die",
+        "Lampe",
+        "die Lampen",
+        "đèn",
+        "lamp",
+        "💡"
+      ]
+    ],
+    "quiz": [
+      [
+        "___ Buch",
+        [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        2,
+        "Buch là giống trung."
+      ],
+      [
+        "Số nhiều của die Lampe?",
+        [
+          "die Lampen",
+          "die Lampe",
+          "die Lamper"
+        ],
+        0,
+        "Số nhiều là Lampen."
+      ],
+      [
+        "___ Tisch",
+        [
+          "Ein",
+          "Eine",
+          "Einen"
+        ],
+        0,
+        "Tisch giống đực; Nominativ dùng ein Tisch."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bàn’?",
+        [
+          "der Tisch",
+          "die Lampe",
+          "das Buch",
+          "der Stuhl"
+        ],
+        0,
+        "‘bàn’ tương ứng với der Tisch. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đèn’?",
+        [
+          "die Lampe",
+          "das Buch",
+          "der Stuhl",
+          "die Tür"
+        ],
+        0,
+        "‘đèn’ tương ứng với die Lampe. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘sách’?",
+        [
+          "das Buch",
+          "der Stuhl",
+          "die Tür",
+          "das Fenster"
+        ],
+        0,
+        "‘sách’ tương ứng với das Buch. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘ghế’?",
+        [
+          "der Stuhl",
+          "die Tür",
+          "das Fenster",
+          "die Wohnung"
+        ],
+        0,
+        "‘ghế’ tương ứng với der Stuhl. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘cửa’?",
+        [
+          "die Tür",
+          "das Fenster",
+          "die Wohnung",
+          "das Zimmer"
+        ],
+        0,
+        "‘cửa’ tương ứng với die Tür. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘cửa sổ’?",
+        [
+          "das Fenster",
+          "die Wohnung",
+          "das Zimmer",
+          "der Tisch"
+        ],
+        0,
+        "‘cửa sổ’ tương ứng với das Fenster. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘căn hộ’?",
+        [
+          "die Wohnung",
+          "das Zimmer",
+          "der Tisch",
+          "die Lampe"
+        ],
+        0,
+        "‘căn hộ’ tương ứng với die Wohnung. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Đây là một quyển sách.",
+      "Das ist ein Buch.",
+      [
+        "Das ist ein Buch."
+      ]
+    ],
+    "id": "A1-05",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Artikel und Plural: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Das ist ein Tisch.",
+        "vi": "Đây là một cái bàn."
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist ein Buch.",
+        "vi": "Đây là một quyển sách."
+      },
+      {
+        "speaker": "A",
+        "de": "Das ist ein Tisch.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist ein Buch.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Das ist ein Tisch. Das ist ein Buch.",
+      "translation": "Đây là một cái bàn. Đây là một quyển sách.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Artikel und Plural",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Artikel und Plural."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Tisch.",
+          "ein",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist ein Tisch.",
+        "vi": "Đây là một cái bàn."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "Lampe.",
+          "eine",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist eine Lampe.",
+        "vi": "Đây là một chiếc đèn."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Buch.",
+          "ein",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist ein Buch.",
+        "vi": "Đây là một quyển sách."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Đây là một quyển sách.",
+        "model": "Das ist ein Buch.",
+        "accepted": [
+          "Das ist ein Buch."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Das ist ein Buch.",
+        "accepted": [
+          "Das ist ein Buch."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Das ist ein Buch.",
+        "accepted": [
+          "Das ist ein Buch."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Gia đình và sở hữu",
+    "topic": "Familie und Possessivartikel",
+    "level": "A1",
+    "goal": "Giới thiệu thành viên gia đình và dùng mein/dein.",
+    "patterns": [
+      [
+        "Das ist meine Mutter.",
+        "Đây là mẹ tôi.",
+        "Mutter giống cái nên mein biến thành meine.",
+        "Use this pattern in a short everyday exchange: Das ist meine Mutter."
+      ],
+      [
+        "Das ist mein Vater.",
+        "Đây là bố tôi.",
+        "Vater giống đực nên dùng mein.",
+        "Use this pattern in a short everyday exchange: Das ist mein Vater."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Mutter",
+        "die Mütter",
+        "mẹ",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Vater",
+        "die Väter",
+        "bố",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Bruder",
+        "die Brüder",
+        "anh/em trai",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Schwester",
+        "die Schwestern",
+        "chị/em gái",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Eltern",
+        "",
+        "bố mẹ",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Kind",
+        "die Kinder",
+        "trẻ em",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Familie",
+        "die Familien",
+        "gia đình",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Vater",
+        "die Väter",
+        "bố",
+        "father",
+        "👨"
+      ],
+      [
+        "die",
+        "Mutter",
+        "die Mütter",
+        "mẹ",
+        "mother",
+        "👩"
+      ],
+      [
+        "der",
+        "Bruder",
+        "die Brüder",
+        "anh/em trai",
+        "brother",
+        "👦"
+      ]
+    ],
+    "quiz": [
+      [
+        "Das ist ___ Vater.",
+        [
+          "meine",
+          "mein",
+          "meinen"
+        ],
+        1,
+        "Vater giống đực, Nominativ: mein Vater."
+      ],
+      [
+        "Das ist ___ Schwester.",
+        [
+          "mein",
+          "meine",
+          "meinen"
+        ],
+        1,
+        "Schwester giống cái: meine Schwester."
+      ],
+      [
+        "Plural của das Kind?",
+        [
+          "Kinder",
+          "Kinds",
+          "Kindern"
+        ],
+        0,
+        "Số nhiều là die Kinder."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘mẹ’?",
+        [
+          "die Mutter",
+          "der Vater",
+          "der Bruder",
+          "die Schwester"
+        ],
+        0,
+        "‘mẹ’ tương ứng với die Mutter. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bố’?",
+        [
+          "der Vater",
+          "der Bruder",
+          "die Schwester",
+          "die Eltern"
+        ],
+        0,
+        "‘bố’ tương ứng với der Vater. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘anh/em trai’?",
+        [
+          "der Bruder",
+          "die Schwester",
+          "die Eltern",
+          "das Kind"
+        ],
+        0,
+        "‘anh/em trai’ tương ứng với der Bruder. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘chị/em gái’?",
+        [
+          "die Schwester",
+          "die Eltern",
+          "das Kind",
+          "die Familie"
+        ],
+        0,
+        "‘chị/em gái’ tương ứng với die Schwester. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bố mẹ’?",
+        [
+          "die Eltern",
+          "das Kind",
+          "die Familie",
+          "die Mutter"
+        ],
+        0,
+        "‘bố mẹ’ tương ứng với die Eltern. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘trẻ em’?",
+        [
+          "das Kind",
+          "die Familie",
+          "die Mutter",
+          "der Vater"
+        ],
+        0,
+        "‘trẻ em’ tương ứng với das Kind. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘gia đình’?",
+        [
+          "die Familie",
+          "die Mutter",
+          "der Vater",
+          "der Bruder"
+        ],
+        0,
+        "‘gia đình’ tương ứng với die Familie. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Đây là mẹ tôi.",
+      "Das ist meine Mutter.",
+      [
+        "Das ist meine Mutter."
+      ]
+    ],
+    "id": "A1-04",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Familie und Possessivartikel: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Das ist meine Mutter.",
+        "vi": "Đây là mẹ tôi."
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist mein Vater.",
+        "vi": "Đây là bố tôi."
+      },
+      {
+        "speaker": "A",
+        "de": "Das ist meine Mutter.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Das ist mein Vater.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Das ist meine Mutter. Das ist mein Vater.",
+      "translation": "Đây là mẹ tôi. Đây là bố tôi.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Familie und Possessivartikel",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Familie und Possessivartikel."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Mutter.",
+          "meine",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist meine Mutter.",
+        "vi": "Đây là mẹ tôi."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "Vater.",
+          "mein",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist mein Vater.",
+        "vi": "Đây là bố tôi."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Mutter.",
+          "meine",
+          "ist",
+          "Das"
+        ],
+        "answer": "Das ist meine Mutter.",
+        "vi": "Đây là mẹ tôi."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Đây là mẹ tôi.",
+        "model": "Das ist meine Mutter.",
+        "accepted": [
+          "Das ist meine Mutter."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Das ist meine Mutter.",
+        "accepted": [
+          "Das ist meine Mutter."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Das ist mein Vater.",
+        "accepted": [
+          "Das ist mein Vater."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Phủ định và câu hỏi ja/nein",
+    "topic": "Negation und Entscheidungsfragen",
+    "level": "A1",
+    "goal": "Phân biệt nicht và kein; tạo câu hỏi có/không.",
+    "patterns": [
+      [
+        "Ich habe kein Auto.",
+        "Tôi không có ô tô.",
+        "kein phủ định danh từ không có mạo từ xác định.",
+        "Use this pattern in a short everyday exchange: Ich habe kein Auto."
+      ],
+      [
+        "Ich komme nicht aus Berlin.",
+        "Tôi không đến từ Berlin.",
+        "nicht phủ định động từ/thành phần câu.",
+        "Use this pattern in a short everyday exchange: Ich komme nicht aus Berlin."
+      ],
+      [
+        "Wohnst du in Hanoi?",
+        "Bạn sống ở Hà Nội à?",
+        "Câu hỏi ja/nein đặt động từ chia lên đầu.",
+        "Use this pattern in a short everyday exchange: Wohnst du in Hanoi?"
+      ]
+    ],
+    "words": [
+      [
+        "nein",
+        "",
+        "",
+        "không",
+        "",
+        ""
+      ],
+      [
+        "nicht",
+        "",
+        "",
+        "không (phủ định)",
+        "",
+        ""
+      ],
+      [
+        "kein",
+        "",
+        "",
+        "không có / không một",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Auto",
+        "die Autos",
+        "ô tô",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Frage",
+        "die Fragen",
+        "câu hỏi",
+        "",
+        ""
+      ],
+      [
+        "ja",
+        "",
+        "",
+        "vâng/có",
+        "",
+        ""
+      ],
+      [
+        "nicht",
+        "",
+        "",
+        "không",
+        "not",
+        "🚫"
+      ],
+      [
+        "kein",
+        "",
+        "",
+        "không có (giống đực/trung)",
+        "no / not any",
+        "⛔"
+      ],
+      [
+        "doch",
+        "",
+        "",
+        "có chứ / trái lại",
+        "on the contrary",
+        "↩️"
+      ],
+      [
+        "nicht",
+        "",
+        "",
+        "không",
+        "not",
+        "🚫"
+      ]
+    ],
+    "quiz": [
+      [
+        "Ich habe ___ Hund.",
+        [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        1,
+        "Hund giống đực; phủ định Nominativ dùng kein Hund."
+      ],
+      [
+        "___ du Deutsch?",
+        [
+          "Lernst",
+          "Lernen",
+          "Lernt"
+        ],
+        0,
+        "Câu hỏi có/không: động từ lên đầu; Lernst du...?"
+      ],
+      [
+        "Ich wohne ___ in Berlin.",
+        [
+          "kein",
+          "nicht",
+          "nein"
+        ],
+        1,
+        "nicht phủ định hành động/nơi ở trong câu này."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘không’?",
+        [
+          "nein",
+          "nicht",
+          "kein",
+          "das Auto"
+        ],
+        0,
+        "‘không’ tương ứng với nein. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘không (phủ định)’?",
+        [
+          "nicht",
+          "kein",
+          "das Auto",
+          "die Frage"
+        ],
+        0,
+        "‘không (phủ định)’ tương ứng với nicht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘không có / không một’?",
+        [
+          "kein",
+          "das Auto",
+          "die Frage",
+          "ja"
+        ],
+        0,
+        "‘không có / không một’ tương ứng với kein. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘ô tô’?",
+        [
+          "das Auto",
+          "die Frage",
+          "ja",
+          "nein"
+        ],
+        0,
+        "‘ô tô’ tương ứng với das Auto. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘câu hỏi’?",
+        [
+          "die Frage",
+          "ja",
+          "nein",
+          "nicht"
+        ],
+        0,
+        "‘câu hỏi’ tương ứng với die Frage. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘vâng/có’?",
+        [
+          "ja",
+          "nein",
+          "nicht",
+          "kein"
+        ],
+        0,
+        "‘vâng/có’ tương ứng với ja. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Chọn mẫu câu thuộc chủ điểm Negation und Entscheidungsfragen.",
+        [
+          "Ich habe kein Auto.",
+          "Ich komme nicht aus Berlin.",
+          "Wohnst du in Hanoi?"
+        ],
+        0,
+        "Ich habe kein Auto. — Tôi không có ô tô.. kein phủ định danh từ không có mạo từ xác định.",
+        "grammar"
+      ]
+    ],
+    "write": [
+      "Tôi không có ô tô.",
+      "Ich habe kein Auto.",
+      [
+        "Ich habe kein Auto."
+      ]
+    ],
+    "id": "A1-SUPP-02",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Negation und Entscheidungsfragen: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich habe kein Auto.",
+        "vi": "Tôi không có ô tô."
+      },
+      {
+        "speaker": "B",
+        "de": "Wohnst du in Hanoi?",
+        "vi": "Bạn sống ở Hà Nội à?"
+      },
+      {
+        "speaker": "A",
+        "de": "Ich habe kein Auto.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Wohnst du in Hanoi?",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich habe kein Auto. Wohnst du in Hanoi?",
+      "translation": "Tôi không có ô tô. Bạn sống ở Hà Nội à?",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Negation und Entscheidungsfragen",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Negation und Entscheidungsfragen."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Auto.",
+          "kein",
+          "habe",
+          "Ich"
+        ],
+        "answer": "Ich habe kein Auto.",
+        "vi": "Tôi không có ô tô."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "Berlin.",
+          "aus",
+          "nicht",
+          "komme",
+          "Ich"
+        ],
+        "answer": "Ich komme nicht aus Berlin.",
+        "vi": "Tôi không đến từ Berlin."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Hanoi",
+          "in",
+          "du",
+          "Wohnst"
+        ],
+        "answer": "Wohnst du in Hanoi",
+        "vi": "Bạn sống ở Hà Nội à?"
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi không có ô tô.",
+        "model": "Ich habe kein Auto.",
+        "accepted": [
+          "Ich habe kein Auto."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich habe kein Auto.",
+        "accepted": [
+          "Ich habe kein Auto."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Wohnst du in Hanoi?",
+        "accepted": [
+          "Wohnst du in Hanoi?"
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Ăn uống và gọi món",
+    "topic": "Essen und Trinken",
+    "level": "A1",
+    "goal": "Gọi món lịch sự, nói nhu cầu và hỏi giá.",
+    "patterns": [
+      [
+        "Ich möchte einen Kaffee, bitte.",
+        "Tôi muốn một cà phê, làm ơn.",
+        "Kaffee giống đực; Akkusativ ein → einen.",
+        "Use this pattern in a short everyday exchange: Ich möchte einen Kaffee, bitte."
+      ],
+      [
+        "Was kostet das?",
+        "Cái này giá bao nhiêu?",
+        "Was đứng đầu, động từ kostet ở vị trí thứ hai.",
+        "Use this pattern in a short everyday exchange: Was kostet das?"
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Kaffee",
+        "die Kaffees",
+        "cà phê",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Wasser",
+        "",
+        "nước",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Pizza",
+        "die Pizzen",
+        "pizza",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Tee",
+        "die Tees",
+        "trà",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Rechnung",
+        "die Rechnungen",
+        "hóa đơn",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Brot",
+        "die Brote",
+        "bánh mì",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Saft",
+        "die Säfte",
+        "nước ép",
+        "",
+        ""
+      ],
+      [
+        "das",
+        "Wasser",
+        "die Wasser",
+        "nước",
+        "water",
+        "💧"
+      ],
+      [
+        "der",
+        "Apfel",
+        "die Äpfel",
+        "táo",
+        "apple",
+        "🍎"
+      ],
+      [
+        "die",
+        "Rechnung",
+        "die Rechnungen",
+        "hóa đơn",
+        "bill",
+        "🧾"
+      ]
+    ],
+    "quiz": [
+      [
+        "Ich möchte ___ Kaffee.",
+        [
+          "ein",
+          "einen",
+          "eine"
+        ],
+        1,
+        "Kaffee giống đực, Akkusativ: einen."
+      ],
+      [
+        "___ Pizza, bitte.",
+        [
+          "Ein",
+          "Einen",
+          "Eine"
+        ],
+        2,
+        "Pizza giống cái: eine Pizza."
+      ],
+      [
+        "Was kostet das?",
+        [
+          "Cái này ở đâu?",
+          "Cái này giá bao nhiêu?",
+          "Cái này là gì?"
+        ],
+        1,
+        "kosten là có giá."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘cà phê’?",
+        [
+          "der Kaffee",
+          "das Wasser",
+          "die Pizza",
+          "der Tee"
+        ],
+        0,
+        "‘cà phê’ tương ứng với der Kaffee. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nước’?",
+        [
+          "das Wasser",
+          "die Pizza",
+          "der Tee",
+          "die Rechnung"
+        ],
+        0,
+        "‘nước’ tương ứng với das Wasser. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘pizza’?",
+        [
+          "die Pizza",
+          "der Tee",
+          "die Rechnung",
+          "das Brot"
+        ],
+        0,
+        "‘pizza’ tương ứng với die Pizza. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘trà’?",
+        [
+          "der Tee",
+          "die Rechnung",
+          "das Brot",
+          "der Saft"
+        ],
+        0,
+        "‘trà’ tương ứng với der Tee. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘hóa đơn’?",
+        [
+          "die Rechnung",
+          "das Brot",
+          "der Saft",
+          "der Kaffee"
+        ],
+        0,
+        "‘hóa đơn’ tương ứng với die Rechnung. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bánh mì’?",
+        [
+          "das Brot",
+          "der Saft",
+          "der Kaffee",
+          "das Wasser"
+        ],
+        0,
+        "‘bánh mì’ tương ứng với das Brot. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nước ép’?",
+        [
+          "der Saft",
+          "der Kaffee",
+          "das Wasser",
+          "die Pizza"
+        ],
+        0,
+        "‘nước ép’ tương ứng với der Saft. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi muốn một cà phê, làm ơn.",
+      "Ich möchte einen Kaffee, bitte.",
+      [
+        "Ich möchte einen Kaffee, bitte."
+      ]
+    ],
+    "id": "A1-07",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Essen und Trinken: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich möchte einen Kaffee, bitte.",
+        "vi": "Tôi muốn một cà phê, làm ơn."
+      },
+      {
+        "speaker": "B",
+        "de": "Was kostet das?",
+        "vi": "Cái này giá bao nhiêu?"
+      },
+      {
+        "speaker": "A",
+        "de": "Ich möchte einen Kaffee, bitte.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Was kostet das?",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich möchte einen Kaffee, bitte. Was kostet das?",
+      "translation": "Tôi muốn một cà phê, làm ơn. Cái này giá bao nhiêu?",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Essen und Trinken",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Essen und Trinken."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "bitte.",
+          ",",
+          "Kaffee",
+          "einen",
+          "möchte",
+          "Ich"
+        ],
+        "answer": "Ich möchte einen Kaffee, bitte.",
+        "vi": "Tôi muốn một cà phê, làm ơn."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "das",
+          "kostet",
+          "Was"
+        ],
+        "answer": "Was kostet das",
+        "vi": "Cái này giá bao nhiêu?"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "bitte.",
+          ",",
+          "Kaffee",
+          "einen",
+          "möchte",
+          "Ich"
+        ],
+        "answer": "Ich möchte einen Kaffee, bitte.",
+        "vi": "Tôi muốn một cà phê, làm ơn."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi muốn một cà phê, làm ơn.",
+        "model": "Ich möchte einen Kaffee, bitte.",
+        "accepted": [
+          "Ich möchte einen Kaffee, bitte."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich möchte einen Kaffee, bitte.",
+        "accepted": [
+          "Ich möchte einen Kaffee, bitte."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Was kostet das?",
+        "accepted": [
+          "Was kostet das?"
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Thời gian, lịch hẹn và ngày trong tuần",
+    "topic": "Uhrzeit und Termine",
+    "level": "A1",
+    "goal": "Hỏi giờ, nói ngày và hẹn gặp.",
+    "patterns": [
+      [
+        "Wie spät ist es?",
+        "Mấy giờ rồi?",
+        "Wie spät là cụm hỏi giờ.",
+        "Use this pattern in a short everyday exchange: Wie spät ist es?"
+      ],
+      [
+        "Um acht Uhr.",
+        "Lúc tám giờ.",
+        "um + giờ cụ thể.",
+        "Use this pattern in a short everyday exchange: Um acht Uhr."
+      ],
+      [
+        "Am Montag habe ich Zeit.",
+        "Thứ Hai tôi có thời gian.",
+        "am + ngày; động từ chia đứng vị trí thứ hai.",
+        "Use this pattern in a short everyday exchange: Am Montag habe ich Zeit."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Uhr",
+        "die Uhren",
+        "đồng hồ/giờ",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Montag",
+        "die Montage",
+        "thứ Hai",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Dienstag",
+        "die Dienstage",
+        "thứ Ba",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Woche",
+        "die Wochen",
+        "tuần",
+        "",
+        ""
+      ],
+      [
+        "der",
+        "Termin",
+        "die Termine",
+        "lịch hẹn",
+        "",
+        ""
+      ],
+      [
+        "heute",
+        "",
+        "",
+        "hôm nay",
+        "",
+        ""
+      ],
+      [
+        "morgen",
+        "",
+        "",
+        "ngày mai",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Uhr",
+        "die Uhren",
+        "đồng hồ / giờ",
+        "clock / time",
+        "🕒"
+      ],
+      [
+        "die",
+        "Woche",
+        "die Wochen",
+        "tuần",
+        "week",
+        "📅"
+      ],
+      [
+        "der",
+        "Monat",
+        "die Monate",
+        "tháng",
+        "month",
+        "🗓️"
+      ]
+    ],
+    "quiz": [
+      [
+        "___ acht Uhr",
+        [
+          "Um",
+          "Am",
+          "Im"
+        ],
+        0,
+        "um dùng với giờ cụ thể."
+      ],
+      [
+        "___ Montag",
+        [
+          "Am",
+          "Um",
+          "Nach"
+        ],
+        0,
+        "am dùng với ngày trong tuần."
+      ],
+      [
+        "Wie spät ist es? hỏi gì?",
+        [
+          "Ngày nào",
+          "Mấy giờ",
+          "Ở đâu"
+        ],
+        1,
+        "Câu hỏi về thời gian."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đồng hồ/giờ’?",
+        [
+          "die Uhr",
+          "der Montag",
+          "der Dienstag",
+          "die Woche"
+        ],
+        0,
+        "‘đồng hồ/giờ’ tương ứng với die Uhr. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘thứ Hai’?",
+        [
+          "der Montag",
+          "der Dienstag",
+          "die Woche",
+          "der Termin"
+        ],
+        0,
+        "‘thứ Hai’ tương ứng với der Montag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘thứ Ba’?",
+        [
+          "der Dienstag",
+          "die Woche",
+          "der Termin",
+          "heute"
+        ],
+        0,
+        "‘thứ Ba’ tương ứng với der Dienstag. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘tuần’?",
+        [
+          "die Woche",
+          "der Termin",
+          "heute",
+          "morgen"
+        ],
+        0,
+        "‘tuần’ tương ứng với die Woche. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘lịch hẹn’?",
+        [
+          "der Termin",
+          "heute",
+          "morgen",
+          "die Uhr"
+        ],
+        0,
+        "‘lịch hẹn’ tương ứng với der Termin. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘hôm nay’?",
+        [
+          "heute",
+          "morgen",
+          "die Uhr",
+          "der Montag"
+        ],
+        0,
+        "‘hôm nay’ tương ứng với heute. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘ngày mai’?",
+        [
+          "morgen",
+          "die Uhr",
+          "der Montag",
+          "der Dienstag"
+        ],
+        0,
+        "‘ngày mai’ tương ứng với morgen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Ngày mai tôi có thời gian.",
+      "Morgen habe ich Zeit.",
+      [
+        "Morgen habe ich Zeit."
+      ]
+    ],
+    "id": "A1-10",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Uhrzeit und Termine: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie spät ist es?",
+        "vi": "Mấy giờ rồi?"
+      },
+      {
+        "speaker": "B",
+        "de": "Am Montag habe ich Zeit.",
+        "vi": "Thứ Hai tôi có thời gian."
+      },
+      {
+        "speaker": "A",
+        "de": "Wie spät ist es?",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Am Montag habe ich Zeit.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Wie spät ist es? Am Montag habe ich Zeit.",
+      "translation": "Mấy giờ rồi? Thứ Hai tôi có thời gian.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Uhrzeit und Termine",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Uhrzeit und Termine."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "es",
+          "ist",
+          "spät",
+          "Wie"
+        ],
+        "answer": "Wie spät ist es",
+        "vi": "Mấy giờ rồi?"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "Uhr.",
+          "acht",
+          "Um"
+        ],
+        "answer": "Um acht Uhr.",
+        "vi": "Lúc tám giờ."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Zeit.",
+          "ich",
+          "habe",
+          "Montag",
+          "Am"
+        ],
+        "answer": "Am Montag habe ich Zeit.",
+        "vi": "Thứ Hai tôi có thời gian."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Ngày mai tôi có thời gian.",
+        "model": "Morgen habe ich Zeit.",
+        "accepted": [
+          "Morgen habe ich Zeit."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Morgen habe ich Zeit.",
+        "accepted": [
+          "Morgen habe ich Zeit."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Am Montag habe ich Zeit.",
+        "accepted": [
+          "Am Montag habe ich Zeit."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Địa điểm và phương hướng",
+    "topic": "Orte und Wegbeschreibung",
+    "level": "A1",
+    "goal": "Hỏi đường và nói vị trí cơ bản.",
+    "patterns": [
+      [
+        "Wo ist der Bahnhof?",
+        "Nhà ga ở đâu?",
+        "Wo hỏi vị trí.",
+        "Use this pattern in a short everyday exchange: Wo ist der Bahnhof?"
+      ],
+      [
+        "Gehen Sie geradeaus.",
+        "Xin đi thẳng.",
+        "Mệnh lệnh lịch sự dùng động từ + Sie.",
+        "Use this pattern in a short everyday exchange: Gehen Sie geradeaus."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Bahnhof",
+        "die Bahnhöfe",
+        "nhà ga",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Straße",
+        "die Straßen",
+        "đường phố",
+        "",
+        ""
+      ],
+      [
+        "links",
+        "",
+        "",
+        "bên trái",
+        "",
+        ""
+      ],
+      [
+        "rechts",
+        "",
+        "",
+        "bên phải",
+        "",
+        ""
+      ],
+      [
+        "geradeaus",
+        "",
+        "",
+        "đi thẳng",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Apotheke",
+        "die Apotheken",
+        "hiệu thuốc",
+        "",
+        ""
+      ],
+      [
+        "die",
+        "Straße",
+        "die Straßen",
+        "đường phố",
+        "street",
+        "🛣️"
+      ],
+      [
+        "die",
+        "Kreuzung",
+        "die Kreuzungen",
+        "ngã tư",
+        "intersection",
+        "🚦"
+      ],
+      [
+        "geradeaus",
+        "",
+        "",
+        "đi thẳng",
+        "straight ahead",
+        "⬆️"
+      ],
+      [
+        "die",
+        "Straße",
+        "die Straßen",
+        "đường phố",
+        "street",
+        "🛣️"
+      ]
+    ],
+    "quiz": [
+      [
+        "Wo ist der Bahnhof?",
+        [
+          "Nhà ga ở đâu?",
+          "Nhà ga giá bao nhiêu?",
+          "Nhà ga mở cửa không?"
+        ],
+        0,
+        "Wo hỏi ở đâu."
+      ],
+      [
+        "Đi thẳng:",
+        [
+          "links",
+          "geradeaus",
+          "rechts"
+        ],
+        1,
+        "geradeaus là đi thẳng."
+      ],
+      [
+        "Bên phải:",
+        [
+          "links",
+          "rechts",
+          "geradeaus"
+        ],
+        1,
+        "rechts là bên phải."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nhà ga’?",
+        [
+          "der Bahnhof",
+          "die Straße",
+          "links",
+          "rechts"
+        ],
+        0,
+        "‘nhà ga’ tương ứng với der Bahnhof. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đường phố’?",
+        [
+          "die Straße",
+          "links",
+          "rechts",
+          "geradeaus"
+        ],
+        0,
+        "‘đường phố’ tương ứng với die Straße. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bên trái’?",
+        [
+          "links",
+          "rechts",
+          "geradeaus",
+          "die Apotheke"
+        ],
+        0,
+        "‘bên trái’ tương ứng với links. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘bên phải’?",
+        [
+          "rechts",
+          "geradeaus",
+          "die Apotheke",
+          "der Bahnhof"
+        ],
+        0,
+        "‘bên phải’ tương ứng với rechts. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đi thẳng’?",
+        [
+          "geradeaus",
+          "die Apotheke",
+          "der Bahnhof",
+          "die Straße"
+        ],
+        0,
+        "‘đi thẳng’ tương ứng với geradeaus. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘hiệu thuốc’?",
+        [
+          "die Apotheke",
+          "der Bahnhof",
+          "die Straße",
+          "links"
+        ],
+        0,
+        "‘hiệu thuốc’ tương ứng với die Apotheke. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Chọn mẫu câu thuộc chủ điểm Orte und Wegbeschreibung.",
+        [
+          "Wo ist der Bahnhof?",
+          "Gehen Sie geradeaus.",
+          "Wo ist der Bahnhof?"
+        ],
+        0,
+        "Wo ist der Bahnhof? — Nhà ga ở đâu?. Wo hỏi vị trí.",
+        "grammar"
+      ]
+    ],
+    "write": [
+      "Nhà ga ở đâu?",
+      "Wo ist der Bahnhof?",
+      [
+        "Wo ist der Bahnhof?"
+      ]
+    ],
+    "id": "A1-12",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Orte und Wegbeschreibung: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wo ist der Bahnhof?",
+        "vi": "Nhà ga ở đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Gehen Sie geradeaus.",
+        "vi": "Xin đi thẳng."
+      },
+      {
+        "speaker": "A",
+        "de": "Wo ist der Bahnhof?",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Gehen Sie geradeaus.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Wo ist der Bahnhof? Gehen Sie geradeaus.",
+      "translation": "Nhà ga ở đâu? Xin đi thẳng.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Orte und Wegbeschreibung",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Orte und Wegbeschreibung."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "Bahnhof",
+          "der",
+          "ist",
+          "Wo"
+        ],
+        "answer": "Wo ist der Bahnhof",
+        "vi": "Nhà ga ở đâu?"
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "geradeaus.",
+          "Sie",
+          "Gehen"
+        ],
+        "answer": "Gehen Sie geradeaus.",
+        "vi": "Xin đi thẳng."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "Bahnhof",
+          "der",
+          "ist",
+          "Wo"
+        ],
+        "answer": "Wo ist der Bahnhof",
+        "vi": "Nhà ga ở đâu?"
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Nhà ga ở đâu?",
+        "model": "Wo ist der Bahnhof?",
+        "accepted": [
+          "Wo ist der Bahnhof?"
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Wo ist der Bahnhof?",
+        "accepted": [
+          "Wo ist der Bahnhof?"
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Gehen Sie geradeaus.",
+        "accepted": [
+          "Gehen Sie geradeaus."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Động từ khuyết thiếu können và müssen",
+    "topic": "Modalverben",
+    "level": "A1",
+    "goal": "Diễn đạt khả năng, yêu cầu và nghĩa vụ.",
+    "patterns": [
+      [
+        "Ich kann Deutsch sprechen.",
+        "Tôi có thể nói tiếng Đức.",
+        "Động từ khuyết thiếu chia đứng vị trí 2; động từ chính nguyên mẫu ở cuối.",
+        "Use this pattern in a short everyday exchange: Ich kann Deutsch sprechen."
+      ],
+      [
+        "Ich muss heute arbeiten.",
+        "Hôm nay tôi phải làm việc.",
+        "müssen diễn đạt nghĩa vụ.",
+        "Use this pattern in a short everyday exchange: Ich muss heute arbeiten."
+      ]
+    ],
+    "words": [
+      [
+        "können",
+        "",
+        "",
+        "có thể",
+        "",
+        ""
+      ],
+      [
+        "müssen",
+        "",
+        "",
+        "phải",
+        "",
+        ""
+      ],
+      [
+        "dürfen",
+        "",
+        "",
+        "được phép",
+        "",
+        ""
+      ],
+      [
+        "wollen",
+        "",
+        "",
+        "muốn",
+        "",
+        ""
+      ],
+      [
+        "sollen",
+        "",
+        "",
+        "nên/được yêu cầu",
+        "",
+        ""
+      ],
+      [
+        "sprechen",
+        "",
+        "",
+        "nói",
+        "",
+        ""
+      ],
+      [
+        "arbeiten",
+        "",
+        "",
+        "làm việc",
+        "",
+        ""
+      ],
+      [
+        "dürfen",
+        "",
+        "",
+        "được phép",
+        "may / be allowed to",
+        "🟢"
+      ],
+      [
+        "sollen",
+        "",
+        "",
+        "nên / được yêu cầu",
+        "should / be supposed to",
+        "📌"
+      ],
+      [
+        "wollen",
+        "",
+        "",
+        "muốn",
+        "to want",
+        "🎯"
+      ]
+    ],
+    "quiz": [
+      [
+        "Ich ___ Deutsch sprechen.",
+        [
+          "kann",
+          "können",
+          "kannst"
+        ],
+        0,
+        "ich kann; sprechen là nguyên mẫu ở cuối."
+      ],
+      [
+        "Du ___ heute lernen.",
+        [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        1,
+        "müssen chia với du thành musst."
+      ],
+      [
+        "Động từ chính trong câu có modal thường ở đâu?",
+        [
+          "Đầu câu",
+          "Vị trí 2",
+          "Cuối câu dạng nguyên mẫu"
+        ],
+        2,
+        "Modalverb chia đứng vị trí 2; động từ chính nguyên mẫu ở cuối."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘có thể’?",
+        [
+          "können",
+          "müssen",
+          "dürfen",
+          "wollen"
+        ],
+        0,
+        "‘có thể’ tương ứng với können. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘phải’?",
+        [
+          "müssen",
+          "dürfen",
+          "wollen",
+          "sollen"
+        ],
+        0,
+        "‘phải’ tương ứng với müssen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘được phép’?",
+        [
+          "dürfen",
+          "wollen",
+          "sollen",
+          "sprechen"
+        ],
+        0,
+        "‘được phép’ tương ứng với dürfen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘muốn’?",
+        [
+          "wollen",
+          "sollen",
+          "sprechen",
+          "arbeiten"
+        ],
+        0,
+        "‘muốn’ tương ứng với wollen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nên/được yêu cầu’?",
+        [
+          "sollen",
+          "sprechen",
+          "arbeiten",
+          "können"
+        ],
+        0,
+        "‘nên/được yêu cầu’ tương ứng với sollen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nói’?",
+        [
+          "sprechen",
+          "arbeiten",
+          "können",
+          "müssen"
+        ],
+        0,
+        "‘nói’ tương ứng với sprechen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘làm việc’?",
+        [
+          "arbeiten",
+          "können",
+          "müssen",
+          "dürfen"
+        ],
+        0,
+        "‘làm việc’ tương ứng với arbeiten. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi có thể nói tiếng Đức.",
+      "Ich kann Deutsch sprechen.",
+      [
+        "Ich kann Deutsch sprechen."
+      ]
+    ],
+    "id": "A1-14",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Modalverben: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich kann Deutsch sprechen.",
+        "vi": "Tôi có thể nói tiếng Đức."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich muss heute arbeiten.",
+        "vi": "Hôm nay tôi phải làm việc."
+      },
+      {
+        "speaker": "A",
+        "de": "Ich kann Deutsch sprechen.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich muss heute arbeiten.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich kann Deutsch sprechen. Ich muss heute arbeiten.",
+      "translation": "Tôi có thể nói tiếng Đức. Hôm nay tôi phải làm việc.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Modalverben",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Modalverben."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "sprechen.",
+          "Deutsch",
+          "kann",
+          "Ich"
+        ],
+        "answer": "Ich kann Deutsch sprechen.",
+        "vi": "Tôi có thể nói tiếng Đức."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "arbeiten.",
+          "heute",
+          "muss",
+          "Ich"
+        ],
+        "answer": "Ich muss heute arbeiten.",
+        "vi": "Hôm nay tôi phải làm việc."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "sprechen.",
+          "Deutsch",
+          "kann",
+          "Ich"
+        ],
+        "answer": "Ich kann Deutsch sprechen.",
+        "vi": "Tôi có thể nói tiếng Đức."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi có thể nói tiếng Đức.",
+        "model": "Ich kann Deutsch sprechen.",
+        "accepted": [
+          "Ich kann Deutsch sprechen."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich kann Deutsch sprechen.",
+        "accepted": [
+          "Ich kann Deutsch sprechen."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Ich muss heute arbeiten.",
+        "accepted": [
+          "Ich muss heute arbeiten."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  },
+  {
+    "title": "Perfekt – kể việc đã làm",
+    "topic": "Perfekt",
+    "level": "A1+",
+    "goal": "Nhận biết và tạo câu quá khứ giao tiếp với haben/sein.",
+    "patterns": [
+      [
+        "Ich habe Deutsch gelernt.",
+        "Tôi đã học tiếng Đức.",
+        "haben chia ở vị trí 2; Partizip II thường ở cuối.",
+        "Use this pattern in a short everyday exchange: Ich habe Deutsch gelernt."
+      ],
+      [
+        "Ich bin nach Hause gegangen.",
+        "Tôi đã về nhà.",
+        "gehen dùng sein trong Perfekt.",
+        "Use this pattern in a short everyday exchange: Ich bin nach Hause gegangen."
+      ]
+    ],
+    "words": [
+      [
+        "lernen",
+        "gelernt",
+        "",
+        "học – đã học",
+        "",
+        ""
+      ],
+      [
+        "machen",
+        "gemacht",
+        "",
+        "làm – đã làm",
+        "",
+        ""
+      ],
+      [
+        "gehen",
+        "gegangen",
+        "",
+        "đi – đã đi",
+        "",
+        ""
+      ],
+      [
+        "kommen",
+        "gekommen",
+        "",
+        "đến – đã đến",
+        "",
+        ""
+      ],
+      [
+        "sehen",
+        "gesehen",
+        "",
+        "nhìn – đã nhìn",
+        "",
+        ""
+      ],
+      [
+        "haben",
+        "hatte",
+        "",
+        "có",
+        "",
+        ""
+      ],
+      [
+        "sein",
+        "war",
+        "",
+        "là/ở",
+        "",
+        ""
+      ],
+      [
+        "gestern",
+        "",
+        "",
+        "hôm qua",
+        "yesterday",
+        "🌙"
+      ],
+      [
+        "letzte Woche",
+        "",
+        "",
+        "tuần trước",
+        "last week",
+        "📆"
+      ],
+      [
+        "geblieben",
+        "",
+        "",
+        "đã ở lại",
+        "stayed",
+        "🏡"
+      ]
+    ],
+    "quiz": [
+      [
+        "Ich ___ Fußball gespielt.",
+        [
+          "habe",
+          "bin",
+          "ist"
+        ],
+        0,
+        "spielen dùng haben: ich habe gespielt."
+      ],
+      [
+        "Ich bin nach Hause ___.",
+        [
+          "gegangen",
+          "gegeht",
+          "gehen"
+        ],
+        0,
+        "Partizip II của gehen là gegangen."
+      ],
+      [
+        "Partizip II thường đứng ở đâu?",
+        [
+          "Đầu câu",
+          "Sau chủ ngữ",
+          "Cuối câu"
+        ],
+        2,
+        "Trong câu chính Perfekt, Partizip II ở cuối."
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘học – đã học’?",
+        [
+          "gelernt",
+          "gemacht",
+          "gegangen",
+          "gekommen"
+        ],
+        0,
+        "‘học – đã học’ tương ứng với gelernt. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘làm – đã làm’?",
+        [
+          "gemacht",
+          "gegangen",
+          "gekommen",
+          "gesehen"
+        ],
+        0,
+        "‘làm – đã làm’ tương ứng với gemacht. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đi – đã đi’?",
+        [
+          "gegangen",
+          "gekommen",
+          "gesehen",
+          "hatte"
+        ],
+        0,
+        "‘đi – đã đi’ tương ứng với gegangen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘đến – đã đến’?",
+        [
+          "gekommen",
+          "gesehen",
+          "hatte",
+          "war"
+        ],
+        0,
+        "‘đến – đã đến’ tương ứng với gekommen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘nhìn – đã nhìn’?",
+        [
+          "gesehen",
+          "hatte",
+          "war",
+          "gelernt"
+        ],
+        0,
+        "‘nhìn – đã nhìn’ tương ứng với gesehen. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘có’?",
+        [
+          "hatte",
+          "war",
+          "gelernt",
+          "gemacht"
+        ],
+        0,
+        "‘có’ tương ứng với hatte. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ],
+      [
+        "Từ/cụm từ nào diễn đạt ‘là/ở’?",
+        [
+          "war",
+          "gelernt",
+          "gemacht",
+          "gegangen"
+        ],
+        0,
+        "‘là/ở’ tương ứng với war. Hãy học từ cùng mạo từ và số nhiều nếu là danh từ.",
+        "vocabulary"
+      ]
+    ],
+    "write": [
+      "Tôi đã học tiếng Đức.",
+      "Ich habe Deutsch gelernt.",
+      [
+        "Ich habe Deutsch gelernt."
+      ]
+    ],
+    "id": "A1-18",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading"
+    ],
+    "summary": "Bạn đã luyện Perfekt: hãy nhớ mẫu câu, từ khóa và tự tạo ít nhất một câu mới trong ngữ cảnh của mình.",
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Ich habe Deutsch gelernt.",
+        "vi": "Tôi đã học tiếng Đức."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich bin nach Hause gegangen.",
+        "vi": "Tôi đã về nhà."
+      },
+      {
+        "speaker": "A",
+        "de": "Ich habe Deutsch gelernt.",
+        "vi": "Lặp lại mẫu câu trong một tình huống khác."
+      },
+      {
+        "speaker": "B",
+        "de": "Ich bin nach Hause gegangen.",
+        "vi": "Thay thông tin cá nhân để tạo câu mới."
+      }
+    ],
+    "reading": {
+      "title": "Đọc nhanh theo chủ điểm",
+      "text": "Ich habe Deutsch gelernt. Ich bin nach Hause gegangen.",
+      "translation": "Tôi đã học tiếng Đức. Tôi đã về nhà.",
+      "questions": [
+        [
+          "Đoạn đọc luyện chủ điểm nào?",
+          [
+            "Perfekt",
+            "Thời tiết",
+            "Mua nhà"
+          ],
+          0,
+          "Từ khóa và mẫu câu đều thuộc Perfekt."
+        ]
+      ]
+    },
+    "build": [
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 1.",
+        "tokens": [
+          "gelernt.",
+          "Deutsch",
+          "habe",
+          "Ich"
+        ],
+        "answer": "Ich habe Deutsch gelernt.",
+        "vi": "Tôi đã học tiếng Đức."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 2.",
+        "tokens": [
+          "gegangen.",
+          "Hause",
+          "nach",
+          "bin",
+          "Ich"
+        ],
+        "answer": "Ich bin nach Hause gegangen.",
+        "vi": "Tôi đã về nhà."
+      },
+      {
+        "prompt": "Sắp xếp từ thành câu đúng: mẫu 3.",
+        "tokens": [
+          "gelernt.",
+          "Deutsch",
+          "habe",
+          "Ich"
+        ],
+        "answer": "Ich habe Deutsch gelernt.",
+        "vi": "Tôi đã học tiếng Đức."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi đã học tiếng Đức.",
+        "model": "Ich habe Deutsch gelernt.",
+        "accepted": [
+          "Ich habe Deutsch gelernt."
+        ],
+        "focus": "Viết đúng trật tự từ, chia động từ và viết hoa danh từ."
+      },
+      {
+        "prompt": "Thay một thông tin trong câu mẫu để viết câu của riêng bạn.",
+        "model": "Ich habe Deutsch gelernt.",
+        "accepted": [
+          "Ich habe Deutsch gelernt."
+        ],
+        "focus": "Tự thay tên, địa điểm hoặc thông tin phù hợp."
+      },
+      {
+        "prompt": "Viết một câu hỏi hoặc câu trả lời ngắn thuộc chủ điểm này.",
+        "model": "Ich bin nach Hause gegangen.",
+        "accepted": [
+          "Ich bin nach Hause gegangen."
+        ],
+        "focus": "Chú ý dấu câu và cách xưng hô."
+      }
+    ]
+  }
+]
