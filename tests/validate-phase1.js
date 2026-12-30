@@ -181,3 +181,7 @@ for (const lesson of allLessons) {
 }
 assert.equal(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0][2], 0);
 assert.match(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0][0], /Wie geht es dir/);
+
+assert.match(html, /id="startA0"/);
+assert.match(js, /startA0/);
+assert.match(js, /Sao chép câu hỏi để hỏi AI/);
