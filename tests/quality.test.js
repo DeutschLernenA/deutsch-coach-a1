@@ -152,7 +152,7 @@ function testAnki() {
   const draft = data.entries.filter((entry) => entry.quality?.status === 'review-required');
   assert.equal(eligible.length, 605);
   assert.equal(draft.length, 50);
-  assert.ok(data.entries.every((entry) => entry.level === 'A1-candidate-review'));
+  assert.ok(data.entries.every((entry) => entry.level === 'A1' && entry.levelStatus === 'A1-candidate-review'));
   assert.ok(data.entries.every((entry) => entry.topic === null), 'Không tự gán chủ đề khi nguồn không cung cấp.');
   assert.ok(eligible.every((entry) => entry.meanings?.some((meaning) => meaning.definitionEN)), 'Mục đủ điều kiện phải có nghĩa tiếng Anh.');
   assert.ok(eligible.every((entry) => entry.german?.articleStatus !== 'source-agrees' || ['der', 'die', 'das'].includes(entry.german.article || entry.german.articleInDisplay)),
