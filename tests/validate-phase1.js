@@ -92,7 +92,7 @@ lessons.forEach((lesson, lessonIndex) => {
   });
 });
 for (const [level, data] of Object.entries(curriculum.levels)) {
-  const complete = data.bai.filter((topic) => lessons.some((lesson) => lesson.id === topic[0]));
+  const complete = data.bai.filter((topic) => [...lessons, ...batch2].some((lesson) => lesson.id === topic[0]));
   assert.equal(complete.length, manifest.levels[level].fullTopics, `${level} module count mismatch`);
 }
 for (const q of diagnostic) {
