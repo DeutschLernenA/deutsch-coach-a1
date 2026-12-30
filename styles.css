@@ -171,3 +171,9 @@
  .vocab-library-row .btn{grid-column:2;grid-row:1/3;white-space:nowrap}
  .vocab-card-navigation .btn{padding:9px}
 }
+
+.vocab-verb-note{margin-top:10px;padding:10px 12px;border-left:3px solid var(--accent);border-radius:0 9px 9px 0;background:var(--soft);font-size:12px;line-height:1.55}
+.vocab-meaning-vietnamese{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:9px;padding:10px 12px;border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:10px;background:rgba(130,170,220,.055)}
+.vocab-meaning-vietnamese span{font-size:11px;color:var(--muted)}
+.vocab-meaning-vietnamese b{text-align:right;font-size:13px}
+@media(max-width:500px){.vocab-meaning-vietnamese{flex-direction:column;gap:3px}.vocab-meaning-vietnamese b{text-align:left}}
