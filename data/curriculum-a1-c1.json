@@ -1,0 +1,739 @@
+{
+  "ghi_chu": "Khung chương trình tự biên soạn theo CEFR, câu mẫu viết mới. Tên giáo trình chỉ để đối chiếu, không chép nội dung sách. Chưa được giáo viên bản ngữ rà soát.",
+  "cot": [
+    "id",
+    "chu_de_de",
+    "chu_de_vi",
+    "ngu_phap",
+    "cau_mau_de",
+    "cau_mau_vi"
+  ],
+  "levels": {
+    "A1": {
+      "tiet_cong_don": "80-200",
+      "doi_chieu": [
+        "Netzwerk neu A1",
+        "Menschen A1",
+        "Schritte international neu 1-2"
+      ],
+      "bai": [
+        [
+          "A1-01",
+          "Begrüßung",
+          "Chào hỏi",
+          "Phát âm, du và Sie",
+          "Guten Tag! Wie geht es Ihnen?",
+          "Xin chào! Ông/bà khỏe không?",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-02",
+          "Sich vorstellen",
+          "Giới thiệu bản thân",
+          "sein, heißen, W-Fragen",
+          "Woher kommen Sie?",
+          "Ông/bà từ đâu đến?",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-03",
+          "Zahlen und Alter",
+          "Số đếm và tuổi",
+          "Số 0-100, Wie alt",
+          "Ich bin fünfundzwanzig Jahre alt.",
+          "Tôi 25 tuổi.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-04",
+          "Familie",
+          "Gia đình",
+          "haben, mein và dein",
+          "Meine Schwester hat zwei Kinder.",
+          "Chị tôi có hai con.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-05",
+          "Artikel und Plural",
+          "Mạo từ và số nhiều",
+          "der/die/das, ein/eine",
+          "Das ist ein Tisch. Der Tisch ist neu.",
+          "Đây là một cái bàn. Cái bàn còn mới.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-06",
+          "Verben im Präsens",
+          "Động từ hiện tại",
+          "Chia đuôi, đổi nguyên âm",
+          "Er spricht gut Deutsch.",
+          "Anh ấy nói tiếng Đức tốt.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-07",
+          "Essen und Trinken",
+          "Ăn uống",
+          "Akkusativ, möchte",
+          "Ich nehme einen Salat.",
+          "Tôi lấy một món salad.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-08",
+          "Einkaufen",
+          "Mua sắm",
+          "nicht và kein, giá tiền",
+          "Ich brauche keine Tüte.",
+          "Tôi không cần túi.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-09",
+          "Tagesablauf",
+          "Giờ giấc, sinh hoạt",
+          "Động từ tách",
+          "Ich stehe um sieben Uhr auf.",
+          "Tôi dậy lúc 7 giờ.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-10",
+          "Termine",
+          "Lịch hẹn",
+          "am, um, im; thứ và tháng",
+          "Am Freitag habe ich frei.",
+          "Thứ Sáu tôi được nghỉ.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-11",
+          "Wohnen",
+          "Nhà ở",
+          "es gibt + Akkusativ",
+          "In der Wohnung gibt es einen Balkon.",
+          "Căn hộ có một ban công.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-12",
+          "Unterwegs",
+          "Đi lại, hỏi đường",
+          "Imperativ với Sie, mit + Dativ",
+          "Fahren Sie mit dem Bus zum Bahnhof.",
+          "Hãy đi xe buýt đến nhà ga.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-13",
+          "Freizeit",
+          "Thời gian rảnh",
+          "gern, können",
+          "Am Wochenende spiele ich gern Fußball.",
+          "Cuối tuần tôi thích đá bóng.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-14",
+          "Arbeit und Schule",
+          "Công việc, học tập",
+          "müssen, wollen, dürfen",
+          "Hier darf man nicht rauchen.",
+          "Ở đây không được hút thuốc.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-15",
+          "Gesundheit",
+          "Sức khỏe, cơ thể",
+          "wehtun, sollen",
+          "Mein Kopf tut weh.",
+          "Tôi bị đau đầu.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-16",
+          "Wetter und Kleidung",
+          "Thời tiết, quần áo",
+          "es regnet, mitnehmen",
+          "Es regnet, ich nehme eine Jacke mit.",
+          "Trời mưa, tôi mang theo áo khoác.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A1-17",
+          "Nachrichten und Formulare",
+          "Tin nhắn, biểu mẫu",
+          "Cách mở đầu và kết thư",
+          "Liebe Anna, danke für deine Einladung!",
+          "Anna thân, cảm ơn lời mời của bạn!",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A1-18",
+          "Gestern",
+          "Kể chuyện hôm qua",
+          "war, hatte, Perfekt cơ bản",
+          "Gestern war ich zu Hause.",
+          "Hôm qua tôi ở nhà.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ]
+      ]
+    },
+    "A2": {
+      "tiet_cong_don": "200-350",
+      "doi_chieu": [
+        "Netzwerk neu A2",
+        "Menschen A2",
+        "Schritte international neu 3-4"
+      ],
+      "bai": [
+        [
+          "A2-01",
+          "Erlebnisse",
+          "Trải nghiệm",
+          "Perfekt với haben và sein",
+          "Ich bin um sechs Uhr aufgestanden.",
+          "Tôi đã dậy lúc 6 giờ.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A2-02",
+          "Gefallen und Helfen",
+          "Sở thích, giúp đỡ",
+          "Dativ, động từ đi với Dativ",
+          "Die Stadt gefällt mir.",
+          "Tôi thích thành phố này.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A2-03",
+          "Einrichten",
+          "Sắp xếp nhà cửa",
+          "Wechselpräpositionen",
+          "Ich stelle die Tasse auf den Tisch.",
+          "Tôi đặt cái tách lên bàn.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "A2-04",
+          "Gründe",
+          "Nêu lý do",
+          "weil, dass",
+          "Ich lerne Deutsch, weil ich dort studieren möchte.",
+          "Tôi học tiếng Đức vì muốn du học ở đó.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-05",
+          "Vergleichen",
+          "So sánh",
+          "Komparativ, Superlativ",
+          "Der Zug ist schneller als der Bus.",
+          "Tàu nhanh hơn xe buýt.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-06",
+          "Gefühle",
+          "Cảm xúc",
+          "Động từ phản thân",
+          "Ich freue mich auf das Wochenende.",
+          "Tôi mong đến cuối tuần.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-07",
+          "Wohnungssuche",
+          "Tìm nhà",
+          "Đuôi tính từ",
+          "Ich suche eine kleine Wohnung.",
+          "Tôi đang tìm một căn hộ nhỏ.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-08",
+          "Gewohnheiten",
+          "Thói quen",
+          "Câu với wenn",
+          "Wenn ich Zeit habe, koche ich.",
+          "Khi rảnh, tôi nấu ăn.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-09",
+          "Früher",
+          "Trước đây",
+          "Modalverben ở Präteritum",
+          "Gestern konnte ich nicht kommen.",
+          "Hôm qua tôi không đến được.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "A2-10",
+          "Höflich bitten",
+          "Nhờ vả lịch sự",
+          "könnte, würde",
+          "Könnten Sie mir bitte helfen?",
+          "Ông/bà giúp tôi được không ạ?",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ]
+      ]
+    },
+    "B1": {
+      "tiet_cong_don": "350-650",
+      "doi_chieu": [
+        "Netzwerk neu B1",
+        "Menschen B1",
+        "Schritte international neu 5-6"
+      ],
+      "bai": [
+        [
+          "B1-01",
+          "Lebensläufe",
+          "Tiểu sử",
+          "Präteritum",
+          "Er lebte zwei Jahre in Wien.",
+          "Ông ấy đã sống hai năm ở Vienna.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B1-02",
+          "Kindheit",
+          "Tuổi thơ",
+          "als, wenn, bevor, nachdem",
+          "Als ich klein war, wohnte ich auf dem Land.",
+          "Hồi nhỏ tôi sống ở quê.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B1-03",
+          "Wünsche",
+          "Ước muốn",
+          "Konjunktiv II",
+          "Wenn ich mehr Zeit hätte, würde ich viel reisen.",
+          "Nếu có nhiều thời gian hơn, tôi sẽ đi du lịch nhiều.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B1-04",
+          "Stadt im Wandel",
+          "Đô thị thay đổi",
+          "Passiv",
+          "Das Haus wird renoviert.",
+          "Ngôi nhà đang được sửa.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-05",
+          "Menschen beschreiben",
+          "Mô tả con người",
+          "Relativsätze",
+          "Das ist der Kollege, mit dem ich arbeite.",
+          "Đó là đồng nghiệp làm cùng tôi.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-06",
+          "Ziele",
+          "Mục tiêu",
+          "um ... zu, damit",
+          "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+          "Tôi học tiếng Đức để làm việc ở Berlin.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-07",
+          "Trotz allem",
+          "Bất chấp",
+          "Genitiv, wegen, trotz",
+          "Trotz des Regens gehen wir spazieren.",
+          "Dù mưa chúng tôi vẫn đi dạo.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-08",
+          "Gegensätze",
+          "Tương phản",
+          "obwohl, trotzdem, deshalb",
+          "Obwohl er müde ist, arbeitet er weiter.",
+          "Dù mệt anh ấy vẫn làm tiếp.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-09",
+          "Interessen",
+          "Mối quan tâm",
+          "Động từ đi với giới từ",
+          "Ich interessiere mich für Umweltschutz.",
+          "Tôi quan tâm đến bảo vệ môi trường.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B1-10",
+          "Diskutieren",
+          "Thảo luận",
+          "Nêu ý kiến",
+          "Meiner Meinung nach sollte man weniger Auto fahren.",
+          "Theo tôi nên bớt đi ô tô.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ]
+      ]
+    },
+    "B2": {
+      "tiet_cong_don": "600-800",
+      "doi_chieu": [
+        "Aspekte neu B2",
+        "Sicher! B2"
+      ],
+      "bai": [
+        [
+          "B2-01",
+          "Lösungen",
+          "Giải pháp",
+          "Passiv với Modalverb, sich lassen",
+          "Das Problem lässt sich leicht lösen.",
+          "Vấn đề này giải quyết được dễ dàng.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B2-02",
+          "Verpasste Chancen",
+          "Cơ hội đã lỡ",
+          "Konjunktiv II quá khứ",
+          "Wenn ich das gewusst hätte, wäre ich früher gekommen.",
+          "Nếu biết thế, tôi đã đến sớm hơn.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B2-03",
+          "Lernen",
+          "Học tập",
+          "Liên từ kép: je ... desto",
+          "Je mehr ich lese, desto besser verstehe ich.",
+          "Càng đọc nhiều tôi càng hiểu rõ.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "B2-04",
+          "Reisen und Verkehr",
+          "Đi lại",
+          "Nominalisierung",
+          "Nach der Ankunft fuhren wir ins Hotel.",
+          "Sau khi đến nơi, chúng tôi về khách sạn.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-05",
+          "Wohnen in der Stadt",
+          "Sống ở đô thị",
+          "Partizipialattribute",
+          "Die steigenden Mieten sind ein großes Problem.",
+          "Giá thuê tăng là vấn đề lớn.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-06",
+          "Vermutungen",
+          "Phỏng đoán",
+          "Futur I và II",
+          "Er wird den Bus verpasst haben.",
+          "Chắc anh ấy đã lỡ xe.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-07",
+          "Medien",
+          "Truyền thông",
+          "Indirekte Rede, Konjunktiv I",
+          "Der Sprecher sagte, die Lage sei stabil.",
+          "Người phát ngôn nói tình hình ổn định.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-08",
+          "Entscheidungen",
+          "Quyết định",
+          "Nomen-Verb-Verbindungen",
+          "Wir müssen bald eine Entscheidung treffen.",
+          "Chúng ta phải sớm quyết định.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-09",
+          "Bewerbung",
+          "Xin việc",
+          "Thư trang trọng",
+          "Hiermit bewerbe ich mich um die Stelle.",
+          "Tôi xin ứng tuyển vị trí này.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "B2-10",
+          "Grafiken",
+          "Mô tả biểu đồ",
+          "Lập luận, mô tả số liệu",
+          "Die Grafik zeigt, wie sich der Verbrauch entwickelt hat.",
+          "Biểu đồ cho thấy mức tiêu thụ đã biến đổi ra sao.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ]
+      ]
+    },
+    "C1": {
+      "tiet_cong_don": "800-1000",
+      "doi_chieu": [
+        "Aspekte neu C1",
+        "Sicher! C1"
+      ],
+      "bai": [
+        [
+          "C1-01",
+          "Gerüchte",
+          "Tin đồn",
+          "Modalverben nghĩa chủ quan",
+          "Sie soll sehr reich sein.",
+          "Nghe nói bà ấy rất giàu.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "C1-02",
+          "Reformen",
+          "Cải cách",
+          "Cụm phân từ mở rộng",
+          "Die von Experten kritisierte Reform wurde beschlossen.",
+          "Cải cách bị chuyên gia phê bình đã được thông qua.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "C1-03",
+          "Klima",
+          "Khí hậu",
+          "Đổi văn phong động từ và danh từ",
+          "Bei steigenden Temperaturen nimmt der Verbrauch zu.",
+          "Nhiệt độ tăng thì mức tiêu thụ tăng.",
+          {
+            "fullLessonAvailable": true,
+            "status": "complete"
+          }
+        ],
+        [
+          "C1-04",
+          "Formelles",
+          "Văn trang trọng",
+          "sofern, ungeachtet, insofern als",
+          "Sofern keine Einwände bestehen, beginnen wir.",
+          "Nếu không có ý kiến phản đối, ta bắt đầu.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "C1-05",
+          "Wissenschaft",
+          "Văn khoa học",
+          "Trích dẫn, tường thuật",
+          "Die Autorin argumentiert, der Effekt sei gering.",
+          "Tác giả lập luận rằng tác động nhỏ.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "C1-06",
+          "Redewendungen",
+          "Thành ngữ, sắc thái",
+          "Lựa chọn văn phong",
+          "Das kommt für mich nicht infrage.",
+          "Với tôi chuyện đó không thể được.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "C1-07",
+          "Vortrag",
+          "Thuyết trình",
+          "Cấu trúc bài nói",
+          "Darauf möchte ich im Folgenden näher eingehen.",
+          "Sau đây tôi xin nói kỹ hơn về điều đó.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ],
+        [
+          "C1-08",
+          "Stellungnahme",
+          "Bài luận quan điểm",
+          "Liên kết và kết luận",
+          "Zusammenfassend lässt sich sagen, dass beides Vorteile hat.",
+          "Tóm lại, cả hai đều có ưu điểm.",
+          {
+            "fullLessonAvailable": false,
+            "status": "outline"
+          }
+        ]
+      ]
+    }
+  },
+  "notes": {
+    "provenance": "Khung chủ đề được trích từ index.html do người học cung cấp; lesson content mới được biên soạn độc lập.",
+    "copyright": "Không sao chép nguyên văn sách, bài tập hay đề thi có bản quyền. Tên sách chỉ là gợi ý đối chiếu cấp độ.",
+    "batch": "Batch 1: 3 chủ đề mới A1 và 3 chủ đề ở mỗi cấp A2, B1, B2, C1. Các chủ đề khác là lộ trình khung, chưa phải bài hoàn chỉnh.",
+    "language_support": "Giải thích tiếng Việt; gloss/ngữ pháp tiếng Anh bổ trợ khi hữu ích."
+  }
+}
