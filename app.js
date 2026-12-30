@@ -351,6 +351,7 @@
   }
 
   function setPage(nextPage) {
+    if (page === 'practice' && nextPage !== 'practice' && typeof window.stopPhase2Timer === 'function') window.stopPhase2Timer();
     page = nextPage;
     ['home', 'diagnostic', 'plan', 'lesson', 'review', 'practice', 'data'].forEach((name) => {
       const section = $(`${name}Page`);
