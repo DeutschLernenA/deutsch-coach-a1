@@ -286,7 +286,10 @@
     if (nameInput) nameInput.classList.toggle('hide', Boolean(learnerProfile.name));
     const saveButton = $('saveProfile');
     if (saveButton) saveButton.classList.toggle('hide', Boolean(learnerProfile.name));
-    if (identity) identity.textContent = `Hồ sơ trên thiết bị này · ${profiles.length} hồ sơ`;
+    if (identity) identity.textContent = learnerProfile.name ? `Hồ sơ cục bộ · ${profiles.length} hồ sơ trên thiết bị` : 'Tên hồ sơ chỉ lưu trên thiết bị này.';
+    const diagnosticTab = document.querySelector('[data-page="diagnostic"]');
+    if ($('startDiag')) $('startDiag').classList.toggle('hide', Boolean(placement));
+    if (diagnosticTab) diagnosticTab.classList.toggle('hide', Boolean(placement));
     const studyCount = (state.studyDays || []).length;
     $('levelPill').textContent = placement ? `Ước lượng ${placement.level} · ${placement.score}/${diagnostic.length}` : 'Chưa kiểm tra đầu vào';
     $('dayStat').textContent = String(studyCount);
@@ -378,15 +381,13 @@
       } else {
         known += 1;
       }
-      if (answer !== question[2]) {
-        addReview({
-          id: `diagnostic-${index}`,
-          prompt: question[0],
-          answer: question[1][question[2]],
-          explanation: question[3],
-          type: 'question', step: 0, due: Date.now() + DAY
-        });
-      }
+      addReview({
+        id: `diagnostic-${index}`,
+        prompt: question[0],
+        answer: question[1][question[2]],
+        explanation: question[3],
+        type: 'question', step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now()
+      });
     });
     const pct = score / diagnostic.length;
     const level = pct < 0.30 ? 'A0' : pct < 0.55 ? 'A0+' : pct < 0.78 ? 'A1 nền tảng' : 'A1 sơ bộ';
@@ -399,6 +400,7 @@
     saveState();
     renderDiagnosticResult();
     renderHome();
+    setPage('home');
   }
 
   function renderDiagnosticResult() {
@@ -408,9 +410,7 @@
       <h3>Kết quả đầu vào: ${placement.level}</h3>
       <p><b>${placement.score}/${diagnostic.length}</b> câu đúng · ${Math.round(placement.score / diagnostic.length * 100)}% · ${placement.known} câu đã trả lời.</p>
       <p>${esc(placement.advice)}</p>
-      <button class="btn" id="restartDiagnostic">Làm lại bài kiểm tra</button>
     </div>`;
-    $('restartDiagnostic').onclick = () => startDiagnostic(false);
     $('diagCounter').textContent = 'Đã hoàn thành';
     $('diagProgress').style.width = '100%';
     $('diagNext').disabled = true;
@@ -675,29 +675,22 @@
   }
 
   function bindEvents() {
-    $('saveProfile').onclick = () => {
-      const name = $('profileName').value.trim();
-      if (!name) { $('profileName').focus(); $('profileIdentity').textContent = 'Vui lòng nhập tên muốn sử dụng.'; return; }
-      learnerProfile.name = name.slice(0, 60);
-      const existing = profiles.find((p) => p.id === learnerProfile.id);
-      if (existing) existing.name = learnerProfile.name; else profiles.push(learnerProfile);
-      persistProfiles();
-      renderHome();
-    };
+    function closeProfileMenu() { const menu = $('profileMenu'); if (menu) menu.classList.add('hide'); }
+    function showProfileMenu() {
+      let menu = $('profileMenu');
+      if (!menu) { menu = document.createElement('div'); menu.id = 'profileMenu'; menu.className = 'profile-menu'; $('profileBar').appendChild(menu); }
+      menu.innerHTML = '';
+      const change = document.createElement('button'); change.type = 'button'; change.className = 'profile-menu-item'; change.textContent = 'Đổi hồ sơ';
+      change.onclick = () => { menu.innerHTML = ''; profiles.filter((p) => p.id !== learnerProfile.id).forEach((profile) => { const item = document.createElement('button'); item.type = 'button'; item.className = 'profile-menu-item'; item.textContent = profile.name || 'Hồ sơ chưa đặt tên'; item.onclick = () => { learnerProfile = profile; persistProfiles(); state = loadState(); closeProfileMenu(); setPage('home'); }; menu.appendChild(item); }); if (!menu.children.length) { const empty = document.createElement('span'); empty.className = 'profile-menu-empty'; empty.textContent = 'Chưa có hồ sơ khác'; menu.appendChild(empty); } };
+      const create = document.createElement('button'); create.type = 'button'; create.className = 'profile-menu-item'; create.textContent = '＋ Hồ sơ mới';
+      create.onclick = () => { learnerProfile = { id: (crypto.randomUUID ? crypto.randomUUID() : 'local-' + Date.now()), name: '' }; state = loadState(); closeProfileMenu(); $('profileName').value = ''; $('profileName').classList.remove('hide'); $('saveProfile').classList.remove('hide'); $('profileIdentity').textContent = 'Nhập tên để tạo hồ sơ mới trên thiết bị này.'; $('profileName').focus(); };
+      menu.append(change, create); menu.classList.remove('hide');
+    }
+    $('saveProfile').onclick = () => { const name = $('profileName').value.trim(); if (!name) { $('profileName').focus(); $('profileIdentity').textContent = 'Vui lòng nhập tên muốn sử dụng.'; return; } learnerProfile.name = name.slice(0, 60); const existing = profiles.find((p) => p.id === learnerProfile.id); if (existing) existing.name = learnerProfile.name; else profiles.push(learnerProfile); persistProfiles(); closeProfileMenu(); renderHome(); };
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
     $('startDiag').onclick = () => startDiagnostic(false);
-    $('switchProfile').onclick = () => {
-      const menu = profiles.map((p, n) => (n + 1) + '. ' + (p.name || 'Chưa đặt tên') + (p.id === learnerProfile.id ? ' · đang dùng' : '')).join('\\n');
-      const choice = prompt('HỒ SƠ CỤC BỘ TRÊN THIẾT BỊ. Nhập số để chuyển hồ sơ, hoặc nhập tên mới:\\n' + menu);
-      if (!choice) return;
-      const n = Number(choice) - 1;
-      let next = Number.isInteger(n) && n >= 0 && n < profiles.length ? profiles[n] : profiles.find((p) => (p.name || '').toLowerCase() === choice.trim().toLowerCase());
-      if (!next) { next = { id: (crypto.randomUUID ? crypto.randomUUID() : 'local-' + Date.now()), name: choice.trim().slice(0, 60) }; profiles.push(next); }
-      learnerProfile = next;
-      persistProfiles();
-      state = loadState();
-      setPage('home');
-    };
+    $('switchProfile').onclick = () => { const menu = $('profileMenu'); if (menu && !menu.classList.contains('hide')) closeProfileMenu(); else showProfileMenu(); };
+    $('reviewDiagnostic').onclick = () => startDiagnostic(false);
     $('startNext').onclick = () => {
       if (state.lessonSession) startLesson(state.lessonSession.lessonIndex);
       else {
