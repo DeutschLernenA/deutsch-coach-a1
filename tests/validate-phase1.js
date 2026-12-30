@@ -55,6 +55,8 @@ batch2.forEach((lesson, lessonOffset) => {
   assert.ok(lesson.dialogue.length >= 4);
   lesson.dialogue.forEach((line) => assert.ok(line.de && line.vi && line.en));
   assert.ok(lesson.reading?.text && lesson.reading.translation?.vi && lesson.reading.translation?.en);
+  assert.ok(lesson.reading.questions?.length >= 1);
+  lesson.reading.questions.forEach((q) => assert.ok(q.prompt && q.options?.length >= 2 && Number.isInteger(q.answerIndex) && q.answerIndex < q.options.length));
   assert.equal(lesson.quiz.length, 10);
   lesson.quiz.forEach((question, questionIndex) => {
     assert.ok(question.prompt && question.options.length >= 2);
