@@ -235,10 +235,19 @@ function testIntegrationFiles() {
   assert.ok(html.includes('data-page="vocabulary"') && html.includes('id="ankiList"'), 'Trang từ vựng phải được nối vào điều hướng.');
   assert.ok(html.includes('data-vocab-mode="flashcards"') && html.includes('data-vocab-mode="learn"') && html.includes('data-vocab-mode="library"'), 'Phải có đủ chế độ thẻ, luyện nhớ và tra từ.');
   assert.ok(html.includes('id="ankiStudyArea"'), 'Phải có vùng học flashcard chính.');
+  const vocabStart = html.indexOf('<section id="vocabularyPage"');
+  const vocabEnd = html.indexOf('<section id="practicePage"', vocabStart);
+  const assistantAt = html.indexOf('id="vocabularyAssistant"');
+  assert.ok(vocabStart >= 0 && vocabEnd > vocabStart, 'Trang từ vựng phải có ranh giới section hợp lệ.');
+  assert.ok(assistantAt > html.indexOf('id="ankiStudyArea"') && assistantAt < vocabEnd, 'Phần hỏi AI phải nằm bên dưới nội dung flashcard trong tab từ vựng.');
+  assert.equal((html.match(/id="askInput"/g) || []).length, 1, 'Không được nhân đôi ô nhập câu hỏi.');
   const styles = read('styles.css');
   assert.ok(styles.includes('.vocab-answer-option.is-correct') && styles.includes('.vocab-answer-option.is-wrong'), 'Đáp án đúng/sai phải có màu xanh/đỏ.');
   assert.ok(styles.includes('.vocab-feedback.is-correct') && styles.includes('.vocab-feedback.is-wrong'), 'Phản hồi đúng/sai phải có trạng thái màu riêng.');
+  assert.ok(app.includes("'review', 'vocabulary', 'practice'"), 'Bộ điều khiển tab phải bật/tắt được vocabularyPage.');
   const vocabApp = read('anki.js');
+  const openVocabulary = vocabApp.slice(vocabApp.indexOf('async function renderAnkiPage()'), vocabApp.indexOf('function bindControls()'));
+  assert.ok(openVocabulary.includes("mode = 'flashcards';"), 'Mỗi lần mở tab từ vựng phải khởi động bằng Flashcards.');
   assert.ok(vocabApp.includes('renderCardExplanation') && vocabApp.includes('renderQuizFeedback'), 'Đúng và sai đều phải hiện giải thích đầy đủ.');
   assert.ok(vocabApp.includes('api()?.addMistake') && vocabApp.includes('api()?.recordSkillResult'), 'Lỗi và kết quả phải cập nhật lịch ôn/kỹ năng.');
   assert.ok(vocabApp.includes('vocabDontKnow') && vocabApp.includes('answerQuiz(-1)'), 'Người học phải có lựa chọn không biết.');
@@ -254,7 +263,7 @@ function testIntegrationFiles() {
   for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'vocabulary-engine.js', 'anki.js', 'data/anki-full-00.txt', 'data/anki-full-01.txt', 'data/anki-full-02.txt', 'data/anki-full-03.txt', 'data/anki-full-04.txt', 'data/anki-full-05.txt', 'data/lessons-expanded-batch2.json']) {
     assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
   }
-  assert.ok(sw.includes('deutsch-coach-a1-v4-vocabulary-studio'), 'Service Worker phải đổi cache version.');
+  assert.ok(sw.includes('deutsch-coach-a1-v5-vocabulary-tab-fix'), 'Service Worker phải đổi cache version.');
   assert.ok(!sw.includes(".catch(()=>caches.match('./index.html'))"), 'Không được trả HTML làm phản hồi thay cho JSON/JS khi asset không tồn tại.');
 }
 

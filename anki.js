@@ -550,6 +550,8 @@
   }
 
   async function renderAnkiPage() {
+    // Opening the vocabulary tab always starts at Flashcards, regardless of the last sub-mode.
+    mode = 'flashcards';
     const host = $('ankiStudyArea');
     if (!host) return;
     if (!dataset) {
