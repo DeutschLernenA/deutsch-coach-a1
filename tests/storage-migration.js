@@ -54,6 +54,7 @@ const fetch = async (url) => ({
   async json() { return JSON.parse(fs.readFileSync(path.join(root, url), 'utf8')); }
 });
 const context = {
+  window: { addEventListener() {} },
   document,
   localStorage,
   fetch,
