@@ -429,6 +429,7 @@
         (answered ? '<button class="btn primary vocab-next-question" id="vocabQuestionNext">Câu tiếp theo →</button>' : '') +
       '</div>';
     host.querySelectorAll('[data-vocab-answer]').forEach((button) => button.addEventListener('click', () => answerQuiz(Number(button.dataset.vocabAnswer))));
+    $('vocabDontKnow')?.addEventListener('click', () => answerQuiz(-1));
     $('vocabQuestionNext')?.addEventListener('click', nextQuizQuestion);
   }
 
@@ -558,7 +559,8 @@
     if (search) search.addEventListener('input', () => {
       searchText = search.value.trim().toLocaleLowerCase();
       visibleLimit = 50;
-      if (mode === 'library') renderLibrary();
+      if (mode !== 'library') switchMode('library');
+      else renderLibrary();
     });
     if (level) level.addEventListener('change', () => {
       levelFilter = level.value;
@@ -602,7 +604,6 @@
         rateFlashcard(({ '1':'again', '2':'hard', '3':'good', '4':'easy' })[event.key]);
       }
     } else if (mode === 'learn' && quizSession) {
-      if (!quizSession.selected[quizSession.index] === false) return;
       if (['1', '2', '3', '4'].includes(event.key) && quizSession.selected[quizSession.index] === undefined) {
         const button = document.querySelector('[data-vocab-answer="' + (Number(event.key) - 1) + '"]');
         button?.click();
