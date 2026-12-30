@@ -283,6 +283,9 @@
     const identity = $('profileIdentity');
     if (greeting) greeting.textContent = learnerProfile.name ? `Chào mừng trở lại, ${learnerProfile.name}!` : 'Chào mừng bạn đến với Deutsch Coach!';
     if (nameInput && document.activeElement !== nameInput) nameInput.value = learnerProfile.name || '';
+    if (nameInput) nameInput.classList.toggle('hide', Boolean(learnerProfile.name));
+    const saveButton = $('saveProfile');
+    if (saveButton) saveButton.classList.toggle('hide', Boolean(learnerProfile.name));
     if (identity) identity.textContent = `Hồ sơ trên thiết bị này · ${profiles.length} hồ sơ`;
     const studyCount = (state.studyDays || []).length;
     $('levelPill').textContent = placement ? `Ước lượng ${placement.level} · ${placement.score}/${diagnostic.length}` : 'Chưa kiểm tra đầu vào';
@@ -684,8 +687,8 @@
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
     $('startDiag').onclick = () => startDiagnostic(false);
     $('switchProfile').onclick = () => {
-      const menu = profiles.map((p, n) => (n + 1) + '. ' + (p.name || 'Chưa đặt tên')).join('\\n');
-      const choice = prompt('Nhập số hồ sơ để chuyển, hoặc nhập tên mới:\\n' + menu);
+      const menu = profiles.map((p, n) => (n + 1) + '. ' + (p.name || 'Chưa đặt tên') + (p.id === learnerProfile.id ? ' · đang dùng' : '')).join('\\n');
+      const choice = prompt('HỒ SƠ CỤC BỘ TRÊN THIẾT BỊ. Nhập số để chuyển hồ sơ, hoặc nhập tên mới:\\n' + menu);
       if (!choice) return;
       const n = Number(choice) - 1;
       let next = Number.isInteger(n) && n >= 0 && n < profiles.length ? profiles[n] : profiles.find((p) => (p.name || '').toLowerCase() === choice.trim().toLowerCase());
