@@ -23,14 +23,30 @@
 <section id="lessonPage" class="hide"><div class="card"><div class="row"><button class="btn" id="backHome">← Tổng quan</button><span class="pill" id="lessonStage">Bài học</span></div><h2 class="lesson-title" id="lessonName"></h2><p class="muted" id="lessonContext"></p><div class="progress"><i id="lessonProgress"></i></div><div id="lessonContent"></div><div class="row mt-16"><button class="btn" id="lessonPrev">← Trước</button><button class="btn primary" id="lessonNext">Tiếp theo →</button></div></div></section>
 <section id="reviewPage" class="hide"><div class="card"><h2 class="mt-0">Ôn tập ngắt quãng</h2><p class="muted">Lỗi sai được lên lịch ôn sau 1, 3, 7 và 14 ngày. Ôn lại giúp chuyển kiến thức sang trí nhớ dài hạn.</p><div id="reviewSummary" class="notice small" aria-live="polite"></div><div id="reviewItems"></div><div class="actions mt-12"><button class="btn" id="reviewStart">Làm mới danh sách ôn đến hạn</button><button class="btn primary" id="reviewDiagnostic">Làm lại kiểm tra đầu vào</button></div></div></section>
 <section id="vocabularyPage" class="hide">
- <div class="card">
-  <div class="row"><h2 class="mt-0">Toàn bộ từ vựng Anki A1–B2+</h2><span class="pill">German Frequency Deck v2.1</span></div>
-  <p class="muted">Toàn bộ 5.009 ghi chú từ gói Anki gốc, gồm A1, A2, B1 và B2+. Có tìm kiếm, lọc cấp độ/từ loại, ví dụ, IPA, bảng chia động từ khi nguồn có và luyện tập theo cấp độ. Nghĩa tiếng Anh được giữ nguyên; không tự tạo nghĩa tiếng Việt, mạo từ, số nhiều hay chủ đề còn thiếu.</p>
-  <div id="ankiSummary" class="notice small" aria-live="polite">Kho từ vựng chưa tải.</div>
-  <div class="anki-controls mt-12"><input id="ankiSearch" class="input" type="search" placeholder="Tìm từ Đức, nghĩa Anh hoặc câu ví dụ…"><select id="ankiLevelFilter" class="input" aria-label="Lọc cấp độ"><option value="all">Tất cả cấp độ · A1–B2+</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2+">B2+ (không tách C1)</option></select><select id="ankiPosFilter" class="input" aria-label="Lọc từ loại"><option value="all">Tất cả loại từ</option></select><label class="anki-drafts"><input id="ankiShowDrafts" type="checkbox" checked> Hiện cả mục cần rà soát</label></div>
-  <div class="actions mt-12"><button class="btn primary" id="ankiPracticeStart" type="button">Luyện 10 câu ngẫu nhiên theo bộ lọc cấp độ</button></div>
-  <div id="ankiPractice" class="mt-12"></div>
-  <div id="ankiList" class="mt-12"><div class="notice">Mở tab này để tải kho từ vựng.</div></div>
+ <div class="card vocab-page-shell">
+  <div class="vocab-hero">
+   <div><span class="vocab-brand-chip">DEUTSCH COACH · VOCABULARY STUDIO</span>
+    <h2 class="mt-8">Học từ vựng bằng thẻ ghi nhớ</h2>
+    <p class="muted">Nhìn từ tiếng Đức, tự truy xuất nghĩa, lật thẻ để kiểm tra, rồi luyện lại bằng câu hỏi. Các thẻ khó sẽ quay lại sớm hơn.</p>
+   </div>
+   <div class="vocab-hero-mark">A1<br><span>↓</span><br>B2+</div>
+  </div>
+  <div id="ankiSummary" class="vocab-summary" aria-live="polite"><div class="vocab-loading">Đang tải thư viện từ vựng…</div></div>
+  <div class="anki-controls vocab-controls">
+   <input id="ankiSearch" class="input" type="search" placeholder="Tìm từ Đức, nghĩa Anh hoặc câu ví dụ…" aria-label="Tìm từ vựng">
+   <select id="ankiLevelFilter" class="input" aria-label="Lọc cấp độ">
+    <option value="all">Tất cả cấp độ · A1–B2+</option><option value="A1">A1</option><option value="A2">A2</option><option value="B1">B1</option><option value="B2+">B2+ (nguồn gộp B2/C1)</option>
+   </select>
+   <select id="ankiPosFilter" class="input" aria-label="Lọc từ loại"><option value="all">Tất cả loại từ</option></select>
+  </div>
+  <div class="vocab-mode-tabs" role="tablist" aria-label="Chế độ học từ vựng">
+   <button class="vocab-mode active" data-vocab-mode="flashcards" type="button" role="tab" aria-selected="true"><span>▣</span> Thẻ ghi nhớ</button>
+   <button class="vocab-mode" data-vocab-mode="learn" type="button" role="tab" aria-selected="false"><span>✓</span> Luyện nhớ</button>
+   <button class="vocab-mode" data-vocab-mode="library" type="button" role="tab" aria-selected="false"><span>⌕</span> Tra từ</button>
+  </div>
+  <div id="ankiStudyArea" class="vocab-study-area" role="tabpanel" aria-live="polite"><div class="vocab-loading"><span class="vocab-spinner"></span><b>Đang mở bộ thẻ A1–B2+…</b></div></div>
+  <div id="ankiList" class="vocab-library hide"></div>
+  <div class="vocab-method-note"><b>Cách học:</b> Đừng lật thẻ ngay. Hãy cố nhớ nghĩa trước; sau khi lật, tự đánh giá mức độ ghi nhớ. Ở chế độ Luyện nhớ, hệ thống sẽ đánh dấu đáp án đúng/sai và giải thích ngay.</div>
  </div>
 </section>
 <section id="practicePage" class="hide"><div class="card"><h2>Đọc hiểu có thời gian</h2><p class="muted">Đồng hồ chỉ hỗ trợ quản lý thời gian; hết giờ không khóa bài.</p><div id="p2Reading"></div></div><div class="card"><h2>Viết ngắn · khoảng 30 từ</h2><p class="muted">Tự chấm theo rubric, không giả lập AI chấm ngữ pháp.</p><div id="p2Writing"></div></div><div class="card"><h2>Chẩn đoán 3 điểm yếu</h2><p class="muted">Chỉ kết luận khi lịch sử đủ dữ liệu.</p><div id="p2Diagnosis"></div></div></section>
@@ -38,4 +54,4 @@
 <div class="card"><b>💬 Hỏi gia sư / Sao chép câu hỏi</b><p class="small muted">Bản độc lập này không gọi AI bên ngoài. Bộ giải thích, chấm bài và nội dung học chạy trực tiếp trong trình duyệt. Bạn có thể sao chép câu hỏi để gửi chatbot khi cần câu trả lời mở rộng.</p><textarea id="askInput" class="input" rows="2" placeholder="Ví dụ: Vì sao nói Ich komme aus Vietnam?"></textarea><div class="actions mt-8"><button class="btn" id="askExplain">Giải thích ngoại tuyến</button><button class="btn" id="copyQuestion">Sao chép câu hỏi</button></div><div id="askOutput" class="small"></div></div>
 <div class="footer">Deutsch Coach · Offline-first · Không tim, không giới hạn lượt · Lưu trên thiết bị</div>
 </main>
-<script src="data-safety.js" defer></script><script src="study-engine.js" defer></script><script src="app.js" defer></script><script src="phase2.js" defer></script><script src="anki.js" defer></script></body></html>
+<script src="data-safety.js" defer></script><script src="study-engine.js" defer></script><script src="app.js" defer></script><script src="phase2.js" defer></script><script src="vocabulary-engine.js" defer></script><script src="anki.js" defer></script></body></html>

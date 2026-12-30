@@ -1,8 +1,8 @@
-const CACHE = 'deutsch-coach-a1-v3-full-anki';
+const CACHE = 'deutsch-coach-a1-v4-vocabulary-studio';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
   './assets/icon.svg',
-  './data-safety.js', './study-engine.js', './app.js', './phase2.js', './anki.js',
+  './data-safety.js', './study-engine.js', './app.js', './phase2.js', './vocabulary-engine.js', './anki.js',
   './data/diagnostic.json', './data/lessons-a1.json', './data/roadmap.json',
   './data/explanations.json', './data/curriculum-a1-c1.json', './data/content-manifest.json',
   './data/lessons-expanded-batch1.json', './data/lessons-expanded-batch2.json',

@@ -12,3 +12,168 @@
 /* Anki vocabulary and lesson engine additions */
 .anki-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(160px,1fr) minmax(150px,1fr) auto;gap:9px;align-items:center}.anki-drafts{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted)}.anki-drafts input{width:18px;height:18px;accent-color:var(--accent)}.anki-entry{padding:14px;border:1px solid var(--line);border-radius:14px;margin:9px 0;background:rgba(130,170,220,.055)}.anki-entry h3{margin:7px 0}.anki-pos{font-size:12px;color:var(--accent);font-weight:700}.anki-example{padding:10px 12px;margin:10px 0;border-left:3px solid var(--accent);background:var(--soft);border-radius:8px}.pill.warning{color:var(--unknown-ink);background:var(--feedback-unknown-bg)}.danger{border-left-color:var(--bad)}
 @media(max-width:800px){.anki-controls{grid-template-columns:1fr 1fr}.anki-controls #ankiSearch{grid-column:1/-1}.anki-drafts{grid-column:1/-1}}\n@media(max-width:700px){.anki-controls{grid-template-columns:1fr}.anki-drafts{padding:4px 0}.tabs{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.tab{white-space:nowrap;flex:0 0 auto}}
+
+
+/* Quizlet-inspired vocabulary studio */
+.vocab-page-shell{padding:clamp(14px,2.3vw,28px);overflow:hidden}
+.vocab-hero{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:8px 2px 20px}
+.vocab-brand-chip,.vocab-mode-kicker{display:inline-block;font-size:10px;letter-spacing:.16em;font-weight:850;color:var(--accent)}
+.vocab-hero h2{font-size:clamp(23px,3vw,31px);letter-spacing:-.04em;margin:8px 0}
+.vocab-hero p{max-width:670px;margin:0;line-height:1.65}
+.vocab-hero-mark{flex:0 0 74px;height:74px;border-radius:22px;display:grid;place-content:center;text-align:center;font-weight:900;line-height:1.08;color:var(--accent);background:linear-gradient(145deg,var(--soft),rgba(130,170,220,.04));border:1px solid var(--line);font-size:17px}
+.vocab-hero-mark span{font-size:12px;opacity:.65}
+.vocab-summary{margin:4px 0 16px}
+.vocab-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.vocab-stat{padding:12px;border:1px solid var(--line);border-radius:13px;background:rgba(120,160,220,.045)}
+.vocab-stat b{display:block;font-size:23px;line-height:1.2;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.vocab-stat span{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+.vocab-level-summary{font-size:12px;color:var(--muted);padding:10px 2px 0}
+.vocab-level-summary span{opacity:.75}
+.vocab-controls{grid-template-columns:minmax(0,2fr) minmax(150px,1fr) minmax(150px,1fr);margin:12px 0 14px}
+.vocab-mode-tabs{display:flex;gap:7px;border-bottom:1px solid var(--line);margin:14px 0 18px;padding-bottom:9px}
+.vocab-mode{border:1px solid transparent;border-radius:11px;background:transparent;color:var(--muted);padding:10px 14px;font-weight:720;transition:background .18s,border-color .18s,color .18s}
+.vocab-mode span{font-size:16px;margin-right:5px}
+.vocab-mode:hover{background:var(--soft);color:var(--ink)}
+.vocab-mode.active{background:var(--soft);border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--ink)}
+.vocab-study-area{min-height:360px}
+.vocab-study-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:4px 0 13px}
+.vocab-study-top h3{font-size:18px;margin:5px 0 0;letter-spacing:-.02em}
+.vocab-counter{font-weight:850;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.vocab-progress{height:5px;margin-bottom:18px}
+.vocab-progress>i{background:linear-gradient(90deg,var(--accent),var(--good));transition:width .24s}
+.vocab-flashcard{position:relative;min-height:370px;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));border-radius:22px;background:radial-gradient(ellipse at 50% 0%,rgba(107,157,230,.13),transparent 56%),linear-gradient(150deg,rgba(130,170,220,.075),rgba(130,170,220,.025));box-shadow:0 16px 40px rgba(0,0,0,.10),inset 0 1px 0 rgba(255,255,255,.06);overflow:hidden;animation:vocab-card-in .22s ease-out}
+@keyframes vocab-card-in{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.vocab-card-front{min-height:370px;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.vocab-card-meta{position:absolute;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.vocab-card-pos{font-size:12px;color:var(--muted)}
+.vocab-card-term{font-size:clamp(34px,6vw,58px);font-weight:900;letter-spacing:-.05em;line-height:1.13;max-width:100%;overflow-wrap:anywhere}
+.vocab-card-ipa{font-size:15px;color:var(--muted);margin-top:12px;letter-spacing:.05em}
+.vocab-card-front-actions{margin-top:20px}
+.vocab-flip-hint{font-size:12px;color:var(--muted);margin-top:26px}
+.vocab-card-back{padding:24px clamp(15px,3vw,32px);text-align:left}
+.vocab-answer-detail h4{font-size:13px;margin:19px 0 8px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.vocab-answer-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:10px;font-weight:850;letter-spacing:.15em;color:var(--accent)}
+.vocab-answer-word{font-size:clamp(24px,4vw,34px);letter-spacing:-.04em;margin:8px 0 0}
+.vocab-answer-ipa{font-size:13px;color:var(--muted);margin-top:3px}
+.vocab-meaning-list{display:grid;gap:8px}
+.vocab-meaning{display:flex;align-items:flex-start;gap:9px;padding:9px 11px;border-radius:10px;background:var(--soft);line-height:1.4}
+.vocab-meaning-index{width:20px;height:20px;flex:0 0 20px;border-radius:6px;background:rgba(130,170,220,.15);font-size:11px;display:grid;place-items:center;color:var(--accent);font-weight:800}
+.vocab-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:14px}
+.vocab-fact{display:flex;flex-direction:column;gap:3px;padding:9px 10px;background:rgba(120,160,220,.055);border:1px solid var(--line);border-radius:9px;min-width:0}
+.vocab-fact span{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.vocab-fact b{font-size:13px;overflow-wrap:anywhere}
+.vocab-conjugation{margin-top:14px}
+.vocab-conjugation h4,.vocab-examples h4{font-size:13px;margin:0 0 8px;color:var(--muted)}
+.vocab-forms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.vocab-form{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:rgba(120,160,220,.05);font-size:13px}
+.vocab-form span{color:var(--muted)}
+.vocab-form b{color:var(--ink)}
+.vocab-examples{margin-top:16px}
+.vocab-example{padding:12px 13px;margin:8px 0;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 11px 11px 0}
+.vocab-example-number{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.vocab-example-de{font-size:15px;font-weight:750;line-height:1.5}
+.vocab-example-en{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
+.vocab-source-detail{font-size:12px;color:var(--muted);margin-top:12px}
+.vocab-source-detail p,.vocab-source-detail ul{margin:7px 0}
+.vocab-source-note{font-size:11px;color:var(--muted);margin:16px 0 0;line-height:1.55}
+.vocab-card-actions{margin:15px 0 10px}
+.vocab-flip-button{display:flex;align-items:center;justify-content:center;gap:12px;width:min(100%,360px);min-height:48px;margin:0 auto;font-size:15px}
+.vocab-flip-button span{font-size:10px;opacity:.76;border:1px solid currentColor;border-radius:5px;padding:2px 5px}
+.vocab-rating-title{text-align:center;font-size:13px;font-weight:750;margin:16px 0 9px}
+.vocab-ratings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.vocab-rate{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;border:1px solid var(--line);border-radius:11px;padding:10px 11px;background:var(--card);color:var(--ink);min-width:0}
+.vocab-rate b{font-size:12px}
+.vocab-rate small{font-size:10px;color:var(--muted);line-height:1.4}
+.vocab-rate.again{border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
+.vocab-rate.again:hover{background:var(--feedback-bad-bg)}
+.vocab-rate.hard{border-color:color-mix(in srgb,var(--gold) 45%,var(--line))}
+.vocab-rate.good,.vocab-rate.easy{border-color:color-mix(in srgb,var(--good) 45%,var(--line))}
+.vocab-rate.good:hover,.vocab-rate.easy:hover{background:var(--feedback-good-bg)}
+.vocab-card-navigation{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.vocab-session-footer{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:13px}
+.vocab-session-complete{max-width:620px;margin:24px auto;padding:clamp(22px,4vw,40px);text-align:center;border:1px solid var(--line);border-radius:20px;background:var(--soft)}
+.vocab-complete-icon{width:46px;height:46px;margin:0 auto 13px;border-radius:50%;display:grid;place-items:center;background:var(--feedback-good-bg);color:var(--good);font-size:22px;font-weight:900}
+.vocab-session-complete h2{font-size:26px;letter-spacing:-.04em;margin:8px 0}
+.vocab-session-complete p{color:var(--muted);font-size:13px;line-height:1.6}
+.vocab-complete-stats{display:flex;justify-content:center;gap:10px;margin:17px 0}
+.vocab-complete-stats>div{min-width:125px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.vocab-complete-stats b{display:block;font-size:22px}
+.vocab-complete-stats span{font-size:11px;color:var(--muted)}
+.vocab-question-card{max-width:780px;margin:18px auto;padding:clamp(16px,3vw,26px);border:1px solid var(--line);border-radius:19px;background:rgba(130,170,220,.04)}
+.vocab-question-kind{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:850}
+.vocab-question-card h2{font-size:clamp(22px,3.5vw,30px);letter-spacing:-.035em;line-height:1.35;margin:12px 0}
+.vocab-question-ipa{font-size:12px;color:var(--muted);margin-bottom:8px}
+.vocab-question-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:20px}
+.vocab-answer-option{display:flex;align-items:center;gap:10px;min-height:56px;text-align:left;padding:11px 13px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);transition:border-color .15s,background .15s;min-width:0}
+.vocab-answer-option:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.vocab-answer-option:disabled{opacity:1;cursor:default;color:var(--ink)}
+.vocab-option-key{width:25px;height:25px;flex:0 0 25px;border-radius:8px;display:grid;place-items:center;border:1px solid var(--line);font-size:11px;font-weight:850;color:var(--muted)}
+.vocab-answer-option>span:nth-child(2){overflow-wrap:anywhere;line-height:1.45}
+.vocab-answer-option.is-correct{border:2px solid var(--good);background:var(--feedback-good-bg);color:var(--good-ink)}
+.vocab-answer-option.is-correct .vocab-option-key{border-color:var(--good);color:var(--good)}
+.vocab-answer-option.is-wrong{border:2px solid var(--bad);background:var(--feedback-bad-bg);color:var(--bad-ink)}
+.vocab-answer-option.is-wrong .vocab-option-key{border-color:var(--bad);color:var(--bad)}
+.vocab-option-mark{margin-left:auto;font-weight:900;font-size:18px}
+.vocab-dont-know{margin-top:9px;width:100%;text-align:center;border:1px dashed var(--line);border-radius:10px;background:transparent;color:var(--muted);padding:10px}
+.vocab-question-hint{text-align:center;font-size:12px;color:var(--muted);margin:14px 0 3px}
+.vocab-feedback{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:14px}
+.vocab-feedback.is-correct{border-color:var(--good);background:var(--feedback-good-bg);color:var(--good-ink)}
+.vocab-feedback.is-wrong{border-color:var(--bad);background:var(--feedback-bad-bg);color:var(--bad-ink)}
+.vocab-feedback-title{display:flex;align-items:center;gap:10px}
+.vocab-feedback-symbol{width:32px;height:32px;flex:0 0 32px;border-radius:50%;display:grid;place-items:center;font-size:18px;font-weight:900;background:rgba(255,255,255,.14)}
+.vocab-feedback-title b{display:block;font-size:15px}
+.vocab-feedback-title small{display:block;font-size:11px;opacity:.82;margin-top:2px}
+.vocab-feedback-answer{display:flex;justify-content:space-between;gap:10px;margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.12)}
+.vocab-feedback-answer span{font-size:11px;opacity:.85}
+.vocab-feedback-answer b{text-align:right}
+.vocab-feedback .vocab-answer-detail{margin-top:13px;padding-top:12px;border-top:1px solid currentColor;color:var(--ink)}
+.vocab-feedback .vocab-answer-detail .vocab-source-note{color:inherit;opacity:.8}
+.vocab-feedback .vocab-answer-detail .vocab-answer-heading{color:var(--accent)}
+.vocab-next-question{display:block;width:min(100%,360px);margin:16px auto 0;min-height:46px}
+.vocab-library-heading{display:flex;justify-content:space-between;align-items:center;margin:10px 0 12px}
+.vocab-library-heading h3{margin:0;font-size:18px}
+.vocab-library-heading p{margin:3px 0 0;font-size:12px;color:var(--muted)}
+.vocab-library-row{display:grid;grid-template-columns:minmax(140px,1.1fr) minmax(170px,2fr) auto;gap:12px;align-items:center;padding:12px 10px;border-top:1px solid var(--line)}
+.vocab-library-word{display:flex;flex-direction:column;gap:3px;min-width:0}
+.vocab-library-word b{font-size:15px;overflow-wrap:anywhere}
+.vocab-library-word span,.vocab-library-meaning{font-size:12px;color:var(--muted)}
+.vocab-library-meaning{overflow-wrap:anywhere}
+.vocab-more{display:block;margin:15px auto}
+.vocab-empty,.vocab-loading{padding:32px 16px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+.vocab-loading b{display:block;color:var(--ink);margin-top:8px}
+.vocab-loading p{margin:4px 0;font-size:12px}
+.vocab-spinner{display:inline-block;width:22px;height:22px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:vocab-spin .8s linear infinite}
+@keyframes vocab-spin{to{transform:rotate(360deg)}}
+.vocab-method-note{font-size:11px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+.vocab-method-note b{color:var(--ink)}
+@media(max-width:800px){.vocab-controls{grid-template-columns:1fr 1fr}.vocab-controls #ankiSearch{grid-column:1/-1}}
+@media(max-width:640px){
+ .vocab-page-shell{padding:13px}
+ .vocab-hero-mark{flex-basis:55px;height:55px;border-radius:15px;font-size:13px}
+ .vocab-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vocab-stat b{font-size:20px}
+ .vocab-controls{grid-template-columns:1fr}
+ .vocab-controls #ankiSearch{grid-column:auto}
+ .vocab-mode-tabs{gap:4px}
+ .vocab-mode{flex:1;padding:9px 7px;font-size:12px}
+ .vocab-mode span{display:none}
+ .vocab-flashcard,.vocab-card-front{min-height:320px}
+ .vocab-card-front{padding:17px}
+ .vocab-card-meta{left:13px;right:13px;top:13px}
+ .vocab-card-term{font-size:38px}
+ .vocab-card-back{padding:17px 13px}
+ .vocab-facts{grid-template-columns:1fr 1fr}
+ .vocab-forms{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vocab-ratings{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vocab-question-options{grid-template-columns:1fr}
+ .vocab-library-row{grid-template-columns:1fr auto;gap:6px 10px}
+ .vocab-library-meaning{grid-column:1}
+ .vocab-library-row .btn{grid-column:2;grid-row:1/3;white-space:nowrap}
+ .vocab-card-navigation .btn{padding:9px}
+}
+
+.vocab-verb-note{margin-top:10px;padding:10px 12px;border-left:3px solid var(--accent);border-radius:0 9px 9px 0;background:var(--soft);font-size:12px;line-height:1.55}
+.vocab-meaning-vietnamese{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:9px;padding:10px 12px;border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));border-radius:10px;background:rgba(130,170,220,.055)}
+.vocab-meaning-vietnamese span{font-size:11px;color:var(--muted)}
+.vocab-meaning-vietnamese b{text-align:right;font-size:13px}
+@media(max-width:500px){.vocab-meaning-vietnamese{flex-direction:column;gap:3px}.vocab-meaning-vietnamese b{text-align:left}}
