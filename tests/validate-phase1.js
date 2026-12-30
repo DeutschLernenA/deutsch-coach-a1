@@ -42,7 +42,7 @@ assert.equal(new Set(manifest.completeLessonIds).size, manifest.completeLessonId
 assert.deepEqual(manifest.contentIdPolicy.scope, 'global-catalogue');
 batch2.forEach((lesson, lessonOffset) => {
   assert.equal(lesson.schemaVersion, 2);
-  assert.match(lesson.id, /^(A1|A2|B1|B2|C1)-\\d{2}$/);
+  assert.match(lesson.id, /^(A1|A2|B1|B2|C1)-\d{2}$/);
   assert.deepEqual(lesson.languages, ['de', 'vi', 'en']);
   assert.ok(lesson.translation.vi && lesson.translation.en);
   assert.equal(lesson.patterns.length, 3);
