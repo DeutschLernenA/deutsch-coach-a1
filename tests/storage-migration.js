@@ -76,6 +76,7 @@ vm.runInNewContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context, 
 setTimeout(() => {
   const migrated = JSON.parse(storage.get('deutschCoachProgressV2:test-profile'));
   assert.equal(migrated.version, 8);
+  assert.equal(migrated.schemaVersion, 8);
   assert.deepEqual(migrated.phase2, { reading: null, writing: [] });
   assert.deepEqual(Array.from(migrated.completedLessonIds), ['A1-02', 'A1-06']);
   assert.equal(migrated.activeLessonId, 'A1-SUPP-01');
