@@ -242,6 +242,7 @@
     const record = {
       id: item.id,
       type: item.type || 'question',
+      topicTag: item.topicTag || item.type || 'general',
       prompt: item.prompt || item.title || 'Ôn tập',
       answer: item.answer || '',
       explanation: item.explanation || '',
@@ -259,7 +260,7 @@
 
   function addMistake(id, prompt, answer, explanation, type = 'question') {
     if (!state.mistakes.some((item) => item.id === id)) {
-      state.mistakes.push({ id, title: prompt, detail: explanation, at: Date.now() });
+      state.mistakes.push({ id, title: prompt, detail: explanation, topicTag: type || 'general', at: Date.now() });
     }
     addReview({ id, prompt, answer, explanation, type, step: 0, due: Date.now() + DAY });
     saveState();
@@ -851,7 +852,7 @@
         state.stats = { ...defaultState.stats, ...(imported.stats || {}) };
         state.completed = Array.isArray(imported.completed) ? imported.completed : [];
         state.mistakes = Array.isArray(imported.mistakes) ? imported.mistakes : [];
-        state.reviews = Array.isArray(imported.reviews) ? imported.reviews.map((item) => ({ ...item, prompt: item.prompt || item.title || 'Ôn tập', answer: item.answer || item.detail || '', explanation: item.explanation || item.detail || '', type: item.type || 'legacy', step: Number.isFinite(item.step) ? item.step : 0, due: Number.isFinite(item.due) ? item.due : Date.now() })) : [];
+        state.reviews = Array.isArray(imported.reviews) ? imported.reviews.map((item) => ({ ...item, topicTag: item.topicTag || item.type || 'legacy', prompt: item.prompt || item.title || 'Ôn tập', answer: item.answer || item.detail || '', explanation: item.explanation || item.detail || '', type: item.type || 'legacy', step: Number.isFinite(item.step) ? item.step : 0, due: Number.isFinite(item.due) ? item.due : Date.now() })) : [];
         state.lessonSession = imported.lessonSession ? { ...imported.lessonSession, step: migrateLessonStep(imported.lessonSession.step || 0, Number(imported.version || 4)), readingAnswers: imported.lessonSession.readingAnswers || {}, buildDrafts: imported.lessonSession.buildDrafts || {}, writingDrafts: imported.lessonSession.writingDrafts || (imported.lessonSession.writeDraft ? [imported.lessonSession.writeDraft] : []), writingChecked: imported.lessonSession.writingChecked || [] } : (Number.isInteger(imported.activeLesson) ? { lessonIndex: imported.activeLesson, step: migrateLessonStep(imported.activeStep || 0, Number(imported.version || 4)), answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: [] } : null);
         state.diagnosticSession = imported.diagnosticSession || null;
         state.studyDays = Array.isArray(imported.studyDays) ? imported.studyDays : [];
