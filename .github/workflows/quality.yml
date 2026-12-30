@@ -25,6 +25,7 @@ jobs:
           node --check phase2.js
           node --check data-safety.js
           node --check study-engine.js
+          node --check vocabulary-engine.js
           node --check anki.js
       - name: Run application quality suite
         run: node tests/quality.test.js
