@@ -5,7 +5,7 @@
   const DAY = 86_400_000;
   const $ = (id) => document.getElementById(id);
   const defaultState = {
-    version: 6,
+    version: 7,
     startedAt: null,
     placement: null,
     diag: null,
@@ -44,7 +44,9 @@
       if (!raw || typeof raw !== 'object') return structuredClone(defaultState);
       const migrated = { ...structuredClone(defaultState), ...raw };
       const oldVersion = Number(raw.version || 4);
-      migrated.version = 6;
+      migrated.version = 7;
+      migrated.completedLessonIds = Array.isArray(raw.completedLessonIds) ? raw.completedLessonIds : [];
+      migrated.activeLessonId = typeof raw.activeLessonId === 'string' ? raw.activeLessonId : null;
       migrated.stats = raw.stats && typeof raw.stats === 'object' ? { ...defaultState.stats, ...raw.stats } : { ...defaultState.stats };
       migrated.completed = Array.isArray(raw.completed) ? raw.completed : [];
       migrated.mistakes = Array.isArray(raw.mistakes) ? raw.mistakes : [];
@@ -97,7 +99,14 @@
 
   function saveState() {
     try {
-      state.version = 6;
+      state.version = 7;
+      state.completedLessonIds = [...new Set([...(state.completedLessonIds || []), ...state.completed.map((index) => lessons[index]?.id).filter(Boolean)])];
+      if (state.lessonSession) {
+        state.lessonSession.lessonId = state.lessonSession.lessonId || lessons[state.lessonSession.lessonIndex]?.id || null;
+        state.activeLessonId = state.lessonSession.lessonId;
+      } else {
+        state.activeLessonId = null;
+      }
       if (state.lessonSession) {
         state.activeLesson = state.lessonSession.lessonIndex;
         state.activeStep = state.lessonSession.step;
@@ -413,8 +422,10 @@
   function startLesson(index) {
     if (!Number.isInteger(index) || index < 0 || index >= lessons.length) return;
     if (!state.lessonSession || state.lessonSession.lessonIndex !== index) {
-      state.lessonSession = { lessonIndex: index, step: 0, answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: [] };
+      state.lessonSession = { lessonId: lessons[index].id, lessonIndex: index, step: 0, answers: {}, order: {}, readingAnswers: {}, buildDrafts: {}, writingDrafts: [], writingChecked: [] };
     }
+    state.lessonSession.lessonId = lessons[index].id;
+    state.activeLessonId = lessons[index].id;
     state.activeLesson = index;
     state.activeStep = state.lessonSession.step;
     saveState();
@@ -581,6 +592,7 @@
     const firstCompletion = !state.completed.includes(lessonIndex);
     if (firstCompletion) state.completed.push(lessonIndex);
     state.lessonProgress[lessonIndex] = true;
+    state.completedLessonIds = [...new Set([...(state.completedLessonIds || []), lessons[lessonIndex]?.id].filter(Boolean))];
     if (firstCompletion) addLessonVocabularyReviews(lessonIndex);
     markStudyDay();
     state.activeLesson = null;
@@ -766,16 +778,56 @@
     });
   }
 
+  function normalizeLesson(raw) {
+    if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string') throw new Error('Lesson thiếu id hợp lệ.');
+    if (raw.schemaVersion !== 2) return raw; // Legacy v1 lesson adapter: existing tuples remain unchanged.
+    const tr = raw.translation || {};
+    return {
+      ...raw,
+      goal: raw.goal || tr.vi || '',
+      patterns: (raw.patterns || []).map((p) => [p.de, p.vi, p.explanation?.vi || '', p.explanation?.en || '']),
+      words: (raw.vocabulary || []).map((v) => [v.article || v.pos || '', v.word || '', v.plural || '', v.translation?.vi || '', v.translation?.en || '', v.emoji || '']),
+      dialogue: (raw.dialogue || []).map((d) => ({speaker:d.speaker || '', de:d.de || '', vi:d.vi || '', en:d.en || ''})),
+      reading: raw.reading ? {...raw.reading, translation: typeof raw.reading.translation === 'string' ? raw.reading.translation : (raw.reading.translation?.vi || ''), questions: (raw.reading.questions || []).map((q) => Array.isArray(q) ? q : [q.prompt, q.options, q.answerIndex, q.explanation?.vi || ''])} : null,
+      quiz: (raw.quiz || []).map((q) => Array.isArray(q) ? q : [q.prompt, q.options, q.answerIndex, q.explanation?.vi || '', q.category || 'grammar']),
+      build: (raw.build || []).map((b) => Array.isArray(b) ? b : b),
+      writing: (raw.writing || []).map((w) => ({...w, prompt:w.prompt, model:w.model, accepted:w.accepted || [w.model], focus:w.focus || w.explanation?.vi || ''}))
+    };
+  }
+
+  function reconcileStableLessonIds() {
+    const byId = new Map(lessons.map((lesson, index) => [lesson.id, index]));
+    if (!Array.isArray(state.completedLessonIds) || !state.completedLessonIds.length) {
+      state.completedLessonIds = [...new Set((state.completed || []).map((index) => lessons[index]?.id).filter(Boolean))];
+    }
+    state.completed = [...new Set([...(state.completed || []), ...state.completedLessonIds.map((id) => byId.get(id)).filter(Number.isInteger)])];
+    if (state.lessonSession) {
+      const savedId = state.lessonSession.lessonId || state.activeLessonId;
+      const resolved = savedId ? byId.get(savedId) : state.lessonSession.lessonIndex;
+      if (Number.isInteger(resolved) && resolved >= 0 && resolved < lessons.length) {
+        state.lessonSession.lessonIndex = resolved;
+        state.lessonSession.lessonId = lessons[resolved].id;
+        state.activeLesson = resolved;
+        state.activeLessonId = lessons[resolved].id;
+      }
+    }
+    saveState();
+  }
+
   async function init() {
     const load = (file) => fetch(file).then((response) => { if (!response.ok) throw new Error(file); return response.json(); });
-    const files = await Promise.all([
+    const [diag, legacy, plan, explanationData, course, manifest] = await Promise.all([
       load('data/diagnostic.json'), load('data/lessons-a1.json'), load('data/roadmap.json'),
-      load('data/explanations.json'), load('data/lessons-expanded-batch1.json'),
-      load('data/curriculum-a1-c1.json'), load('data/content-manifest.json')
+      load('data/explanations.json'), load('data/curriculum-a1-c1.json'), load('data/content-manifest.json')
     ]);
-    diagnostic = files[0];
-    lessons = [...files[1], ...files[4]];
-    roadmap = files[2]; explanations = files[3]; curriculum = files[5]; contentManifest = files[6];
+    diagnostic = diag; roadmap = plan; explanations = explanationData; curriculum = course; contentManifest = manifest;
+    const batches = Array.isArray(manifest.lessonBatches) && manifest.lessonBatches.length
+      ? manifest.lessonBatches : ['data/lessons-expanded-batch1.json'];
+    const batchData = await Promise.all(batches.map(load));
+    lessons = [...legacy, ...batchData.flat()].map(normalizeLesson);
+    const ids = lessons.map((lesson) => lesson.id);
+    if (new Set(ids).size !== ids.length) throw new Error('Trùng lesson id giữa các batch dữ liệu.');
+    reconcileStableLessonIds();
     const totalQuiz = lessons.reduce((sum, lesson) => sum + (lesson.quiz || []).length, 0);
     const availableExplanations = Object.keys(explanations).length;
     if (!diagnostic.length || !lessons.length || availableExplanations < totalQuiz) {

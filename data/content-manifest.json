@@ -1,5 +1,5 @@
 {
-  "batch": "1",
+  "batch": "2",
   "completeLessonIds": [
     "A1-08",
     "A1-09",
@@ -18,30 +18,57 @@
     "B2-03",
     "C1-01",
     "C1-02",
-    "C1-03"
+    "C1-03",
+    "A1-17",
+    "A2-04",
+    "A2-05",
+    "A2-06",
+    "A2-07",
+    "A2-08",
+    "A2-09",
+    "A2-10",
+    "B1-04",
+    "B1-05",
+    "B1-06",
+    "B1-07",
+    "B1-08",
+    "B1-09",
+    "B1-10",
+    "B2-04",
+    "B2-05",
+    "B2-06",
+    "B2-07",
+    "B2-08",
+    "B2-09",
+    "B2-10",
+    "C1-04",
+    "C1-05",
+    "C1-06",
+    "C1-07",
+    "C1-08"
   ],
   "legacyA1LessonCount": 13,
-  "newFullLessonCount": 18,
+  "newFullLessonCount": 45,
   "levels": {
     "A1": {
       "topicCount": 18,
-      "fullTopics": 17
+      "fullTopics": 18
     },
     "A2": {
       "topicCount": 10,
-      "fullTopics": 3
+      "fullTopics": 10
     },
     "B1": {
       "topicCount": 10,
-      "fullTopics": 3
+      "fullTopics": 10
     },
     "B2": {
       "topicCount": 10,
-      "fullTopics": 3
+      "fullTopics": 10
     },
     "C1": {
       "topicCount": 8,
-      "fullTopics": 3
+      "fullTopics": 8
     }
   },
   "learningDesign": [
@@ -53,5 +80,28 @@
     "3 sentence-order tasks",
     "3 writing prompts",
     "lesson summary"
-  ]
+  ],
+  "schemaVersion": 2,
+  "languages": [
+    "de",
+    "vi",
+    "en"
+  ],
+  "lessonBatches": [
+    "data/lessons-expanded-batch1.json",
+    "data/lessons-expanded-batch2.json"
+  ],
+  "lessonSchema": "data/schema/lesson-v2.schema.json",
+  "storageSchemaVersion": 7,
+  "stableLessonIdentity": {
+    "field": "id",
+    "appendOnlyLegacyOrder": true,
+    "compatibility": "completed numeric indices are retained as a compatibility projection; stable ids are authoritative for new migrations."
+  },
+  "contentIdPolicy": {
+    "scope": "global-catalogue",
+    "format": "CEFR-topic-sequence",
+    "uniqueness": "all lesson ids must be unique across legacy lessons and every manifest batch; CI and runtime both reject duplicates",
+    "userIsolation": "progress is stored per browser profile; lesson ids identify shared curriculum records, not users"
+  }
 }

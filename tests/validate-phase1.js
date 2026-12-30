@@ -16,6 +16,8 @@ const roadmap = json('data/roadmap.json');
 const explanations = json('data/explanations.json');
 const curriculum = json('data/curriculum-a1-c1.json');
 const manifest = json('data/content-manifest.json');
+const lessonSchema = json('data/schema/lesson-v2.schema.json');
+const batch2 = json('data/lessons-expanded-batch2.json');
 
 assert.match(js, /const STORAGE_KEY = 'deutschCoach90'/);
 assert.match(html, /href="styles\.css"/);
@@ -28,11 +30,52 @@ assert.equal(expanded.length, 18);
 assert.equal(roadmap.length, 7);
 assert.equal(Object.keys(curriculum.levels).join(','), 'A1,A2,B1,B2,C1');
 assert.deepEqual(Object.fromEntries(Object.entries(curriculum.levels).map(([k,v])=>[k,v.bai.length])), {A1:18,A2:10,B1:10,B2:10,C1:8});
-assert.equal(manifest.completeLessonIds.length, 18);
+assert.equal(manifest.completeLessonIds.length, 45);
+assert.equal(manifest.schemaVersion, 2);
+assert.deepEqual(manifest.lessonBatches, ['data/lessons-expanded-batch1.json', 'data/lessons-expanded-batch2.json']);
+assert.equal(batch2.length, 27);
+const catalogueIds = [...legacy, ...expanded, ...batch2].map((lesson) => lesson.id);
+assert.equal(catalogueIds.length, 58);
+assert.equal(new Set(catalogueIds).size, catalogueIds.length, 'Lesson IDs must be globally unique across all batches.');
+assert.equal(manifest.completeLessonIds.length, 45);
+assert.equal(new Set(manifest.completeLessonIds).size, manifest.completeLessonIds.length);
+assert.deepEqual(manifest.contentIdPolicy.scope, 'global-catalogue');
+batch2.forEach((lesson, lessonOffset) => {
+  assert.equal(lesson.schemaVersion, 2);
+  assert.match(lesson.id, /^(A1|A2|B1|B2|C1)-\d{2}$/);
+  assert.deepEqual(lesson.languages, ['de', 'vi', 'en']);
+  assert.ok(lesson.translation.vi && lesson.translation.en);
+  assert.equal(lesson.patterns.length, 3);
+  lesson.patterns.forEach((pattern) => {
+    assert.ok(pattern.de && pattern.vi && pattern.en);
+    assert.ok(pattern.explanation?.vi && pattern.explanation?.en);
+  });
+  assert.equal(lesson.vocabulary.length, 10);
+  lesson.vocabulary.forEach((word) => { assert.ok(word.word && word.translation?.vi && word.translation?.en); if (word.article) assert.ok(word.plural, `${lesson.id}: noun ${word.word} needs plural form`); });
+  assert.ok(lesson.dialogue.length >= 4);
+  lesson.dialogue.forEach((line) => assert.ok(line.de && line.vi && line.en));
+  assert.ok(lesson.reading?.text && lesson.reading.translation?.vi && lesson.reading.translation?.en);
+  assert.ok(lesson.reading.questions?.length >= 1);
+  lesson.reading.questions.forEach((q) => assert.ok(q.prompt && q.options?.length >= 2 && Number.isInteger(q.answerIndex) && q.answerIndex < q.options.length));
+  assert.equal(lesson.quiz.length, 10);
+  lesson.quiz.forEach((question, questionIndex) => {
+    assert.ok(question.prompt && question.options.length >= 2);
+    assert.ok(Number.isInteger(question.answerIndex) && question.answerIndex >= 0 && question.answerIndex < question.options.length);
+    assert.ok(question.explanation?.vi && question.explanation?.en);
+    const explanation = explanations[`lesson${31 + lessonOffset}q${questionIndex}`];
+    assert.ok(explanation?.simple && explanation?.example && explanation?.vi && explanation?.en);
+  });
+  assert.equal(lesson.build.length, 3);
+  assert.equal(lesson.writing.length, 3);
+});
+assert.deepEqual(manifest.languages, ['de','vi','en']);
+assert.ok(manifest.lessonBatches.includes('data/lessons-expanded-batch1.json'));
+assert.equal(lessonSchema.properties.schemaVersion.const, 2);
+assert.deepEqual(lessonSchema.properties.languages.items.enum, ['de','vi','en']);
 
 const quizTotal = lessons.reduce((total, lesson) => total + lesson.quiz.length, 0);
 assert.equal(quizTotal, 310);
-assert.equal(Object.keys(explanations).length, quizTotal);
+assert.ok(Object.keys(explanations).length >= quizTotal);
 lessons.forEach((lesson, lessonIndex) => {
   assert.ok(lesson.patterns.length >= 2, `${lesson.id} needs sentence patterns`);
   assert.ok(lesson.words.length >= 10 && lesson.words.length <= 12, `${lesson.id} needs 10–12 vocabulary items`);
@@ -51,7 +94,7 @@ lessons.forEach((lesson, lessonIndex) => {
   });
 });
 for (const [level, data] of Object.entries(curriculum.levels)) {
-  const complete = data.bai.filter((topic) => lessons.some((lesson) => lesson.id === topic[0]));
+  const complete = data.bai.filter((topic) => [...lessons, ...batch2].some((lesson) => lesson.id === topic[0]));
   assert.equal(complete.length, manifest.levels[level].fullTopics, `${level} module count mismatch`);
 }
 for (const q of diagnostic) {
@@ -62,7 +105,10 @@ assert.equal(diagnostic.filter(q => q[4] === 'listening' && q[5]).length, 2);
 assert.equal(legacy[10].words.filter((word) => word[1] === 'Bahnhof').length, 1);
 assert.doesNotMatch(JSON.stringify(lessons), /sở hữu cách giống cái/);
 assert.doesNotMatch(JSON.stringify(lessons), /"—"/);
-assert.match(js, /version: 6/);
+assert.match(js, /version: 7/);
+assert.match(js, /lessonBatches/);
+assert.match(js, /normalizeLesson/);
+assert.match(js, /reconcileStableLessonIds/);
 assert.match(js, /migrateLessonStep/);
 assert.match(js, /const intervals = \[1, 3, 7, 14\]/);
 assert.match(js, /item\.due = Date\.now\(\) \+ DAY/);
@@ -86,4 +132,4 @@ assert.ok(contrast('#526177', '#ffffff') >= 4.5);
 assert.ok(contrast('#145c3c', '#e2f5eb') >= 4.5);
 assert.ok(contrast('#8f2020', '#fde8e7') >= 4.5);
 assert.ok(contrast('#76500b', '#fff6df') >= 4.5);
-console.log(`PASS: content validation (${lessons.length} lessons, ${quizTotal} quiz items, ${diagnostic.length} placement questions, ${Object.keys(explanations).length} bilingual explanations, 56 curriculum topics).`);
+console.log(`PASS: content validation (${catalogueIds.length} lessons, ${lessons.reduce((n, l) => n + l.quiz.length, 0) + batch2.reduce((n, l) => n + l.quiz.length, 0)} quiz items, ${diagnostic.length} placement questions, ${Object.keys(explanations).length} explanation records, 56 curriculum topics).`);

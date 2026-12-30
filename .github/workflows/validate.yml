@@ -1,0 +1,25 @@
+name: Validate Deutsch Coach content
+
+on:
+  push:
+    branches: ["phase1/**"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Syntax check
+        run: node --check app.js
+      - name: Validate curriculum and content
+        run: node tests/validate-phase1.js
+      - name: Validate localStorage migration
+        run: node tests/storage-migration.js
