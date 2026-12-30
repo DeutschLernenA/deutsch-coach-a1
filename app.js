@@ -43,6 +43,8 @@
   let contentManifest = null;
   let page = 'home';
   const revealedReviews = new Set();
+  let reviewTopicFilter = null;
+  const reviewAnswerOrders = new Map();
 
   function migrateLessonStep(step, oldVersion) {
     if (oldVersion >= 6) return Math.max(0, Math.min(5, step));
@@ -445,7 +447,7 @@
         prompt: question[0],
         answer: question[1][question[2]],
         explanation: question[3],
-        type: 'question', step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now()
+        type: 'question', topicTag: String(question[4] || 'grammar').toLowerCase().replace(/[^a-z0-9_-]+/g, '-'), step: 0, due: answer === question[2] ? Date.now() + 3 * DAY : Date.now()
       });
     });
     const pct = score / diagnostic.length;
@@ -694,6 +696,7 @@
       addReview({
         id: `vocab-${lessonIndex}-${wordIndex}`,
         type: 'vocabulary',
+        topicTag: 'Wortschatz',
         prompt: `Dịch sang tiếng Đức: ${word[3]}`,
         answer: german,
         plural: isNoun && word[2] ? `Số nhiều: ${word[2]}` : '',
@@ -721,43 +724,39 @@
   }
 
   function renderReviews() {
-    const due = state.reviews.filter((item) => item.due <= Date.now()).sort((a, b) => a.due - b.due);
-    $('reviewSummary').textContent = `${due.length} mục đến hạn · ${state.reviews.filter((item) => item.type === 'vocabulary').length} thẻ từ vựng đang theo dõi. Hãy tự trả lời trước khi mở đáp án.`;
-    if (!due.length) {
-      $('reviewItems').innerHTML = '<div class="notice">Hiện không có mục ôn đến hạn. Từ vựng mới sẽ xuất hiện sau một ngày; lỗi sai cũng được lên lịch ôn lại.</div>';
-      return;
-    }
-    $('reviewItems').innerHTML = due.map((item) => {
-      const revealed = revealedReviews.has(item.id);
-      return `<div class="wordcard review-card" data-review-card="${esc(item.id)}"><div class="pill">${item.type === 'vocabulary' ? 'Từ vựng' : item.type === 'writing' ? 'Viết câu' : 'Câu hỏi'}</div><h3>${esc(item.prompt || item.title)}</h3><button class="btn" data-reveal-review="${esc(item.id)}" ${revealed ? 'disabled' : ''}>${revealed ? 'Đã mở đáp án' : 'Hiện đáp án'}</button><div class="answer-block" ${revealed ? '' : 'hidden'}><p><b>${esc(item.answer || item.detail || 'Xem lại ghi chú lỗi cũ.')}</b></p>${item.plural ? `<p class="small">${esc(item.plural)}</p>` : ''}${item.explanation ? `<p class="small muted">${esc(item.explanation)}</p>` : ''}<div class="review-actions"><button class="btn primary" data-review-result="remember" data-review-id="${esc(item.id)}">Tôi nhớ</button><button class="btn" data-review-result="forgot" data-review-id="${esc(item.id)}">Chưa nhớ</button></div></div></div>`;
-    }).join('');
-
-    $('reviewItems').querySelectorAll('.review-card').forEach((card) => { const item = state.reviews.find((review) => review.id === card.dataset.reviewCard); if (!item) return; const copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn'; copy.textContent = 'Sao chép câu hỏi để hỏi AI'; copy.onclick = async () => { const text = 'Giải thích câu hỏi tiếng Đức bằng tiếng Việt, nêu quy tắc và một ví dụ đúng khác.\\nCâu hỏi: ' + item.prompt + '\\nĐáp án tham khảo: ' + item.answer + '\\nGiải thích: ' + item.explanation; try { await navigator.clipboard.writeText(text); copy.textContent = 'Đã sao chép'; } catch { copy.textContent = 'Không thể sao chép'; } }; card.insertBefore(copy, card.children[2] || null); });
-    $('reviewItems').querySelectorAll('[data-reveal-review]').forEach((button) => {
-      button.onclick = () => {
-        revealedReviews.add(button.dataset.revealReview);
-        renderReviews();
-      };
+    const allDue = state.reviews.filter(item => item.due <= Date.now()).sort((a,b)=>a.due-b.due);
+    const due = reviewTopicFilter ? allDue.filter(item => String(item.topicTag || item.type || 'general').toLowerCase() === reviewTopicFilter.toLowerCase()) : allDue;
+    const tags = [...new Set(state.reviews.map(item => String(item.topicTag || item.type || 'general')))].sort();
+    $('reviewSummary').textContent = due.length + ' mục đến hạn' + (reviewTopicFilter ? ' · đang lọc: '+reviewTopicFilter : '') + ' · ' + state.reviews.filter(item=>item.type==='vocabulary').length + ' thẻ từ vựng đang theo dõi.';
+    $('reviewItems').innerHTML = (tags.length ? '<div class="actions">'+tags.map(tag=>'<button class="btn small" data-review-filter="'+esc(tag)+'">'+esc(tag)+'</button>').join('')+'</div>' : '') +
+      (reviewTopicFilter ? '<button class="btn" id="reviewClearFilter">Bỏ lọc</button>' : '') +
+      (!due.length ? '<div class="notice">'+(reviewTopicFilter?'Nhóm này hiện không có mục đến hạn. Hãy bỏ lọc để xem toàn bộ hàng đợi.':'Hiện không có mục ôn đến hạn.')+'</div>' :
+      due.map(item=>{
+        const pool=[...new Set(state.reviews.filter(r=>r.id!==item.id&&r.answer&&r.type===item.type).map(r=>r.answer))].slice(0,3);
+        const choices=[item.answer||item.detail||'Xem lại ghi chú lỗi cũ.',...pool];
+        let order=reviewAnswerOrders.get(item.id); if(!order||order.length!==choices.length){order=shuffleIndices(choices.length);reviewAnswerOrders.set(item.id,order);}
+        return '<div class="wordcard review-card" data-review-card="'+esc(item.id)+'"><div class="pill">'+esc(item.topicTag||item.type||'Ôn tập')+'</div><h3>'+esc(item.prompt||item.title)+'</h3>'+
+        (choices.length>1?'<div class="review-options">'+order.map((n,i)=>'<button class="option" data-review-choice="'+n+'" data-review-id="'+esc(item.id)+'">'+(i+1)+'. '+esc(choices[n])+'</button>').join('')+'</div>':'')+
+        '<button class="btn" data-reveal-review="'+esc(item.id)+'">Hiện đáp án</button><div class="answer-block" hidden><p><b>'+esc(choices[0])+'</b></p><p class="small">'+esc(item.explanation||'')+'</p><div class="review-actions"><button class="btn primary" data-review-result="remember" data-review-id="'+esc(item.id)+'">Tôi nhớ</button><button class="btn" data-review-result="forgot" data-review-id="'+esc(item.id)+'">Chưa nhớ</button></div></div></div>';
+      }).join(''));
+    $('reviewItems').querySelectorAll('[data-review-filter]').forEach(b=>b.onclick=()=>{reviewTopicFilter=b.dataset.reviewFilter;revealedReviews.clear();renderReviews();});
+    if($('reviewClearFilter'))$('reviewClearFilter').onclick=()=>{reviewTopicFilter=null;renderReviews();};
+    $('reviewItems').querySelectorAll('[data-review-choice]').forEach(b=>b.onclick=()=>{
+      const item=state.reviews.find(r=>r.id===b.dataset.reviewId),card=b.closest('.review-card');
+      const correct=Number(b.dataset.reviewChoice)===0;
+      card.querySelectorAll('[data-review-choice]').forEach(x=>x.disabled=true);
+      b.classList.add(correct?'correct':'wrong');
+      const note=document.createElement('p');note.className='notice small';note.textContent=correct?'Chính xác.':'Chưa đúng. Đáp án chuẩn: '+(item.answer||item.detail||'');card.append(note);
     });
-    $('reviewItems').querySelectorAll('[data-review-result]').forEach((button) => {
-      button.onclick = () => {
-        const item = state.reviews.find((review) => review.id === button.dataset.reviewId);
-        if (!item) return;
-        if (button.dataset.reviewResult === 'remember') {
-          item.step = Math.min(3, (Number.isFinite(item.step) ? item.step : 0) + 1);
-          const intervals = [1, 3, 7, 14];
-          item.due = Date.now() + intervals[item.step] * DAY;
-        } else {
-          item.step = 0;
-          item.due = Date.now() + DAY;
-        }
-        revealedReviews.delete(item.id);
-        saveState();
-        renderReviews();
-        renderHome();
-      };
+    $('reviewItems').querySelectorAll('[data-reveal-review]').forEach(b=>b.onclick=()=>{const box=b.nextElementSibling;box.hidden=false;b.disabled=true;b.textContent='Đã mở đáp án';});
+    $('reviewItems').querySelectorAll('[data-review-result]').forEach(b=>b.onclick=()=>{
+      const item=state.reviews.find(r=>r.id===b.dataset.reviewId);if(!item)return;
+      if(b.dataset.reviewResult==='remember'){item.step=Math.min(3,(Number(item.step)||0)+1);item.due=Date.now()+[1,3,7,14][item.step]*DAY;}
+      else{item.step=0;item.due=Date.now()+DAY;}
+      revealedReviews.delete(item.id);reviewAnswerOrders.delete(item.id);saveState();renderReviews();renderHome();
     });
   }
+  window.setReviewTopicFilter = tag => { reviewTopicFilter=tag||null; setPage('review'); };
 
   function exportData() {
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
