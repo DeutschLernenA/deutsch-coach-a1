@@ -287,7 +287,7 @@
     const saveButton = $('saveProfile');
     if (saveButton) saveButton.classList.toggle('hide', Boolean(learnerProfile.name));
     if (identity) identity.textContent = learnerProfile.name ? `Hồ sơ cục bộ · ${profiles.length} hồ sơ trên thiết bị` : 'Tên hồ sơ chỉ lưu trên thiết bị này.';
-    const diagnosticTab = document.querySelector('[data-page="diagnostic"]');
+    const diagnosticTab = document.querySelectorAll('[data-page="diagnostic"]')[0];
     if ($('startDiag')) $('startDiag').classList.toggle('hide', Boolean(placement));
     if (diagnosticTab) diagnosticTab.classList.toggle('hide', Boolean(placement));
     const studyCount = (state.studyDays || []).length;
