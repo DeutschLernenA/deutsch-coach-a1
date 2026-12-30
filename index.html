@@ -1,46 +1,27 @@
-Deutsch Coach – Gia sư tiếng Đức
-🇩🇪 Deutsch Coach
-Gia sư tiếng Đức cá nhân · A0 → C1 theo lộ trình CEFR
-☾Xuất dữ liệu
-Tổng quan học tậpChưa kiểm tra đầu vào
-0/90Ngày học
-0Bài hoàn thành
-0Mục cần ôn
-Làm bài kiểm tra đầu vào để hệ thống xây dựng lộ trình.
-🏠 Tổng quan🧭 Kiểm tra đầu vào🗺️ Lộ trình A1–C1🔁 Ôn tập💾 Dữ liệu
-Chào mừng bạn quay lại!
-Bạn đã học Duolingo hơn một tháng và đến Unit 9. Đây là tín hiệu để kiểm tra lại kiến thức thực tế, không phải căn cứ đủ để gán trình độ A1.
-Bài kiểm tra đầu vào gồm 36 câu, khoảng 15–25 phút. Có phần từ vựng, ngữ pháp, đọc hiểu và vận dụng. Không giới hạn thời gian hay số lần làm lại.
-Bắt đầu kiểm tra đầu vào →
-Bài tiếp theo được đề xuất
-Chờ đánh giá
-Hoàn thành bài kiểm tra để hệ thống chọn điểm bắt đầu phù hợp.
-Vào bài học →
-Nguyên tắc học của hệ thống
-Dạy mẫu câu và từ vựng trước khi kiểm tra.
-Ưu tiên hiểu cấu trúc, nhớ từ trong ngữ cảnh và tự tạo câu.
-Sai không bị trừ điểm; lỗi sai trở thành nội dung ôn tập.
-Hệ thống tự chọn bài kế tiếp theo kết quả và lịch ôn.
-Mục tiêu 90 ngày là kế hoạch học tập, không phải cam kết chắc chắn đạt A1.
-Kiểm tra đầu vào
-36 câu
-Chọn đáp án bằng nút hoặc phím 1–4. Mỗi câu đều có giải thích. Câu chưa học cũng không bị phạt.
-← Câu trướcTiếp theo →
-Lộ trình tiếng Đức A1–C1
-Khung học tham chiếu CEFR từ A1 đến C1. Nội dung là chương trình biên soạn riêng; không phải giáo trình hay đề thi chính thức của Goethe-Institut, Đại học Hà Nội hoặc nhà xuất bản.
-Danh sách tất cả bài học
-Bạn có thể mở tự do bất kỳ bài nào trong giai đoạn này.
-← Tổng quanBài học
-← TrướcTiếp theo →
-Ôn tập ngắt quãng
-Lỗi sai được lên lịch ôn sau 1, 3, 7 và 14 ngày. Ôn lại giúp chuyển kiến thức sang trí nhớ dài hạn.
-Làm mới danh sách ôn đến hạn
-Dữ liệu & cài đặt
-Dữ liệu lưu cục bộ trên trình duyệt bằng localStorage. Không cần tài khoản, máy chủ hay kết nối mạng để học.
-Xuất JSONNhập JSON
-Lưu ý: xóa dữ liệu trình duyệt hoặc dùng thiết bị khác có thể làm mất tiến độ nếu bạn chưa xuất bản sao lưu.
-Xóa toàn bộ tiến độ
-💬 Hỏi gia sư / Sao chép câu hỏi
-Bản độc lập này không gọi AI bên ngoài. Bộ giải thích, chấm bài và nội dung học chạy trực tiếp trong trình duyệt. Bạn có thể sao chép câu hỏi để gửi chatbot khi cần câu trả lời mở rộng.
-Giải thích ngoại tuyếnSao chép câu hỏi
-Deutsch Coach · Offline-first · Không tim, không giới hạn lượt · Lưu trên thiết bị
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#182b45">
+<title>Deutsch Coach – Gia sư tiếng Đức</title>
+<link rel="stylesheet" href="styles.css">
+<meta name="description" content="Deutsch Coach – ứng dụng tự học tiếng Đức A1–C1 bằng tiếng Việt, có hỗ trợ giải thích Đức–Việt–Anh.">
+</head>
+<body><main class="wrap" id="app">
+<header class="top"><div><div class="brand">🇩🇪 Deutsch Coach</div><div class="sub">Gia sư tiếng Đức cá nhân · A0 → C1 theo lộ trình CEFR</div></div><div class="actions"><button class="btn" id="themeBtn" aria-label="Đổi giao diện">☾</button><button class="btn" id="exportBtn">Xuất dữ liệu</button></div></header>
+<section class="card"><div class="row"><b>Tổng quan học tập</b><span class="pill" id="levelPill">Chưa kiểm tra đầu vào</span></div><div class="grid mt-12"><div class="stat"><b id="dayStat">0/90</b><span class="small muted">Ngày học</span></div><div class="stat"><b id="lessonStat">0</b><span class="small muted">Bài hoàn thành</span></div><div class="stat"><b id="reviewStat">0</b><span class="small muted">Mục cần ôn</span></div></div><div class="progress mt-13"><i id="mainProgress"></i></div><div class="small muted mt-6" id="progressText">Làm bài kiểm tra đầu vào để hệ thống xây dựng lộ trình.</div></section>
+<nav class="tabs" id="tabs"><button class="tab active" data-page="home">🏠 Tổng quan</button><button class="tab" data-page="diagnostic">🧭 Kiểm tra đầu vào</button><button class="tab" data-page="plan">🗺️ Lộ trình A1–C1</button><button class="tab" data-page="review">🔁 Ôn tập</button><button class="tab" data-page="data">💾 Dữ liệu</button></nav>
+<section id="homePage">
+<div class="card" id="welcome"><h2>Chào mừng bạn quay lại!</h2><p>Bạn đã học Duolingo hơn một tháng và đến Unit 9. Đây là tín hiệu để kiểm tra lại kiến thức thực tế, không phải căn cứ đủ để gán trình độ A1.</p><div class="notice small">Bài kiểm tra đầu vào gồm 36 câu, khoảng 15–25 phút. Có phần từ vựng, ngữ pháp, đọc hiểu và vận dụng. Không giới hạn thời gian hay số lần làm lại.</div><button class="btn primary" id="startDiag">Bắt đầu kiểm tra đầu vào →</button></div>
+<div class="card"><div class="row"><h3 class="m-0">Bài tiếp theo được đề xuất</h3><span class="pill" id="nextTag">Chờ đánh giá</span></div><div id="nextLesson" class="muted my-9">Hoàn thành bài kiểm tra để hệ thống chọn điểm bắt đầu phù hợp.</div><button class="btn primary" id="startNext" disabled>Vào bài học →</button></div>
+<div class="card"><h3 class="mt-0">Nguyên tắc học của hệ thống</h3><ul><li>Dạy mẫu câu và từ vựng trước khi kiểm tra.</li><li>Ưu tiên hiểu cấu trúc, nhớ từ trong ngữ cảnh và tự tạo câu.</li><li>Sai không bị trừ điểm; lỗi sai trở thành nội dung ôn tập.</li><li>Hệ thống tự chọn bài kế tiếp theo kết quả và lịch ôn.</li><li>Mục tiêu 90 ngày là kế hoạch học tập, không phải cam kết chắc chắn đạt A1.</li></ul></div>
+</section>
+<section id="diagnosticPage" class="hide"><div class="card"><div class="row"><h2 class="m-0">Kiểm tra đầu vào</h2><span class="pill" id="diagCounter">36 câu</span></div><p class="muted">Chọn đáp án bằng nút hoặc phím 1–4. Mỗi câu đều có giải thích. Câu chưa học cũng không bị phạt.</p><div class="progress"><i id="diagProgress"></i></div><div id="diagArea"></div><div class="actions mt-12"><button class="btn" id="diagBack">← Câu trước</button><button class="btn primary" id="diagNext">Tiếp theo →</button></div></div></section>
+<section id="planPage" class="hide"><div class="card"><h2 class="mt-0">Lộ trình tiếng Đức A1–C1</h2><p class="muted">Khung học tham chiếu CEFR từ A1 đến C1. Nội dung là chương trình biên soạn riêng; không phải giáo trình hay đề thi chính thức của Goethe-Institut, Đại học Hà Nội hoặc nhà xuất bản.</p><div id="planSummary"></div><div id="weeks"></div><div class="lesson-catalog"><h3>Danh sách tất cả bài học</h3><p class="small muted">Bạn có thể mở tự do bất kỳ bài nào trong giai đoạn này.</p><div id="lessonCatalog"></div></div></div></section>
+<section id="lessonPage" class="hide"><div class="card"><div class="row"><button class="btn" id="backHome">← Tổng quan</button><span class="pill" id="lessonStage">Bài học</span></div><h2 class="lesson-title" id="lessonName"></h2><p class="muted" id="lessonContext"></p><div class="progress"><i id="lessonProgress"></i></div><div id="lessonContent"></div><div class="row mt-16"><button class="btn" id="lessonPrev">← Trước</button><button class="btn primary" id="lessonNext">Tiếp theo →</button></div></div></section>
+<section id="reviewPage" class="hide"><div class="card"><h2 class="mt-0">Ôn tập ngắt quãng</h2><p class="muted">Lỗi sai được lên lịch ôn sau 1, 3, 7 và 14 ngày. Ôn lại giúp chuyển kiến thức sang trí nhớ dài hạn.</p><div id="reviewSummary" class="notice small" aria-live="polite"></div><div id="reviewItems"></div><button class="btn primary" id="reviewStart">Làm mới danh sách ôn đến hạn</button></div></section>
+<section id="dataPage" class="hide"><div class="card"><h2 class="mt-0">Dữ liệu & cài đặt</h2><p>Dữ liệu lưu cục bộ trên trình duyệt bằng localStorage. Không cần tài khoản, máy chủ hay kết nối mạng để học.</p><div class="actions"><button class="btn primary" id="exportBtn2">Xuất JSON</button><button class="btn" id="importBtn">Nhập JSON</button><input type="file" id="importFile" accept=".json,application/json" class="hide"></div><hr class="rule-separator"><div class="notice small">Lưu ý: xóa dữ liệu trình duyệt hoặc dùng thiết bị khác có thể làm mất tiến độ nếu bạn chưa xuất bản sao lưu.</div><button class="btn danger mt-13" id="resetBtn">Xóa toàn bộ tiến độ</button></div></section>
+<div class="card"><b>💬 Hỏi gia sư / Sao chép câu hỏi</b><p class="small muted">Bản độc lập này không gọi AI bên ngoài. Bộ giải thích, chấm bài và nội dung học chạy trực tiếp trong trình duyệt. Bạn có thể sao chép câu hỏi để gửi chatbot khi cần câu trả lời mở rộng.</p><textarea id="askInput" class="input" rows="2" placeholder="Ví dụ: Vì sao nói Ich komme aus Vietnam?"></textarea><div class="actions mt-8"><button class="btn" id="askExplain">Giải thích ngoại tuyến</button><button class="btn" id="copyQuestion">Sao chép câu hỏi</button></div><div id="askOutput" class="small"></div></div>
+<div class="footer">Deutsch Coach · Offline-first · Không tim, không giới hạn lượt · Lưu trên thiết bị</div>
+</main>
+<script src="app.js" defer></script></body></html>
