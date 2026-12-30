@@ -199,7 +199,7 @@
       const multiplier = rating === 'easy' ? 1.5 : 1;
       next.dueAt = now + Math.round(REVIEW_DAYS[intervalIndex] * multiplier * DAY);
       next.step = Math.min(REVIEW_DAYS.length - 1, next.step + advance);
-      next.status = next.streak >= 2 ? 'known' : 'learning';
+      next.status = next.streak >= 2 && (Number(before.dueAt) || 0) <= now ? 'known' : 'learning';
     }
     return next;
   }
