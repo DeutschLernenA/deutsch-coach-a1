@@ -154,3 +154,8 @@ assert.match(js, /không bắt buộc đi tuần tự từ bài chào hỏi/);
 assert.match(js, /domainTopics/);
 assert.match(js, /Guten Morgen, Anna!/);
 assert.doesNotMatch(JSON.stringify(legacy), /Begrüßung/);
+
+assert.match(app, /function readingOptionVi/);
+assert.match(app, /function uniqueReadingText/);
+assert.match(app, /chuyển thẳng sang câu hỏi vận dụng để tránh lặp nội dung/);
+assert.match(app, /Thông tin này không được nêu trong bài đọc/);
