@@ -21,6 +21,7 @@
   const api = () => window.DeutschCoach || null;
   const state = () => api()?.getState?.() || null;
   const hasGermanWord = (entry) => Boolean(entry?.german?.display || entry?.german?.lemma);
+  const isNoun = (entry) => (entry?.partOfSpeech || []).includes('noun');
   const englishMeanings = (entry) => (entry?.meanings || []).map((meaning) => meaning.definitionEN).filter(Boolean);
   const hasEnglishMeaning = (entry) => englishMeanings(entry).length > 0;
   const primaryMeaning = (entry) => englishMeanings(entry)[0] || 'No English gloss in source';
@@ -131,7 +132,7 @@
     const plural = pluralInfo.sourceNotation
       ? `<div class="small muted">Ký hiệu số nhiều từ nguồn: <b>${esc(pluralInfo.sourceNotation)}</b> · chưa tự khai triển thành dạng đầy đủ</div>`
       : (pluralForm(entry) ? `<div class="small muted">Số nhiều theo nguồn: <b>${esc(pluralForm(entry))}</b></div>` : (isNoun(entry) ? '<div class="small muted">Nguồn không cung cấp dạng số nhiều rõ ràng.</div>' : ''));
-    const flags = (entry.quality?.flags || []).filter((flag) => FLAG_LABELS[flag]);
+    const flags = (entry.quality?.flags || []).filter((flag) => FLAG_LABELS[flag] && flag !== 'B2_plus_not_split_into_B2_and_C1');
     const status = flags.length
       ? `<span class="pill warning">${esc(entry.level || 'Chưa phân loại')} · cần lưu ý</span>`
       : `<span class="pill">${esc(entry.level || 'Chưa phân loại')}</span>`;
@@ -192,7 +193,9 @@
   }
 
   function getCandidatePool() {
-    return currentEntries().filter((entry) => hasGermanWord(entry) && hasEnglishMeaning(entry));
+    return allEntries().filter((entry) => hasGermanWord(entry) && hasEnglishMeaning(entry)
+      && (levelFilter === 'all' || entry.level === levelFilter)
+      && (posFilter === 'all' || (entry.partOfSpeech || []).includes(posFilter)));
   }
 
   function uniqueDistractors(pool, entry, getValue, answer, count = 3) {
