@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "A1-08",
+    "title": "Mua sắm và giá tiền",
+    "topic": "Einkaufen",
+    "level": "A1",
+    "goal": "Hỏi giá, chọn kích cỡ và số lượng; nói mình cần hoặc không cần một món đồ.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "pragmatics"
+    ],
+    "patterns": [
+      [
+        "Was kostet die Jacke?",
+        "Chiếc áo khoác giá bao nhiêu?",
+        "Was kostet...? dùng để hỏi giá; động từ kostet chia theo danh từ số ít.",
+        "Use “Was kostet …?” to ask the price of one item; use “Was kosten …?” for plural items."
+      ],
+      [
+        "Ich brauche eine Tüte.",
+        "Tôi cần một chiếc túi.",
+        "brauchen là động từ thường; Tüte giống cái nên dùng eine ở Akkusativ.",
+        "brauchen takes a direct object (Akkusativ). Feminine articles remain eine in the accusative."
+      ],
+      [
+        "Haben Sie das auch in Größe M?",
+        "Quý khách có mẫu này cỡ M không?",
+        "Câu hỏi lịch sự dùng Sie; auch nhấn mạnh “cũng có”.",
+        "Formal address uses capitalized Sie. “Auch” means “also/as well”."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Preis",
+        "die Preise",
+        "giá",
+        "price",
+        "💶"
+      ],
+      [
+        "die",
+        "Jacke",
+        "die Jacken",
+        "áo khoác",
+        "jacket",
+        "🧥"
+      ],
+      [
+        "das",
+        "Hemd",
+        "die Hemden",
+        "áo sơ mi",
+        "shirt",
+        "👔"
+      ],
+      [
+        "die",
+        "Hose",
+        "die Hosen",
+        "quần",
+        "trousers",
+        "👖"
+      ],
+      [
+        "die",
+        "Größe",
+        "die Größen",
+        "kích cỡ",
+        "size",
+        "📏"
+      ],
+      [
+        "das",
+        "Kleid",
+        "die Kleider",
+        "váy",
+        "dress",
+        "👗"
+      ],
+      [
+        "die",
+        "Tüte",
+        "die Tüten",
+        "túi đựng hàng",
+        "shopping bag",
+        "🛍️"
+      ],
+      [
+        "der",
+        "Rabatt",
+        "die Rabatte",
+        "giảm giá",
+        "discount",
+        "🏷️"
+      ],
+      [
+        "brauchen",
+        "",
+        "",
+        "cần",
+        "to need",
+        "🧾"
+      ],
+      [
+        "kosten",
+        "",
+        "",
+        "có giá",
+        "to cost",
+        "💰"
+      ],
+      [
+        "günstig",
+        "",
+        "",
+        "giá hợp lý",
+        "affordable",
+        "✅"
+      ],
+      [
+        "teuer",
+        "",
+        "",
+        "đắt",
+        "expensive",
+        "⚠️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "Kundin",
+        "de": "Entschuldigung, was kostet diese Jacke?",
+        "vi": "Xin lỗi, chiếc áo khoác này giá bao nhiêu?"
+      },
+      {
+        "speaker": "Verkäufer",
+        "de": "Sie kostet 49 Euro.",
+        "vi": "Nó giá 49 euro."
+      },
+      {
+        "speaker": "Kundin",
+        "de": "Haben Sie sie auch in Größe M?",
+        "vi": "Quý cửa hàng có áo này cỡ M không?"
+      },
+      {
+        "speaker": "Verkäufer",
+        "de": "Ja, hier bitte. Möchten Sie sie anprobieren?",
+        "vi": "Có, mời chị. Chị muốn thử không?"
+      },
+      {
+        "speaker": "Kundin",
+        "de": "Ja, gern. Vielen Dank!",
+        "vi": "Vâng, rất sẵn lòng. Cảm ơn nhiều!"
+      }
+    ],
+    "reading": {
+      "title": "Im Geschäft",
+      "text": "Mina sucht eine Jacke. Die blaue Jacke kostet 49 Euro. Sie möchte Größe M anprobieren. Die Verkäuferin zeigt ihr eine passende Jacke.",
+      "translation": "Mina đang tìm một chiếc áo khoác. Chiếc áo màu xanh giá 49 euro. Cô muốn thử cỡ M. Nhân viên bán hàng đưa cho cô một chiếc áo phù hợp.",
+      "questions": [
+        [
+          "Was sucht Mina?",
+          [
+            "Eine Jacke",
+            "Ein Fahrrad",
+            "Ein Zimmer"
+          ],
+          0,
+          "Mina sucht eine Jacke."
+        ],
+        [
+          "Wie viel kostet die blaue Jacke?",
+          [
+            "39 Euro",
+            "49 Euro",
+            "59 Euro"
+          ],
+          1,
+          "Im Text steht: 49 Euro."
+        ],
+        [
+          "Welche Größe möchte sie anprobieren?",
+          [
+            "S",
+            "M",
+            "L"
+          ],
+          1,
+          "Sie möchte Größe M anprobieren."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "___ kostet das Hemd?",
+        [
+          "Wer",
+          "Was",
+          "Wo",
+          "Wann"
+        ],
+        1,
+        "Was kostet...? hỏi giá.",
+        "question"
+      ],
+      [
+        "Ich brauche ___ Tüte.",
+        [
+          "ein",
+          "eine",
+          "einen",
+          "einem"
+        ],
+        1,
+        "Tüte giống cái: eine Tüte.",
+        "case"
+      ],
+      [
+        "Câu hỏi lịch sự phù hợp?",
+        [
+          "Gib mir die Jacke!",
+          "Haben Sie Größe M?",
+          "Du bist Größe M.",
+          "Ich kostet 20 Euro."
+        ],
+        1,
+        "Dùng Sie để giao tiếp với nhân viên cửa hàng.",
+        "pragmatics"
+      ],
+      [
+        "Chọn dạng đúng: Wie viel ___ die Schuhe?",
+        [
+          "kostet",
+          "kosten",
+          "kostest",
+          "koste"
+        ],
+        1,
+        "Chủ ngữ số nhiều die Schuhe → kosten.",
+        "verb"
+      ],
+      [
+        "Từ trái nghĩa gần nhất với teuer?",
+        [
+          "günstig",
+          "spät",
+          "langsam",
+          "schwer"
+        ],
+        0,
+        "teuer = expensive; günstig = affordable/cheap.",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘giá’?",
+        [
+          "die Jacke",
+          "der Preis",
+          "das Hemd",
+          "die Hose"
+        ],
+        1,
+        "der Preis = giá (English: price).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘áo khoác’?",
+        [
+          "die Größe",
+          "das Hemd",
+          "die Hose",
+          "die Jacke"
+        ],
+        3,
+        "die Jacke = áo khoác (English: jacket).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘áo sơ mi’?",
+        [
+          "die Hose",
+          "das Hemd",
+          "die Größe",
+          "das Kleid"
+        ],
+        1,
+        "das Hemd = áo sơ mi (English: shirt).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘quần’?",
+        [
+          "die Tüte",
+          "die Größe",
+          "das Kleid",
+          "die Hose"
+        ],
+        3,
+        "die Hose = quần (English: trousers).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘kích cỡ’?",
+        [
+          "das Kleid",
+          "die Größe",
+          "die Tüte",
+          "der Rabatt"
+        ],
+        1,
+        "die Größe = kích cỡ (English: size).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: kostet / diese Hose / 35 Euro",
+        "tokens": [
+          "35",
+          "Euro",
+          "kostet",
+          "diese",
+          "Hose"
+        ],
+        "answer": "Diese Hose kostet 35 Euro.",
+        "vi": "Chiếc quần này giá 35 euro."
+      },
+      {
+        "prompt": "Sắp xếp: Größe M / Sie / haben / auch / in",
+        "tokens": [
+          "auch",
+          "Sie",
+          "in",
+          "Größe",
+          "M",
+          "haben"
+        ],
+        "answer": "Haben Sie auch Größe M?",
+        "vi": "Quý cửa hàng cũng có cỡ M chứ?"
+      },
+      {
+        "prompt": "Sắp xếp: brauche / keine / Ich / Tüte",
+        "tokens": [
+          "Tüte",
+          "keine",
+          "Ich",
+          "brauche"
+        ],
+        "answer": "Ich brauche keine Tüte.",
+        "vi": "Tôi không cần túi."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi cần một chiếc áo khoác.",
+        "model": "Ich brauche eine Jacke.",
+        "accepted": [
+          "Ich brauche eine Jacke."
+        ],
+        "focus": "Akkusativ giống cái: eine Jacke."
+      },
+      {
+        "prompt": "Chiếc áo này giá 25 euro.",
+        "model": "Dieses Hemd kostet 25 Euro.",
+        "accepted": [
+          "Dieses Hemd kostet 25 Euro."
+        ],
+        "focus": "Danh từ số ít → kostet."
+      },
+      {
+        "prompt": "Quý cửa hàng có cỡ S không?",
+        "model": "Haben Sie Größe S?",
+        "accepted": [
+          "Haben Sie Größe S?"
+        ],
+        "focus": "Câu hỏi đảo động từ lên đầu; Sie viết hoa."
+      }
+    ],
+    "summary": "Hỏi giá bằng Was kostet...?; phân biệt kostet/kosten theo số ít/số nhiều; dùng brauchen + Akkusativ và Sie trong giao tiếp cửa hàng."
+  },
+  {
+    "id": "A1-09",
+    "title": "Một ngày thường nhật",
+    "topic": "Tagesablauf",
+    "level": "A1",
+    "goal": "Miêu tả thói quen hằng ngày, thời gian và động từ tách trong hiện tại.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "listening"
+    ],
+    "patterns": [
+      [
+        "Ich stehe um sieben Uhr auf.",
+        "Tôi thức dậy lúc bảy giờ.",
+        "aufstehen là động từ tách: phần chia steht ở vị trí 2, tiền tố auf ở cuối câu.",
+        "Separable verbs split in main clauses: the conjugated verb is in position 2, the prefix goes to the end."
+      ],
+      [
+        "Danach frühstücke ich.",
+        "Sau đó tôi ăn sáng.",
+        "Trạng từ thời gian có thể đứng đầu; động từ vẫn ở vị trí thứ hai nên chủ ngữ đứng sau.",
+        "A time adverb can occupy position 1; the finite verb remains in position 2 (V2)."
+      ],
+      [
+        "Wann gehst du schlafen?",
+        "Bạn đi ngủ lúc nào?",
+        "Wann hỏi thời điểm; schlafen gehen diễn đạt đi ngủ.",
+        "Wann asks about time. “Schlafen gehen” means to go to bed."
+      ]
+    ],
+    "words": [
+      [
+        "der",
+        "Wecker",
+        "die Wecker",
+        "đồng hồ báo thức",
+        "alarm clock",
+        "⏰"
+      ],
+      [
+        "aufstehen",
+        "",
+        "",
+        "thức dậy",
+        "to get up",
+        "🛏️"
+      ],
+      [
+        "das",
+        "Frühstück",
+        "die Frühstücke",
+        "bữa sáng",
+        "breakfast",
+        "🍳"
+      ],
+      [
+        "frühstücken",
+        "",
+        "",
+        "ăn sáng",
+        "to have breakfast",
+        "🥣"
+      ],
+      [
+        "duschen",
+        "",
+        "",
+        "tắm vòi sen",
+        "to shower",
+        "🚿"
+      ],
+      [
+        "anfangen",
+        "",
+        "",
+        "bắt đầu",
+        "to begin",
+        "▶️"
+      ],
+      [
+        "die",
+        "Pause",
+        "die Pausen",
+        "giờ nghỉ",
+        "break",
+        "☕"
+      ],
+      [
+        "der",
+        "Feierabend",
+        "die Feierabende",
+        "thời gian sau giờ làm",
+        "time after work",
+        "🌆"
+      ],
+      [
+        "einkaufen",
+        "",
+        "",
+        "đi mua sắm",
+        "to shop",
+        "🛒"
+      ],
+      [
+        "fernsehen",
+        "",
+        "",
+        "xem TV",
+        "to watch TV",
+        "📺"
+      ],
+      [
+        "schlafen",
+        "",
+        "",
+        "ngủ",
+        "to sleep",
+        "🌙"
+      ],
+      [
+        "danach",
+        "",
+        "",
+        "sau đó",
+        "afterwards",
+        "➡️"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wann stehst du normalerweise auf?",
+        "vi": "Bạn thường thức dậy lúc mấy giờ?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich stehe um halb sieben auf.",
+        "vi": "Tôi thức dậy lúc sáu giờ rưỡi."
+      },
+      {
+        "speaker": "A",
+        "de": "Was machst du danach?",
+        "vi": "Sau đó bạn làm gì?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich dusche, frühstücke und fahre zur Arbeit.",
+        "vi": "Tôi tắm, ăn sáng rồi đi làm."
+      },
+      {
+        "speaker": "A",
+        "de": "Und wann hast du Feierabend?",
+        "vi": "Vậy khi nào bạn tan làm?"
+      },
+      {
+        "speaker": "B",
+        "de": "Meistens um fünf Uhr.",
+        "vi": "Thường là lúc năm giờ."
+      }
+    ],
+    "reading": {
+      "title": "Marias Alltag",
+      "text": "Maria steht jeden Morgen um halb sieben auf. Zuerst duscht sie und dann frühstückt sie. Um acht Uhr fährt sie zur Arbeit. In der Mittagspause isst sie mit Kollegen. Nach der Arbeit kauft sie manchmal ein. Um elf Uhr geht sie schlafen.",
+      "translation": "Maria thức dậy lúc sáu giờ rưỡi mỗi sáng. Đầu tiên cô tắm rồi ăn sáng. Lúc tám giờ cô đi làm. Trong giờ nghỉ trưa, cô ăn cùng đồng nghiệp. Sau giờ làm, thỉnh thoảng cô đi mua sắm. Lúc mười một giờ cô đi ngủ.",
+      "questions": [
+        [
+          "Wann steht Maria auf?",
+          [
+            "Um 6:30",
+            "Um 7:30",
+            "Um 8:00"
+          ],
+          0,
+          "halb sieben = 6:30."
+        ],
+        [
+          "Was macht sie zuerst?",
+          [
+            "Sie frühstückt.",
+            "Sie duscht.",
+            "Sie fährt zur Arbeit."
+          ],
+          1,
+          "Zuerst duscht sie."
+        ],
+        [
+          "Wann geht sie schlafen?",
+          [
+            "Um 9 Uhr",
+            "Um 10 Uhr",
+            "Um 11 Uhr"
+          ],
+          2,
+          "Um elf Uhr geht sie schlafen."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Chọn câu đúng với động từ tách aufstehen.",
+        [
+          "Ich aufstehe um sieben.",
+          "Ich stehe um sieben auf.",
+          "Ich steht um sieben auf.",
+          "Ich auf um sieben stehe."
+        ],
+        1,
+        "Động từ chia đứng vị trí 2, tiền tố auf về cuối.",
+        "syntax"
+      ],
+      [
+        "Heute ___ ich um sechs Uhr ___.",
+        [
+          "stehe / auf",
+          "aufstehe / —",
+          "steht / auf",
+          "stehen / auf"
+        ],
+        0,
+        "ich stehe ... auf.",
+        "verb"
+      ],
+      [
+        "Khi “Danach” đứng đầu câu, cấu trúc đúng là?",
+        [
+          "Danach ich frühstücke.",
+          "Danach frühstücke ich.",
+          "Danach frühstücke.",
+          "Danach ich frühstücken."
+        ],
+        1,
+        "V2: vị trí 1 Danach, vị trí 2 frühstücke.",
+        "syntax"
+      ],
+      [
+        "halb sieben là mấy giờ?",
+        [
+          "6:30",
+          "7:30",
+          "7:00",
+          "6:15"
+        ],
+        0,
+        "halb sieben = nửa giờ trước bảy giờ.",
+        "time"
+      ],
+      [
+        "Wann hỏi về điều gì?",
+        [
+          "Địa điểm",
+          "Thời điểm",
+          "Nguyên nhân",
+          "Sở hữu"
+        ],
+        1,
+        "Wann = when.",
+        "question"
+      ],
+      [
+        "Từ nào có nghĩa ‘đồng hồ báo thức’?",
+        [
+          "aufstehen",
+          "der Wecker",
+          "das Frühstück",
+          "frühstücken"
+        ],
+        1,
+        "der Wecker = đồng hồ báo thức (English: alarm clock).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘thức dậy’?",
+        [
+          "duschen",
+          "das Frühstück",
+          "frühstücken",
+          "aufstehen"
+        ],
+        3,
+        "aufstehen = thức dậy (English: to get up).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘bữa sáng’?",
+        [
+          "frühstücken",
+          "das Frühstück",
+          "duschen",
+          "anfangen"
+        ],
+        1,
+        "das Frühstück = bữa sáng (English: breakfast).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘ăn sáng’?",
+        [
+          "die Pause",
+          "duschen",
+          "anfangen",
+          "frühstücken"
+        ],
+        3,
+        "frühstücken = ăn sáng (English: to have breakfast).",
+        "vocabulary"
+      ],
+      [
+        "Từ nào có nghĩa ‘tắm vòi sen’?",
+        [
+          "anfangen",
+          "duschen",
+          "die Pause",
+          "der Feierabend"
+        ],
+        1,
+        "duschen = tắm vòi sen (English: to shower).",
+        "vocabulary"
+      ]
+    ],
+    "build": [
+      {
+        "prompt": "Sắp xếp: um 7 Uhr / stehe / Ich / auf",
+        "tokens": [
+          "auf",
+          "Uhr",
+          "Ich",
+          "7",
+          "stehe",
+          "um"
+        ],
+        "answer": "Ich stehe um 7 Uhr auf.",
+        "vi": "Tôi thức dậy lúc 7 giờ."
+      },
+      {
+        "prompt": "Sắp xếp: Danach / ich / frühstücke",
+        "tokens": [
+          "frühstücke",
+          "Danach",
+          "ich"
+        ],
+        "answer": "Danach frühstücke ich.",
+        "vi": "Sau đó tôi ăn sáng."
+      },
+      {
+        "prompt": "Sắp xếp: zur Arbeit / fährt / sie",
+        "tokens": [
+          "sie",
+          "zur",
+          "Arbeit",
+          "fährt"
+        ],
+        "answer": "Sie fährt zur Arbeit.",
+        "vi": "Cô ấy đi làm."
+      }
+    ],
+    "writing": [
+      {
+        "prompt": "Tôi thức dậy lúc sáu giờ.",
+        "model": "Ich stehe um sechs Uhr auf.",
+        "accepted": [
+          "Ich stehe um sechs Uhr auf."
+        ],
+        "focus": "Động từ tách aufstehen."
+      },
+      {
+        "prompt": "Sau đó tôi ăn sáng.",
+        "model": "Danach frühstücke ich.",
+        "accepted": [
+          "Danach frühstücke ich."
+        ],
+        "focus": "Đảo chủ ngữ sau trạng từ đầu câu."
+      },
+      {
+        "prompt": "Buổi tối tôi xem TV.",
+        "model": "Am Abend sehe ich fern.",
+        "accepted": [
+          "Am Abend sehe ich fern."
+        ],
+        "focus": "fernsehen là động từ tách; fern ở cuối."
+      }
+    ],
+    "summary": "Động từ tách chia ở vị trí thứ hai và tiền tố ở cuối câu chính. Khi một trạng từ như Danach đứng đầu, động từ vẫn theo quy tắc V2."
+  },
+  {
+    "id": "A1-11",
+    "title": "Nhà ở và căn phòng",
+    "topic": "Wohnen",
+    "level": "A1",
+    "goal": "Mô tả căn hộ, đồ đạc, vị trí và dùng es gibt + Akkusativ.",
+    "skills": [
+      "vocabulary",
+      "grammar",
+      "reading",
+      "writing"
+    ],
+    "patterns": [
+      [
+        "In meiner Wohnung gibt es einen Balkon.",
+        "Trong căn hộ của tôi có một ban công.",
+        "es gibt luôn đi với Akkusativ; Balkon giống đực nên dùng einen.",
+        "“Es gibt” takes an accusative object. Masculine nouns change to einen."
+      ],
+      [
+        "Das Sofa steht neben dem Fenster.",
+        "Ghế sofa nằm cạnh cửa sổ.",
+        "Động từ stehen mô tả vị trí tĩnh; neben + Dativ khi trả lời Wo?",
+        "Use Dativ with two-way prepositions for location (Wo?). “Neben dem Fenster” is static position."
+      ],
+      [
+        "Ich stelle die Lampe auf den Tisch.",
+        "Tôi đặt chiếc đèn lên bàn.",
+        "stellen diễn tả chuyển động/đặt vào vị trí; auf + Akkusativ trả lời Wohin?",
+        "Use Akkusativ with two-way prepositions for direction (Wohin?). “Stellen” expresses placing something."
+      ]
+    ],
+    "words": [
+      [
+        "die",
+        "Wohnung",
+        "die Wohnungen",
+        "căn hộ",
+        "apartment",
+        "🏢"
+      ],
+      [
+        "das",
+        "Wohnzimmer",
+        "die Wohnzimmer",
+        "phòng khách",
+        "living room",
+        "🛋️"
+      ],
+      [
+        "das",
+        "Schlafzimmer",
+        "die Schlafzimmer",
+        "phòng ngủ",
+        "bedroom",
+        "🛏️"
+      ],
+      [
+        "der",
+        "Balkon",
+        "die Balkone",
+        "ban công",
+        "balcony",
+        "🌿"
+      ],
+      [
+        "das",
+        "Fenster",
+        "die Fenster",
+        "cửa sổ",
+        "window",
+        "🪟"
+      ],
+      [
+        "die",
+        "Miete",
+        "die Mieten",
+        "tiền thuê nhà",
+        "rent",
+        "💶"
+      ],
+      [
+        "der",
+        "Tisch",
+        "die Tische",
+        "bàn",
+        "table",
+        "🪑"
+      ],
+      [
+        "das",
+        "Sofa",
+        "die Sofas",
+        "ghế sofa",
+        "sofa",
+        "🛋️"
+      ],
+      [
+        "stehen",
+        "",
+        "",
+        "đứng/nằm ở vị trí",
+        "to stand/be located",
+        "📍"
+      ],
+      [
+        "stellen",
+        "",
+        "",
+        "đặt để ở vị trí",
+        "to put/place upright",
+        "↗️"
+      ],
+      [
+        "neben",
+        "",
+        "",
+        "bên cạnh",
+        "next to",
+        "↔️"
+      ],
+      [
+        "geräumig",
+        "",
+        "",
+        "rộng rãi",
+        "spacious",
+        "📐"
+      ]
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "de": "Wie ist deine neue Wohnung?",
+        "vi": "Căn hộ mới của bạn thế nào?"
+      },
+      {
+        "speaker": "B",
+        "de": "Sie ist hell und ziemlich geräumig.",
+        "vi": "Nó sáng và khá rộng rãi."
+      },
+      {
+        "speaker": "A",
+        "de": "Gibt es auch einen Balkon?",
+        "vi": "Có cả ban công không?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ja. Das Sofa steht neben dem Fenster.",
+        "vi": "Có. Ghế sofa nằm cạnh cửa sổ."
+      },
+      {
+        "speaker": "A",
+        "de": "Und wo stellst du den Tisch hin?",
+        "vi": "Vậy bạn đặt bàn ở đâu?"
+      },
+      {
+        "speaker": "B",
+        "de": "Ich stelle ihn an die Wand.",
+        "vi": "Tôi đặt nó sát tường."
+      }
+    ],
+    "reading": {
+      "title": "Eine neue Wohnung",
+      "text": "Jonas wohnt in einer kleinen, aber hellen Wohnung. Es gibt ein Wohnzimmer, ein Schlafzimmer und einen Balkon. Im Wohnzimmer steht ein Sofa neben dem Fenster. Jonas stellt den Tisch an die Wand. Die Miete ist nicht billig, aber die Lage ist gut.",
+      "translation": "Jonas sống trong một căn hộ nhỏ nhưng sáng sủa. Có một phòng khách, một phòng ngủ và ban công. Trong phòng khách có ghế sofa cạnh cửa sổ. Jonas đặt bàn sát tường. Tiền thuê không rẻ nhưng vị trí tốt.",
+      "questions": [
+        [
+          "Wie ist die Wohnung?",
+          [
+            "Klein und hell",
+            "Groß und dunkel",
+            "Alt und laut"
+          ],
+          0,
+          "Im Text: klein, aber hell."
+        ],
+        [
+          "Was gibt es in der Wohnung?",
+          [
+            "Nur ein Schlafzimmer",
+            "Ein Wohnzimmer, Schlafzimmer und Balkon",
+            "Zwei Balkone"
+          ],
+          1,
+          "Ba khu vực được nêu trực tiếp."
+        ],
+        [
+          "Wo steht das Sofa?",
+          [
+            "Neben dem Fenster",
+            "Vor der Tür",
+            "Auf dem Balkon"
+          ],
+          0,
+          "Das Sofa steht neben dem Fenster."
+        ]
+      ]
+    },
+    "quiz": [
+      [
+        "Es gibt ___ Balkon.",
+        [
+          "ein",
+          "einen",
+          "einem",
+          "einer"
+        ],
+        1,
+        "Balkon giống đực và là Akkusativ sau es gibt.",
+        "case"
+      ],
+      [
+        "Das Sofa steht neben ___ Fenster.",
+        [
+          "das",
+          "dem",
+          "den",
+          "der"
+        ],
+        1,
+        "Wo? → Dativ; das Fenster → dem Fenster.",
+        "case"
+      ],
+      [
+        "Ich stelle die Lampe auf ___ Tisch.",
+        [
+          "dem",
+          "den",
+          "der",
+          "des"
+        ],
