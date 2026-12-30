@@ -846,6 +846,7 @@
         if (!imported || typeof imported !== 'object' || Array.isArray(imported) || !Array.isArray(imported.completed) || !Array.isArray(imported.reviews)) throw new Error('Invalid file');
         state = { ...structuredClone(defaultState), ...imported };
         state.version = 8;
+        state.schemaVersion = 8;
         state.phase2 = imported.phase2 && typeof imported.phase2 === 'object' ? imported.phase2 : { reading: null, writing: [] };
         state.stats = { ...defaultState.stats, ...(imported.stats || {}) };
         state.completed = Array.isArray(imported.completed) ? imported.completed : [];
@@ -951,6 +952,8 @@
   }
 
   window.DeutschCoach = { getState: () => state, saveState: () => saveState() };
+
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 
   async function init() {
     const load = (file) => fetch(file).then((response) => { if (!response.ok) throw new Error(file); return response.json(); });
