@@ -53,8 +53,9 @@ const fetch = async (url) => ({
   ok: true,
   async json() { return JSON.parse(fs.readFileSync(path.join(root, url), 'utf8')); }
 });
+const browserWindow = { addEventListener() {}, crypto: { randomUUID: () => 'test-profile' } };
 const context = {
-  window: { addEventListener() {} },
+  window: browserWindow,
   document,
   localStorage,
   fetch,
@@ -71,6 +72,8 @@ const context = {
   URL: { createObjectURL() {}, revokeObjectURL() {} },
   confirm: () => false
 };
+vm.runInNewContext(fs.readFileSync(path.join(root, 'data-safety.js'), 'utf8'), context, { filename: 'data-safety.js' });
+vm.runInNewContext(fs.readFileSync(path.join(root, 'study-engine.js'), 'utf8'), context, { filename: 'study-engine.js' });
 vm.runInNewContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), context, { filename: 'app.js' });
 
 setTimeout(() => {
