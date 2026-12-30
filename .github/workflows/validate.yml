@@ -2,7 +2,7 @@ name: Validate Deutsch Coach content
 
 on:
   push:
-    branches: ["phase1/**", "feature/adaptive-learning-multiplayer"]
+    branches: ["main", "phase1/**", "feature/adaptive-learning-multiplayer"]
   pull_request:
     branches: ["main"]
 
