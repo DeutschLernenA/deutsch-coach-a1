@@ -125,7 +125,7 @@ assert.match(js, /lessonBatches/);
 assert.match(js, /normalizeLesson/);
 assert.match(js, /reconcileStableLessonIds/);
 assert.match(js, /migrateLessonStep/);
-assert.match(js, /const intervals = \[1, 3, 7, 14\]/);
+assert.match(read('study-engine.js'), /REVIEW_INTERVALS = Object\.freeze\(\[1, 3, 7, 14\]\)/);
 assert.match(js, /item\.due = Date\.now\(\) \+ DAY/);
 assert.match(js, /data-reveal-review/);
 assert.match(js, /capitalizationIssues/);
