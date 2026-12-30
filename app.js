@@ -16,6 +16,7 @@
   const $ = (id) => document.getElementById(id);
   const defaultState = {
     version: 8,
+    schemaVersion: 8,
     startedAt: null,
     placement: null,
     diag: null,
@@ -57,6 +58,7 @@
       const migrated = { ...structuredClone(defaultState), ...raw };
       const oldVersion = Number(raw.version || 4);
       migrated.version = 8;
+      migrated.schemaVersion = 8;
       migrated.phase2 = raw.phase2 && typeof raw.phase2 === 'object' ? raw.phase2 : { reading: null, writing: [] };
       migrated.completedLessonIds = Array.isArray(raw.completedLessonIds) ? raw.completedLessonIds : [];
       migrated.activeLessonId = typeof raw.activeLessonId === 'string' ? raw.activeLessonId : null;
@@ -113,6 +115,7 @@
   function saveState() {
     try {
       state.version = 8;
+      state.schemaVersion = 8;
       state.phase2 = state.phase2 && typeof state.phase2 === 'object' ? state.phase2 : { reading: null, writing: [] };
       state.completedLessonIds = [...new Set([...(state.completedLessonIds || []), ...state.completed.map((index) => lessons[index]?.id).filter(Boolean)])];
       if (state.lessonSession) {
@@ -840,7 +843,7 @@
         const file = event.target.files?.[0];
         if (!file) return;
         const imported = JSON.parse(await file.text());
-        if (!imported || !Array.isArray(imported.completed) || !Array.isArray(imported.reviews)) throw new Error('Invalid file');
+        if (!imported || typeof imported !== 'object' || Array.isArray(imported) || !Array.isArray(imported.completed) || !Array.isArray(imported.reviews)) throw new Error('Invalid file');
         state = { ...structuredClone(defaultState), ...imported };
         state.version = 8;
         state.phase2 = imported.phase2 && typeof imported.phase2 === 'object' ? imported.phase2 : { reading: null, writing: [] };
@@ -855,12 +858,15 @@
         renderHome();
         setPage('home');
       } catch (error) {
-        $('progressText').textContent = 'File JSON không hợp lệ; dữ liệu hiện tại được giữ nguyên.';
+        $('progressText').textContent = 'File JSON không hợp lệ hoặc rỗng; dữ liệu hiện tại được giữ nguyên. Hãy chọn một bản sao lưu JSON hợp lệ.';
+        $('importFile').value = '';
       }
     };
     $('resetBtn').onclick = () => {
-      if (confirm('Xóa toàn bộ tiến độ trên thiết bị này? Hãy xuất dữ liệu trước nếu cần.')) {
+      if (confirm('Bước 1/2: Bạn đã xuất JSON sao lưu chưa? Nếu chưa, hãy hủy và xuất dữ liệu trước.')) {
+        if (!confirm('Bước 2/2: Xác nhận xóa toàn bộ tiến độ của hồ sơ hiện tại? Thao tác này không thể hoàn tác.')) return;
         state = structuredClone(defaultState);
+        state.phase2 = { reading: null, writing: [] };
         saveState();
         renderHome();
         setPage('home');
