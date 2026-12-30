@@ -114,15 +114,50 @@
   function makeQuestion(entry, pool, direction = 'mixed', random = Math.random) {
     const detail = explanationOf(entry);
     if (!detail.word || !detail.primaryMeaning) return null;
-    const selected = direction === 'mixed' ? (random() < 0.5 ? 'meaning' : 'word') : direction;
-    const answer = selected === 'word' ? detail.word : detail.primaryMeaning;
-    const prompt = selected === 'word'
-      ? 'Which German word or expression means “' + detail.primaryMeaning + '”?'
-      : 'What does “' + detail.word + '” mean?';
-    const getValue = selected === 'word'
-      ? (candidate) => explanationOf(candidate).word
-      : (candidate) => explanationOf(candidate).primaryMeaning;
-    const options = [answer, ...distractorsFor(entry, pool, getValue, answer, 3, random)];
+    let selected = direction;
+    if (direction === 'mixed') {
+      const roll = random();
+      if (roll < 0.16 && detail.conjugationForms.length) selected = 'form';
+      else if (roll < 0.28 && detail.article) selected = 'article';
+      else selected = roll < 0.62 ? 'meaning' : 'word';
+    }
+    let answer = '';
+    let prompt = '';
+    let getValue = null;
+    if (selected === 'form') {
+      const forms = detail.conjugationForms;
+      if (!forms.length) selected = 'meaning';
+      else {
+        const form = forms[Math.floor(random() * forms.length)];
+        answer = form.form;
+        prompt = 'Welche Form passt zu „' + form.person + '“ beim Verb „' + detail.word + '“?';
+        getValue = (candidate) => explanationOf(candidate).conjugationForms.find((item) => item.person === form.person)?.form || '';
+      }
+    }
+    if (selected === 'article') {
+      if (!detail.article) selected = 'meaning';
+      else {
+        answer = detail.article;
+        prompt = 'Welcher Artikel gehört zum Nomen „' + detail.word.replace(/^(der|die|das)\s+/i, '') + '“?';
+      }
+    }
+    if (selected === 'word') {
+      answer = detail.word;
+      prompt = 'Which German word or expression means “' + detail.primaryMeaning + '”?';
+      getValue = (candidate) => explanationOf(candidate).word;
+    } else if (selected === 'meaning') {
+      answer = detail.primaryMeaning;
+      prompt = 'What does “' + detail.word + '” mean?';
+      getValue = (candidate) => explanationOf(candidate).primaryMeaning;
+    }
+    let options;
+    if (selected === 'article') {
+      options = ['der', 'die', 'das'];
+    } else if (selected === 'form') {
+      options = [answer, ...distractorsFor(entry, pool.filter((candidate) => explanationOf(candidate).conjugationForms.length), getValue, answer, 3, random)];
+    } else {
+      options = [answer, ...distractorsFor(entry, pool, getValue, answer, 3, random)];
+    }
     const distinct = unique(options);
     if (distinct.length < 3) return null;
     const finalOptions = shuffled(distinct, random);
@@ -130,7 +165,7 @@
       id: 'anki-' + entryId(entry) + '-' + selected,
       sourceEntryId: entryId(entry),
       direction: selected,
-      promptLabel: selected === 'word' ? 'Tìm từ tiếng Đức' : 'Chọn nghĩa đúng',
+      promptLabel: selected === 'word' ? 'Tìm từ tiếng Đức' : (selected === 'form' ? 'Chia động từ' : (selected === 'article' ? 'Mạo từ' : 'Chọn nghĩa đúng')),
       prompt,
       answer,
       options: finalOptions,
@@ -138,6 +173,7 @@
       explanation: detail
     };
   }
+
   function applyRating(previous, rating, now = Date.now()) {
     const before = previous && typeof previous === 'object' ? previous : {};
     const next = {
