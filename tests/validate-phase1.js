@@ -51,7 +51,7 @@ batch2.forEach((lesson, lessonOffset) => {
     assert.ok(pattern.explanation?.vi && pattern.explanation?.en);
   });
   assert.equal(lesson.vocabulary.length, 10);
-  lesson.vocabulary.forEach((word) => assert.ok(word.word && word.translation?.vi && word.translation?.en));
+  lesson.vocabulary.forEach((word) => { assert.ok(word.word && word.translation?.vi && word.translation?.en); if (word.article) assert.ok(word.plural, `${lesson.id}: noun ${word.word} needs plural form`); });
   assert.ok(lesson.dialogue.length >= 4);
   lesson.dialogue.forEach((line) => assert.ok(line.de && line.vi && line.en));
   assert.ok(lesson.reading?.text && lesson.reading.translation?.vi && lesson.reading.translation?.en);
