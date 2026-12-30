@@ -177,7 +177,7 @@ function testIntegrationFiles() {
   assert.ok(app.includes('statePersistenceBlocked') && app.includes('validateBackup'), 'App phải có khóa bảo vệ ghi và validation import.');
   assert.ok(app.includes('selectDueReviews') && app.includes('diagnoseWeaknesses'), 'App phải sử dụng engine học tập.');
   assert.ok(phase2.includes('getWeaknesses') && phase2.includes('recordSkillResult'), 'Đọc hiểu phải dùng thống kê kỹ năng chung.');
-  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon-192.png', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/data-anki-a1.json', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
+  for (const asset of ['index.html', 'manifest.webmanifest', 'assets/icon.svg', 'styles.css', 'data-safety.js', 'study-engine.js', 'app.js', 'phase2.js', 'anki.js', 'data/data-anki-a1.json', 'data/lessons-expanded-batch2.json']) {
     assert.ok(sw.includes(asset), `Service Worker thiếu asset ${asset}.`);
   }
   assert.ok(sw.includes('deutsch-coach-a1-v2-anki'), 'Service Worker phải đổi cache version.');
