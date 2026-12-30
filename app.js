@@ -683,6 +683,18 @@
     };
     document.querySelectorAll('[data-page]').forEach((button) => button.onclick = () => setPage(button.dataset.page));
     $('startDiag').onclick = () => startDiagnostic(false);
+    $('switchProfile').onclick = () => {
+      const menu = profiles.map((p, n) => (n + 1) + '. ' + (p.name || 'Chưa đặt tên')).join('\\n');
+      const choice = prompt('Nhập số hồ sơ để chuyển, hoặc nhập tên mới:\\n' + menu);
+      if (!choice) return;
+      const n = Number(choice) - 1;
+      let next = Number.isInteger(n) && n >= 0 && n < profiles.length ? profiles[n] : profiles.find((p) => (p.name || '').toLowerCase() === choice.trim().toLowerCase());
+      if (!next) { next = { id: (crypto.randomUUID ? crypto.randomUUID() : 'local-' + Date.now()), name: choice.trim().slice(0, 60) }; profiles.push(next); }
+      learnerProfile = next;
+      persistProfiles();
+      state = loadState();
+      setPage('home');
+    };
     $('startNext').onclick = () => {
       if (state.lessonSession) startLesson(state.lessonSession.lessonIndex);
       else {
