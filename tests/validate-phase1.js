@@ -155,10 +155,10 @@ assert.match(js, /domainTopics/);
 assert.match(JSON.stringify(legacy), /Guten Morgen, Anna!/);
 assert.match(JSON.stringify(legacy.find((lesson) => lesson.id === 'A1-01').reading.questions[0]), /Wie geht es dir/);
 
-assert.match(app, /function readingOptionVi/);
-assert.match(app, /function uniqueReadingText/);
-assert.match(app, /chuyển thẳng sang câu hỏi vận dụng để tránh lặp nội dung/);
-assert.match(app, /Thông tin này không được nêu trong bài đọc/);
+assert.match(js, /function readingOptionVi/);
+assert.match(js, /function uniqueReadingText/);
+assert.match(js, /chuyển thẳng sang câu hỏi vận dụng để tránh lặp nội dung/);
+assert.match(js, /Thông tin này không được nêu trong bài đọc/);
 
 const allLessons = [...legacy, ...expanded, ...batch2];
 assert.equal(allLessons.length, 58);
